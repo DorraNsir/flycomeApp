@@ -101,6 +101,20 @@ Find your LAN IP with `hostname -I` (Linux), `ipconfig getifaddr en0` (macOS) or
 The phone must be on the same network, and your firewall must allow ports 3001 and 8081. Restart Expo
 after changing the file.
 
+## Repairer accounts
+
+A repairer signs up in the mobile app, and Flycom must approve the account before it can log in. Until the
+super admin panel exists, approve it from the terminal:
+
+```bash
+pnpm accounts list
+pnpm accounts approve <email>   # prints the identifier and the password, once
+pnpm accounts refuse <email>
+```
+
+These commands run the compiled API, so run `pnpm dev` or `pnpm build` first. Approving an account again
+gives it a new password. Nothing is sent by WhatsApp or e-mail yet.
+
 ## Adding dependencies
 
 ```bash

@@ -72,6 +72,9 @@ Run everything from the repository root.
 | `pnpm db:check`                                     | Fail if the database differs from the schema |
 | `pnpm db:generate`                                  | Regenerate the Prisma client                 |
 | `pnpm db:studio`                                    | Browse the data                              |
+| `pnpm accounts list`                                | List the repairer accounts                   |
+| `pnpm accounts approve <email>`                     | Approve an account and print its login       |
+| `pnpm accounts refuse <email>`                      | Refuse an account and log it out             |
 
 > **Never run `docker compose down -v` in normal development.** The `-v` deletes your database.
 

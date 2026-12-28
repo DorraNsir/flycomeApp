@@ -3,8 +3,11 @@ import { resolve } from 'node:path';
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 
+import { AuthModule } from './auth/auth.module.js';
+import { BoutiquesModule } from './boutiques/boutiques.module.js';
 import { HealthModule } from './health/health.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
+import { RepairsModule } from './repairs/repairs.module.js';
 
 @Module({
   imports: [
@@ -15,6 +18,9 @@ import { PrismaModule } from './prisma/prisma.module.js';
     }),
     PrismaModule,
     HealthModule,
+    BoutiquesModule,
+    AuthModule,
+    RepairsModule,
   ],
 })
 export class AppModule {}

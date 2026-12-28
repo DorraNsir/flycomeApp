@@ -2,6 +2,7 @@
   "expo": {
     "name": "Flycome",
     "slug": "flycome",
+    "scheme": "flycome",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -17,6 +18,27 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#111111",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Flycom utilise vos photos pour joindre votre patente.",
+          "cameraPermission": "Flycom utilise l'appareil photo pour photographier votre patente.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }

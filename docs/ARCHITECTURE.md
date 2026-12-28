@@ -51,6 +51,15 @@ production should configure the apps.
 **Shared package is compiled.** `packages/shared` builds to `dist` because the API runs plain JavaScript
 in Node. Turborepo builds it before anything that depends on it, and `pnpm dev` rebuilds it on change.
 
+**One schema per form.** The Zod schemas in `packages/shared` validate a form in the app and again in the
+API, so both show the same French messages.
+
+**Sessions in the database.** The app keeps a random token in the secure storage of the phone, and the API
+stores only its hash. Refusing an account therefore logs it out immediately.
+
+**Money in millimes.** Every amount is a whole number of millimes (1 DT = 1000), in the database and in
+the API. Only the screens convert, with `formatMoney` and `parseMoney`. A `null` price means "à définir".
+
 **The API starts without a database.** `GET /health` then returns 503, and the API recovers by itself
 when PostgreSQL is back.
 

@@ -9,3 +9,169 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+/// A Flycom shop. The five shops are inserted by the migration.
+model Boutique {
+  id        String     @id
+  name      String
+  repairers Repairer[]
+}
+
+enum RepairerStatus {
+  PENDING
+  ACTIVE
+  REFUSED
+}
+
+model Repairer {
+  id               String         @id @default(uuid())
+  /// Source of the login identifier, e.g. REP-0001.
+  number           Int            @unique @default(autoincrement())
+  status           RepairerStatus @default(PENDING)
+  firstName        String
+  lastName         String
+  shopName         String
+  email            String         @unique
+  whatsapp         String         @unique
+  address          String
+  boutiqueId       String
+  /// Both are set when the account is approved.
+  identifier       String?        @unique
+  passwordHash     String?
+  /// Number of the last repair ticket. Every repairer has their own sequence.
+  lastRepairNumber Int            @default(0)
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+
+  boutique Boutique  @relation(fields: [boutiqueId], references: [id])
+  patente  Patente?
+  sessions Session[]
+  clients  Client[]
+  repairs  Repair[]
+
+  @@index([boutiqueId, status])
+}
+
+/// Photo of the business licence. Kept apart so that it is never loaded with the account.
+model Patente {
+  repairerId String   @id
+  mimeType   String
+  data       Bytes
+  createdAt  DateTime @default(now())
+
+  repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+}
+
+model Session {
+  /// SHA-256 of the token. The token itself is only known by the app.
+  tokenHash  String   @id
+  repairerId String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+
+  repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+
+  @@index([repairerId])
+}
+
+/// Customer of a repairer.
+model Client {
+  id         String   @id @default(uuid())
+  repairerId String
+  firstName  String
+  lastName   String
+  phone      String
+  createdAt  DateTime @default(now())
+
+  repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  repairs  Repair[]
+
+  @@unique([repairerId, phone])
+}
+
+enum RepairStatus {
+  RECEIVED
+  DIAGNOSIS
+  QUOTE_ACCEPTED
+  WAITING_PART
+  IN_REPAIR
+  READY
+  DELIVERED
+}
+
+enum FaultType {
+  HARD
+  SOFT
+}
+
+enum PaymentMethod {
+  CASH
+  CARD
+  TRANSFER
+  CHEQUE
+}
+
+/// All amounts are in millimes (1 DT = 1000). A null price is still to be defined.
+model Repair {
+  id         String       @id @default(uuid())
+  repairerId String
+  clientId   String
+  /// Shown as R-0006. Unique for one repairer only.
+  number     Int
+  status     RepairStatus @default(RECEIVED)
+  brand      String
+  model      String
+  faultType  FaultType
+  /// Keys of FAULT_LABELS in @flycome/shared.
+  faults     String[]
+  note       String
+  laborPrice Int?
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+
+  repairer Repairer        @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  client   Client          @relation(fields: [clientId], references: [id])
+  parts    RepairPart[]
+  payments RepairPayment[]
+  events   RepairEvent[]
+
+  @@unique([repairerId, number])
+  @@index([repairerId, status])
+  @@index([clientId])
+}
+
+model RepairPart {
+  id       String @id @default(uuid())
+  repairId String
+  fault    String
+  price    Int?
+
+  repair Repair @relation(fields: [repairId], references: [id], onDelete: Cascade)
+
+  @@index([repairId])
+}
+
+/// Money received from the client. The cash register will be built from these rows.
+model RepairPayment {
+  id        String        @id @default(uuid())
+  repairId  String
+  amount    Int
+  method    PaymentMethod
+  createdAt DateTime      @default(now())
+
+  repair Repair @relation(fields: [repairId], references: [id], onDelete: Cascade)
+
+  @@index([repairId])
+}
+
+/// One row per status change.
+model RepairEvent {
+  id        String       @id @default(uuid())
+  repairId  String
+  status    RepairStatus
+  createdAt DateTime     @default(now())
+
+  repair Repair @relation(fields: [repairId], references: [id], onDelete: Cascade)
+
+  @@index([repairId])
+}
