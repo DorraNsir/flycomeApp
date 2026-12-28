@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment files: only the examples are committed
+.env
+.env.*
+!.env.example
+
+# Build output and caches
+dist/
+build/
+out/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Generated code (recreated by `pnpm db:generate`).
+# prisma/migrations is NOT ignored: migrations must be committed.
+apps/api/src/generated/
+
+# Expo / React Native
+.expo/
+expo-env.d.ts
+.metro-health-check*
+.kotlin/
+apps/mobile/ios/
+apps/mobile/android/
+
+# Keys and certificates
+*.pem
+*.key
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Logs
+*.log
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

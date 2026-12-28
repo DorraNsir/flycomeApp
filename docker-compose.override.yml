@@ -1,0 +1,7 @@
+# Development-only settings, merged automatically by `docker compose`.
+# Committed and shared by the whole team: do not put personal settings here.
+# To run without it: docker compose -f docker-compose.yml up -d
+services:
+  postgres:
+    # Log queries slower than 250 ms (see them with `pnpm db:logs`).
+    command: ['postgres', '-c', 'log_min_duration_statement=250']

@@ -1,0 +1,7 @@
+{
+  "extends": "@flycome/typescript-config/nestjs.json",
+  "compilerOptions": {
+    "outDir": "dist"
+  },
+  "include": ["src", "prisma.config.ts"]
+}

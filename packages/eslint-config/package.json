@@ -1,0 +1,26 @@
+{
+  "name": "@flycome/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base": "./base.js",
+    "./nestjs": "./nestjs.js",
+    "./nextjs": "./nextjs.js",
+    "./expo": "./expo.js"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint-config-expo": "~58.0.4",
+    "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "^10.1.8",
+    "typescript-eslint": "^8.77.0"
+  },
+  "peerDependencies": {
+    "eslint": "^9.39.5"
+  },
+  "devDependencies": {
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,11 @@
+// The connection URL lives in prisma.config.ts (CLI) and src/prisma/prisma.service.ts (runtime).
+// After editing this file run `pnpm db:migrate` and commit the generated migration.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
