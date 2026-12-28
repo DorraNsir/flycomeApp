@@ -52,7 +52,8 @@ const withToken = (token: string) => ({ Authorization: `Bearer ${token}` });
 /** Calls the routes that need a logged-in repairer. Get it from `useSession`. */
 export interface ApiClient {
   get: <T>(path: string) => Promise<T>;
-  post: <T>(path: string, body: unknown) => Promise<T>;
+  post: <T>(path: string, body?: unknown) => Promise<T>;
+  put: <T>(path: string, body: unknown) => Promise<T>;
 }
 
 export function createApiClient(token: string, onUnauthorized: () => void): ApiClient {
@@ -70,7 +71,8 @@ export function createApiClient(token: string, onUnauthorized: () => void): ApiC
   }
   return {
     get: (path) => send(path),
-    post: (path, body) => send(path, { method: 'POST', body: JSON.stringify(body) }),
+    post: (path, body = {}) => send(path, { method: 'POST', body: JSON.stringify(body) }),
+    put: (path, body) => send(path, { method: 'PUT', body: JSON.stringify(body) }),
   };
 }
 

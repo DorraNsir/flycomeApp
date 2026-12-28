@@ -140,15 +140,27 @@ model Repair {
   @@index([clientId])
 }
 
+enum PartSource {
+  STOCK
+  SUPPLIER
+}
+
 model RepairPart {
-  id       String @id @default(uuid())
-  repairId String
-  fault    String
-  price    Int?
+  id            String      @id @default(uuid())
+  repairId      String
+  /// Kind of part: a hardware key of FAULT_LABELS in @flycome/shared.
+  fault         String
+  /// Price for the client.
+  price         Int?
+  source        PartSource?
+  supplierName  String      @default("")
+  /// Price paid by the repairer.
+  purchasePrice Int?
+  receivedAt    DateTime?
 
   repair Repair @relation(fields: [repairId], references: [id], onDelete: Cascade)
 
-  @@index([repairId])
+  @@unique([repairId, fault])
 }
 
 /// Money received from the client. The cash register will be built from these rows.

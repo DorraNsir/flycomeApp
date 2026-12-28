@@ -1,4 +1,5 @@
 import {
+  amountDue,
   faultLabel,
   formatMoney,
   REPAIR_STAGES,
@@ -20,9 +21,10 @@ import { colors, radius } from '@/lib/theme';
 import { useFocusQuery } from '@/lib/use-focus-query';
 
 export default function RepairListScreen() {
-  const params = useLocalSearchParams<{ stage: string }>();
-  const stage: RepairStage =
-    params.stage in REPAIR_STAGES ? (params.stage as RepairStage) : 'diagnosis';
+  const params = useLocalSearchParams<{ stage?: string }>();
+  const stage: RepairStage = Object.hasOwn(REPAIR_STAGES, params.stage ?? '')
+    ? (params.stage as RepairStage)
+    : 'diagnosis';
   const { client } = useSession();
   const insets = useSafeAreaInsets();
 
@@ -79,7 +81,7 @@ export default function RepairListScreen() {
 function RepairCard({ repair }: { repair: RepairListItem }) {
   const router = useRouter();
   const { quote, client } = repair;
-  const due = quote.total - repair.paid;
+  const due = amountDue(repair);
   return (
     <Pressable
       accessibilityRole="button"
@@ -101,7 +103,11 @@ function RepairCard({ repair }: { repair: RepairListItem }) {
       <View style={styles.line}>
         <StatusBadge status={repair.status} />
         <Text style={styles.price}>
-          {!quote.isComplete ? 'Devis à compléter' : due > 0 ? `Reste ${formatMoney(due)}` : 'Payé'}
+          {!quote.isComplete
+            ? 'Devis à compléter'
+            : due > 0
+              ? `Reste ${formatMoney(due)}`
+              : 'Soldé'}
         </Text>
       </View>
       <Text style={styles.date}>{formatDateTime(repair.createdAt)}</Text>

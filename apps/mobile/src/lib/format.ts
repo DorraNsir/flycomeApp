@@ -1,3 +1,5 @@
+import { MILLIMES_PER_DINAR } from '@flycome/shared';
+
 const pad = (value: number) => String(value).padStart(2, '0');
 
 /** "28/12/2026 à 09:05", in the time zone of the phone. */
@@ -5,4 +7,14 @@ export function formatDateTime(iso: string): string {
   const date = new Date(iso);
   const day = `${pad(date.getDate())}/${pad(date.getMonth() + 1)}/${date.getFullYear()}`;
   return `${day} à ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+}
+
+/** Text of an amount input: 180500 -> "180,5". */
+export function moneyInput(millimes: number | null): string {
+  return millimes === null ? '' : String(millimes / MILLIMES_PER_DINAR).replace('.', ',');
+}
+
+/** Result of `parseMoney`, with an amount that is not valid yet counted as unknown. */
+export function knownAmount(amount: number | null): number | null {
+  return Number.isNaN(amount) ? null : amount;
 }

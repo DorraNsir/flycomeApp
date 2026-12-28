@@ -152,6 +152,60 @@ export function computeQuote(repair: {
   };
 }
 
+export const PART_SOURCES = ['STOCK', 'SUPPLIER'] as const;
+export type PartSource = (typeof PART_SOURCES)[number];
+export const PART_SOURCE_LABELS: Record<PartSource, string> = {
+  STOCK: 'Mon stock',
+  SUPPLIER: 'Autre fournisseur',
+};
+
+/** Quote changed after the creation, until the device is handed over (REP-16). */
+export const updateQuoteSchema = z.object({
+  parts: z
+    .array(
+      z.object({
+        fault: z
+          .string()
+          .refine((fault) => Object.hasOwn(FAULT_LABELS.HARD, fault), 'Pièce inconnue'),
+        price: amount.nullable(),
+        /** Null while the repairer does not know where the part comes from. */
+        source: z.enum(PART_SOURCES).nullable(),
+        supplierName: z.string().trim().max(100, '100 caractères maximum'),
+        purchasePrice: amount.nullable(),
+      }),
+    )
+    .max(20)
+    .refine((parts) => !hasDuplicates(parts.map((part) => part.fault)), 'Pièce en double'),
+  laborPrice: amount.nullable(),
+});
+export type UpdateQuoteRequest = z.output<typeof updateQuoteSchema>;
+
+/** The steps that only need a confirmation. */
+export const repairStepSchema = z.object({
+  step: z.enum(['START_DIAGNOSIS', 'ACCEPT_QUOTE', 'FINISH']),
+});
+export type RepairStep = z.output<typeof repairStepSchema>['step'];
+
+/**
+ * Money received when the device is handed over (REP-21) or later (REP-22).
+ * `expectedDue` is what the app showed: a request sent twice is refused, not counted twice.
+ */
+export const repairPaymentSchema = z.object({
+  amount,
+  method: z.enum(PAYMENT_METHODS),
+  expectedDue: z.number().int().min(0),
+});
+export type RepairPaymentRequest = z.output<typeof repairPaymentSchema>;
+
+/** The part still has to arrive before the repair can start. */
+export function isPartMissing(part: { source: PartSource | null; isReceived: boolean }): boolean {
+  return part.source !== 'STOCK' && !part.isReceived;
+}
+
+export function amountDue(repair: { quote: Quote; paid: number }): number {
+  return Math.max(0, repair.quote.total - repair.paid);
+}
+
 export const repairListQuerySchema = z.object({
   stage: z.enum(Object.keys(REPAIR_STAGES) as [RepairStage, ...RepairStage[]]),
   /** `nextCursor` of the previous page. */
@@ -196,10 +250,23 @@ export interface RepairPage {
   nextCursor: number | null;
 }
 
+export interface RepairPart {
+  id: string;
+  /** Key of FAULT_LABELS.HARD: the kind of part. */
+  fault: string;
+  /** For the client. */
+  price: number | null;
+  source: PartSource | null;
+  supplierName: string;
+  /** Paid by the repairer. */
+  purchasePrice: number | null;
+  isReceived: boolean;
+}
+
 export interface RepairDetail extends RepairListItem {
   note: string;
   laborPrice: number | null;
-  parts: { id: string; fault: string; price: number | null }[];
+  parts: RepairPart[];
   payments: { id: string; amount: number; method: PaymentMethod; createdAt: string }[];
   /** Status changes, oldest first. */
   events: { id: string; status: RepairStatus; createdAt: string }[];

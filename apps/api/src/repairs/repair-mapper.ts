@@ -1,6 +1,13 @@
-import { computeQuote, type RepairDetail, type RepairListItem } from '@flycome/shared';
+import {
+  computeQuote,
+  FAULT_LABELS,
+  type RepairDetail,
+  type RepairListItem,
+} from '@flycome/shared';
 
 import type { Prisma } from '../generated/prisma/client.js';
+
+const PART_ORDER = Object.keys(FAULT_LABELS.HARD);
 
 export const clientSelect = {
   id: true,
@@ -17,7 +24,7 @@ export const listInclude = {
 
 export const detailInclude = {
   client: { select: clientSelect },
-  parts: { select: { id: true, fault: true, price: true } },
+  parts: true,
   payments: {
     select: { id: true, amount: true, method: true, createdAt: true },
     orderBy: { createdAt: 'asc' },
@@ -52,8 +59,17 @@ export function toDetail(row: DetailRow): RepairDetail {
     ...toListItem(row),
     note: row.note,
     laborPrice: row.laborPrice,
-    // In the order the faults were ticked.
-    parts: row.parts.sort((a, b) => row.faults.indexOf(a.fault) - row.faults.indexOf(b.fault)),
+    parts: row.parts
+      .map((part) => ({
+        id: part.id,
+        fault: part.fault,
+        price: part.price,
+        source: part.source,
+        supplierName: part.supplierName,
+        purchasePrice: part.purchasePrice,
+        isReceived: part.receivedAt !== null,
+      }))
+      .sort((a, b) => PART_ORDER.indexOf(a.fault) - PART_ORDER.indexOf(b.fault)),
     payments: row.payments.map((payment) => ({
       ...payment,
       createdAt: payment.createdAt.toISOString(),

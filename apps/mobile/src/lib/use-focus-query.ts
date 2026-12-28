@@ -58,5 +58,14 @@ export function useFocusQuery<T>(load: () => Promise<T>) {
     setIsRefreshing(false);
   }, [run]);
 
-  return { data, error, isRefreshing, refresh };
+  /** Shows data received another way, e.g. in the answer to a change. */
+  const replace = useCallback((next: T) => {
+    // An older request still running must not overwrite it.
+    latest.current++;
+    isLoading.current = false;
+    setData(next);
+    setError(null);
+  }, []);
+
+  return { data, error, isRefreshing, refresh, replace };
 }

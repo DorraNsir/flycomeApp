@@ -29,6 +29,7 @@ import { FormError } from '@/components/form-error';
 import { Screen } from '@/components/screen';
 import { FieldError, TextField } from '@/components/text-field';
 import { ApiError } from '@/lib/api';
+import { knownAmount } from '@/lib/format';
 import { useSession } from '@/lib/session';
 import { colors } from '@/lib/theme';
 import { errorMessage } from '@/lib/use-focus-query';
@@ -98,9 +99,6 @@ function toRequest(form: Form) {
   };
 }
 
-/** Amounts that are not valid yet count as unknown in the live total. */
-const known = (amount: number | null) => (Number.isNaN(amount) ? null : amount);
-
 export default function NewRepairScreen() {
   const router = useRouter();
   const { client: api } = useSession();
@@ -150,10 +148,10 @@ export default function NewRepairScreen() {
 
   const request = toRequest(form);
   const quote = computeQuote({
-    laborPrice: known(request.laborPrice),
-    parts: request.parts.map((part) => ({ price: known(part.price) })),
+    laborPrice: knownAmount(request.laborPrice),
+    parts: request.parts.map((part) => ({ price: knownAmount(part.price) })),
   });
-  const deposit = known(request.deposit?.amount ?? null) ?? 0;
+  const deposit = knownAmount(request.deposit?.amount ?? null) ?? 0;
   const suggestions = suggestModels(form.brand, form.model).filter((model) => model !== form.model);
   const faultOptions = Object.entries(FAULT_LABELS[form.faultType]).map(([value, label]) => ({
     value,
