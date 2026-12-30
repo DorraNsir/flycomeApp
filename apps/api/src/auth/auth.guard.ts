@@ -20,7 +20,7 @@ interface AuthenticatedRequest extends Request {
 @Injectable()
 export class AuthGuard implements CanActivate {
   /** Null accepts every role. */
-  protected readonly role: Account['role'] | null = null;
+  protected readonly roles: Account['role'][] | null = null;
 
   constructor(private readonly auth: AuthService) {}
 
@@ -30,7 +30,7 @@ export class AuthGuard implements CanActivate {
     const account = token ? await this.auth.findByToken(token) : null;
     if (!token || !account) throw new UnauthorizedException('Votre session a expiré');
 
-    if (this.role && account.role !== this.role) {
+    if (this.roles && !this.roles.includes(account.role)) {
       throw new ForbiddenException('Accès non autorisé');
     }
 
@@ -42,12 +42,18 @@ export class AuthGuard implements CanActivate {
 
 @Injectable()
 export class RepairerGuard extends AuthGuard {
-  protected override readonly role = 'REPAIRER';
+  protected override readonly roles: Account['role'][] = ['REPAIRER'];
 }
 
 @Injectable()
 export class SuperAdminGuard extends AuthGuard {
-  protected override readonly role = 'SUPER_ADMIN';
+  protected override readonly roles: Account['role'][] = ['SUPER_ADMIN'];
+}
+
+/** The staff of a shop, and the super admin who has the same functions for every shop. */
+@Injectable()
+export class ShopGuard extends AuthGuard {
+  protected override readonly roles: Account['role'][] = ['SUPER_ADMIN', 'BOUTIQUE_ADMIN'];
 }
 
 /** The logged-in account. Its type is the one of the guard on the route. */

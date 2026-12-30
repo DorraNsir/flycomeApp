@@ -130,7 +130,10 @@ function LimitForm({ repairer, save }: SectionProps) {
   );
 }
 
-const FORMS: Record<CreditEntryKind, { title: string; label: string; button: string }> = {
+/** An order is the only entry not made here. */
+type TypedKind = Exclude<CreditEntryKind, 'ORDER'>;
+
+const FORMS: Record<TypedKind, { title: string; label: string; button: string }> = {
   PAYMENT: { title: 'Enregistrer un paiement', label: 'Montant reçu', button: 'Encaisser' },
   OPENING: {
     title: CREDIT_ENTRY_LABELS.OPENING,
@@ -139,7 +142,7 @@ const FORMS: Record<CreditEntryKind, { title: string; label: string; button: str
   },
 };
 
-function EntryForm({ kind, repairer, save }: SectionProps & { kind: CreditEntryKind }) {
+function EntryForm({ kind, repairer, save }: SectionProps & { kind: TypedKind }) {
   const { client } = useSession();
   const [typed, setTyped] = useState('');
   const [method, setMethod] = useState<PaymentMethod>('CASH');
@@ -235,7 +238,10 @@ function History({ repairer, save }: SectionProps) {
         return (
           <View key={entry.id} style={styles.entry}>
             <View style={styles.line}>
-              <Text style={[styles.kind, struck]}>{CREDIT_ENTRY_LABELS[entry.kind]}</Text>
+              <Text style={[styles.kind, struck]}>
+                {CREDIT_ENTRY_LABELS[entry.kind]}
+                {entry.orderReference && ` ${entry.orderReference}`}
+              </Text>
               <Text style={[styles.kind, struck]}>
                 {entry.kind === 'PAYMENT' ? '-' : '+'}
                 {formatMoney(entry.amount)}
@@ -248,7 +254,7 @@ function History({ repairer, save }: SectionProps) {
               </Text>
               {isCancelled ? (
                 <Text style={styles.note}>Annulé</Text>
-              ) : (
+              ) : entry.kind === 'ORDER' ? null : (
                 <Pressable accessibilityRole="button" hitSlop={12} onPress={() => cancel(entry)}>
                   <Text style={styles.cancel}>Annuler</Text>
                 </Pressable>

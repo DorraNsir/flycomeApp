@@ -5,10 +5,14 @@ import {
   type AccessoryFilters,
   type AccessoryPage,
   type AccessorySort,
+  type AddToCartRequest,
+  type Cart,
   formatMoney,
+  MAX_QUANTITY,
 } from '@flycome/shared';
+import { useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { ActivityIndicator, FlatList, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Alert, FlatList, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/button';
@@ -16,10 +20,11 @@ import { Card } from '@/components/card';
 import { Chips } from '@/components/chips';
 import { LoadError } from '@/components/load-error';
 import { ScreenHeader } from '@/components/screen-header';
+import { Stepper } from '@/components/stepper';
 import { StockLabel } from '@/components/stock-label';
 import { useSession } from '@/lib/session';
 import { colors, radius } from '@/lib/theme';
-import { useFocusQuery } from '@/lib/use-focus-query';
+import { errorMessage, useFocusQuery } from '@/lib/use-focus-query';
 
 type FilterName = 'family' | 'brand' | 'connector';
 type Selection = Partial<Record<FilterName, string>>;
@@ -37,7 +42,13 @@ const SORT_OPTIONS = ACCESSORY_SORTS.map((value) => ({
 /** Accessories with their filters (REP-29). */
 export default function AccessoriesScreen() {
   const { client } = useSession();
+  const router = useRouter();
   const insets = useSafeAreaInsets();
+  // Chosen quantities, kept while the filters change.
+  const [chosenItems, setChosenItems] = useState<
+    Record<string, { price: number; quantity: number }>
+  >({});
+  const [isAdding, setIsAdding] = useState(false);
   const [selection, setSelection] = useState<Selection>({});
   const [sort, setSort] = useState<AccessorySort>('name');
   const [isFiltering, setIsFiltering] = useState(false);
@@ -76,6 +87,25 @@ export default function AccessoriesScreen() {
       // Scrolling again retries.
     }
     setIsLoadingMore(false);
+  }
+
+  const items = Object.entries(chosenItems).filter(([, { quantity }]) => quantity > 0);
+  const pieces = items.reduce((sum, [, { quantity }]) => sum + quantity, 0);
+  const total = items.reduce((sum, [, { price, quantity }]) => sum + price * quantity, 0);
+
+  async function addToCart() {
+    setIsAdding(true);
+    const request: AddToCartRequest = {
+      items: items.map(([productId, { quantity }]) => ({ productId, quantity, repairId: null })),
+    };
+    try {
+      await client.post<Cart>('/cart/items', request);
+      setChosenItems({});
+      router.push('/panier');
+    } catch (failure) {
+      Alert.alert('Panier', errorMessage(failure));
+    }
+    setIsAdding(false);
   }
 
   const toggle = (name: FilterName, value: string) =>
@@ -126,7 +156,19 @@ export default function AccessoriesScreen() {
         contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + 24 }]}
         data={pages.flatMap((page) => page.items)}
         keyExtractor={(accessory) => accessory.id}
-        renderItem={({ item }) => <AccessoryCard accessory={item} />}
+        renderItem={({ item }) => (
+          <AccessoryCard
+            accessory={item}
+            quantity={chosenItems[item.id]?.quantity ?? 0}
+            onQuantity={(quantity) =>
+              setChosenItems((current) => ({
+                ...current,
+                [item.id]: { price: item.price, quantity },
+              }))
+            }
+          />
+        )}
+        extraData={chosenItems}
         refreshing={isRefreshing}
         onRefresh={refresh}
         onEndReached={loadMore}
@@ -140,11 +182,26 @@ export default function AccessoriesScreen() {
         }
         ListFooterComponent={isLoadingMore ? <ActivityIndicator color={colors.black} /> : undefined}
       />
+      {pieces > 0 && (
+        <View style={[styles.bar, { paddingBottom: insets.bottom + 12 }]}>
+          <Button
+            title={`Ajouter ${pieces} article${pieces > 1 ? 's' : ''} · ${formatMoney(total)}`}
+            onPress={addToCart}
+            loading={isAdding}
+          />
+        </View>
+      )}
     </View>
   );
 }
 
-function AccessoryCard({ accessory }: { accessory: Accessory }) {
+interface AccessoryCardProps {
+  accessory: Accessory;
+  quantity: number;
+  onQuantity: (quantity: number) => void;
+}
+
+function AccessoryCard({ accessory, quantity, onQuantity }: AccessoryCardProps) {
   const { name, price, family, color, reference, inStock } = accessory;
   return (
     <View style={styles.card}>
@@ -153,7 +210,10 @@ function AccessoryCard({ accessory }: { accessory: Accessory }) {
         <Text style={styles.price}>{formatMoney(price)}</Text>
       </View>
       <Text style={styles.text}>{[family, color, reference].filter(Boolean).join(' · ')}</Text>
-      <StockLabel inStock={inStock} />
+      <View style={styles.bottom}>
+        <StockLabel inStock={inStock} />
+        <Stepper label={name} value={quantity} min={0} max={MAX_QUANTITY} onChange={onQuantity} />
+      </View>
     </View>
   );
 }
@@ -174,6 +234,8 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
     backgroundColor: colors.white,
   },
+  bar: { paddingHorizontal: 16, paddingTop: 12, backgroundColor: colors.white },
+  bottom: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
   line: { flexDirection: 'row', justifyContent: 'space-between', gap: 12 },
   name: { flex: 1, fontSize: 15, fontWeight: '800', color: colors.text },
   price: { fontSize: 16, fontWeight: '900', color: colors.text },

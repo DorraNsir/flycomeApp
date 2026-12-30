@@ -61,13 +61,17 @@ export interface RepairerAccount {
   boutique: Boutique;
 }
 
+export type StaffRole = 'SUPER_ADMIN' | 'BOUTIQUE_ADMIN';
+
 /** Someone who works for Flycom. */
 export interface StaffAccount {
-  role: 'SUPER_ADMIN';
+  role: StaffRole;
   id: string;
   identifier: string;
   firstName: string;
   lastName: string;
+  /** The only shop this person sees. Null for a super admin, who sees them all. */
+  boutique: Boutique | null;
 }
 
 export type Account = RepairerAccount | StaffAccount;

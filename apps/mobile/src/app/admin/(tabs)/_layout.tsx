@@ -1,30 +1,32 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Tabs } from 'expo-router';
+import type { ComponentProps } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { Blink } from '@/components/blink';
 import { useAdminSummary } from '@/lib/admin-summary';
+import { useSession } from '@/lib/session';
+import { useShop } from '@/lib/shop';
 import { colors } from '@/lib/theme';
 
 // Without it, the router does not open the first tab after login.
-export const unstable_settings = { anchor: 'clients' };
+export const unstable_settings = { anchor: 'demandes' };
 
-interface IconProps {
+interface BadgeIconProps {
+  name: ComponentProps<typeof Ionicons>['name'];
   focused: boolean;
   size: number;
+  count?: number;
+  blinks?: boolean;
 }
 
-const iconColor = (focused: boolean) => (focused ? colors.yellow : colors.textOnDarkMuted);
-
-/** The badge blinks until the new sign-ups are opened, and stays until they are decided. */
-function ClientsIcon({ focused, size }: IconProps) {
-  const { summary, unseen } = useAdminSummary();
+function BadgeIcon({ name, focused, size, count = 0, blinks = false }: BadgeIconProps) {
   return (
     <View>
-      <Ionicons name="people" color={iconColor(focused)} size={size} />
-      {summary && summary.pending > 0 && (
-        <Blink active={unseen > 0} style={styles.badge}>
-          <Text style={styles.count}>{summary.pending > 99 ? '99+' : summary.pending}</Text>
+      <Ionicons name={name} color={focused ? colors.yellow : colors.textOnDarkMuted} size={size} />
+      {count > 0 && (
+        <Blink active={blinks} style={styles.badge}>
+          <Text style={styles.count}>{count > 99 ? '99+' : count}</Text>
         </Blink>
       )}
     </View>
@@ -32,6 +34,9 @@ function ClientsIcon({ focused, size }: IconProps) {
 }
 
 export default function AdminTabsLayout() {
+  const { account } = useSession();
+  const { summary, unseen } = useAdminSummary();
+  const { checks, orders } = useShop();
   return (
     <Tabs
       backBehavior="initialRoute"
@@ -44,16 +49,39 @@ export default function AdminTabsLayout() {
       }}
     >
       <Tabs.Screen
-        name="clients"
-        options={{ title: 'Clients', tabBarIcon: (props) => <ClientsIcon {...props} /> }}
+        name="demandes"
+        options={{
+          title: 'Demandes',
+          tabBarIcon: (props) => (
+            <BadgeIcon {...props} name="help-circle" count={checks} blinks={checks > 0} />
+          ),
+        }}
       />
+      <Tabs.Screen
+        name="commandes"
+        options={{
+          title: 'Commandes',
+          tabBarIcon: (props) => <BadgeIcon {...props} name="receipt" count={orders} />,
+        }}
+      />
+      {/* Approvals and credit are for the super admin only (BOU-13). */}
+      <Tabs.Protected guard={account?.role === 'SUPER_ADMIN'}>
+        <Tabs.Screen
+          name="clients"
+          options={{
+            title: 'Clients',
+            // Blinks until the new sign-ups are opened, and stays until they are decided.
+            tabBarIcon: (props) => (
+              <BadgeIcon {...props} name="people" count={summary?.pending} blinks={unseen > 0} />
+            ),
+          }}
+        />
+      </Tabs.Protected>
       <Tabs.Screen
         name="compte"
         options={{
           title: 'Compte',
-          tabBarIcon: ({ focused, size }: IconProps) => (
-            <Ionicons name="person-circle" color={iconColor(focused)} size={size} />
-          ),
+          tabBarIcon: (props) => <BadgeIcon {...props} name="person-circle" />,
         }}
       />
     </Tabs>

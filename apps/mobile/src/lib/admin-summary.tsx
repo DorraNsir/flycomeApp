@@ -1,26 +1,11 @@
 import type { AdminSummary } from '@flycome/shared';
-import {
-  createContext,
-  type ReactNode,
-  use,
-  useCallback,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-} from 'react';
-import { AppState, Vibration } from 'react-native';
+import { createContext, type ReactNode, use, useMemo } from 'react';
 
 import { useSession } from './session';
-import { errorMessage } from './use-focus-query';
-
-const POLL_MS = 15_000;
+import { usePolled } from './use-polled';
 
 interface AdminSummaryValue {
   summary: AdminSummary | null;
-  /** The shop the super admin is looking at. Null for the whole network (SA-10). */
-  boutiqueId: string | null;
-  selectBoutique: (id: string | null) => void;
   /** Sign-ups that arrived since their shop was last opened. */
   unseen: number;
   error: string | null;
@@ -34,61 +19,19 @@ const AdminSummaryContext = createContext<AdminSummaryValue | null>(null);
 const countUnseen = (summary: AdminSummary) =>
   summary.boutiques.reduce((sum, boutique) => sum + boutique.unseen, 0);
 
-/** Counters of the super admin, checked again every 15 seconds while the app is open (SA-01). */
+/** Repairer accounts of the super admin (SA-01). Stays empty for the admin of a shop. */
 export function AdminSummaryProvider({ children }: { children: ReactNode }) {
-  const { client } = useSession();
-  const [summary, setSummary] = useState<AdminSummary | null>(null);
-  const [boutiqueId, selectBoutique] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  // Only the answer of the latest request is kept.
-  const latest = useRef(0);
-  const lastUnseen = useRef<number | null>(null);
-
-  const replace = useCallback((next: AdminSummary) => {
-    latest.current++;
-    const unseen = countUnseen(next);
-    if (lastUnseen.current !== null && unseen > lastUnseen.current) Vibration.vibrate();
-    lastUnseen.current = unseen;
-    setSummary(next);
-    setError(null);
-  }, []);
-
-  const refresh = useCallback((): Promise<void> => {
-    const request = ++latest.current;
-    return client.get<AdminSummary>('/admin/summary').then(
-      (next) => {
-        if (request === latest.current) replace(next);
-      },
-      (failure: unknown) => {
-        if (request === latest.current) setError(errorMessage(failure));
-      },
-    );
-  }, [client, replace]);
-
-  useEffect(() => {
-    const check = () => {
-      if (AppState.currentState === 'active') void refresh();
-    };
-    void refresh();
-    const timer = setInterval(check, POLL_MS);
-    const subscription = AppState.addEventListener('change', check);
-    return () => {
-      clearInterval(timer);
-      subscription.remove();
-    };
-  }, [refresh]);
+  const { account, client } = useSession();
+  const isAllowed = account?.role === 'SUPER_ADMIN';
+  const load = useMemo(
+    () => (isAllowed ? () => client.get<AdminSummary>('/admin/summary') : null),
+    [client, isAllowed],
+  );
+  const { data: summary, error, refresh, replace } = usePolled(load, countUnseen);
 
   const value = useMemo(
-    () => ({
-      summary,
-      boutiqueId,
-      selectBoutique,
-      unseen: summary ? countUnseen(summary) : 0,
-      error,
-      refresh,
-      replace,
-    }),
-    [summary, boutiqueId, error, refresh, replace],
+    () => ({ summary, unseen: summary ? countUnseen(summary) : 0, error, refresh, replace }),
+    [summary, error, refresh, replace],
   );
   return <AdminSummaryContext value={value}>{children}</AdminSummaryContext>;
 }

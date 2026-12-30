@@ -5,5 +5,6 @@ export * from './credit.js';
 export * from './devices.js';
 export * from './health.js';
 export * from './money.js';
+export * from './orders.js';
 export * from './repairs.js';
 export * from './model-search.js';

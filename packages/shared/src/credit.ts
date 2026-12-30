@@ -28,11 +28,12 @@ export function isPro({ proUntil }: { proUntil: string | null }): boolean {
 }
 
 /** `OPENING` is what the repairer already owed before using the app. */
-export const CREDIT_ENTRY_KINDS = ['OPENING', 'PAYMENT'] as const;
+export const CREDIT_ENTRY_KINDS = ['OPENING', 'PAYMENT', 'ORDER'] as const;
 export type CreditEntryKind = (typeof CREDIT_ENTRY_KINDS)[number];
 export const CREDIT_ENTRY_LABELS: Record<CreditEntryKind, string> = {
   OPENING: "Dette avant l'application",
   PAYMENT: 'Paiement reçu',
+  ORDER: 'Commande à crédit',
 };
 
 /** Cancelled entries stay visible and no longer count (RG-11). */
@@ -42,6 +43,8 @@ export interface CreditEntry {
   amount: number;
   /** Only for payments. */
   method: PaymentMethod | null;
+  /** Only for orders, e.g. C-0001. */
+  orderReference: string | null;
   createdAt: string;
   cancelledAt: string | null;
 }

@@ -1,11 +1,14 @@
 import { formatMoney, type PartOffer } from '@flycome/shared';
+import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
+import { Button } from './button';
 import { StockLabel } from './stock-label';
 import { colors } from '@/lib/theme';
 
 /** One offer for a model: quality, frame, color, price, stock and other models (REP-27). */
 export function PartOfferRow({ offer }: { offer: PartOffer }) {
+  const router = useRouter();
   const details = [
     offer.hasFrame === null ? null : offer.hasFrame ? 'Avec châssis' : 'Sans châssis',
     offer.color,
@@ -24,6 +27,11 @@ export function PartOfferRow({ offer }: { offer: PartOffer }) {
           Compatible aussi : {offer.compatible.map(({ name }) => name).join(', ')}
         </Text>
       )}
+      <Button
+        title="Ajouter au panier"
+        variant="light"
+        onPress={() => router.push({ pathname: '/panier/piece', params: { productId: offer.id } })}
+      />
     </View>
   );
 }

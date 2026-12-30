@@ -16,6 +16,8 @@ model Boutique {
   name      String
   repairers Repairer[]
   stocks    Stock[]
+  staff     Staff[]
+  orders    Order[]
 }
 
 enum RepairerStatus {
@@ -55,6 +57,8 @@ model Repairer {
 
   creditEntries CreditEntry[]
   missingModels MissingModel[]
+  cartItems     CartItem[]
+  orders        Order[]
   boutique      Boutique       @relation(fields: [boutiqueId], references: [id])
   patente       Patente?
   sessions      Session[]
@@ -69,6 +73,8 @@ enum CreditEntryKind {
   OPENING
   /// Reduces the debt.
   PAYMENT
+  /// An order paid on account. Adds to the debt.
+  ORDER
 }
 
 /// Everything that changed the debt of a repairer. Never deleted, only cancelled.
@@ -79,13 +85,16 @@ model CreditEntry {
   /// Always positive.
   amount        Int
   method        PaymentMethod?
-  createdById   String
+  /// Null for an order, made by the repairer.
+  createdById   String?
+  orderId       String?         @unique
   createdAt     DateTime        @default(now())
   cancelledById String?
   cancelledAt   DateTime?
 
   repairer    Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
-  createdBy   Staff    @relation("createdEntries", fields: [createdById], references: [id])
+  order       Order?   @relation(fields: [orderId], references: [id])
+  createdBy   Staff?   @relation("createdEntries", fields: [createdById], references: [id])
   cancelledBy Staff?   @relation("cancelledEntries", fields: [cancelledById], references: [id])
 
   @@index([repairerId, createdAt])
@@ -103,6 +112,7 @@ model Patente {
 
 enum StaffRole {
   SUPER_ADMIN
+  BOUTIQUE_ADMIN
 }
 
 /// Someone who works for Flycom. Created with `pnpm admin:create`.
@@ -114,11 +124,16 @@ model Staff {
   passwordHash String
   firstName    String
   lastName     String
+  /// Set for a boutique admin only. A CHECK in the migration requires it.
+  boutiqueId   String?
   createdAt    DateTime  @default(now())
 
+  boutique         Boutique?     @relation(fields: [boutiqueId], references: [id])
   sessions         Session[]
   createdEntries   CreditEntry[] @relation("createdEntries")
   cancelledEntries CreditEntry[] @relation("cancelledEntries")
+  answers          CartItem[]
+  validatedOrders  Order[]
 }
 
 /// Belongs to a repairer or to a staff member. A CHECK in the migration requires exactly one.
@@ -192,11 +207,13 @@ model Repair {
   createdAt  DateTime     @default(now())
   updatedAt  DateTime     @updatedAt
 
-  repairer Repairer        @relation(fields: [repairerId], references: [id], onDelete: Cascade)
-  client   Client          @relation(fields: [clientId], references: [id])
-  parts    RepairPart[]
-  payments RepairPayment[]
-  events   RepairEvent[]
+  repairer   Repairer        @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  client     Client          @relation(fields: [clientId], references: [id])
+  parts      RepairPart[]
+  payments   RepairPayment[]
+  events     RepairEvent[]
+  cartItems  CartItem[]
+  orderItems OrderItem[]
 
   @@unique([repairerId, number])
   @@index([repairerId, status])
@@ -295,8 +312,10 @@ model Product {
   createdAt DateTime        @default(now())
   updatedAt DateTime        @updatedAt
 
-  models ProductModel[]
-  stocks Stock[]
+  models     ProductModel[]
+  stocks     Stock[]
+  cartItems  CartItem[]
+  orderItems OrderItem[]
 
   @@index([category, isActive])
 }
@@ -337,4 +356,98 @@ model MissingModel {
   repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
 
   @@id([repairerId, query])
+}
+
+enum CartItemStatus {
+  CHECKING
+  AVAILABLE
+  UNAVAILABLE
+}
+
+/// A line of the cart, and the question it asks to the shop. The same part for two repairs is two lines.
+model CartItem {
+  id            String         @id @default(uuid())
+  repairerId    String
+  productId     String
+  /// Null for the stock of the repairer.
+  repairId      String?
+  quantity      Int
+  status        CartItemStatus @default(CHECKING)
+  requestedAt   DateTime       @default(now())
+  /// The part is kept until then. Only when AVAILABLE.
+  reservedUntil DateTime?
+  answeredById  String?
+  createdAt     DateTime       @default(now())
+
+  repairer   Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  product    Product  @relation(fields: [productId], references: [id])
+  repair     Repair?  @relation(fields: [repairId], references: [id], onDelete: SetNull)
+  answeredBy Staff?   @relation(fields: [answeredById], references: [id])
+
+  @@index([repairerId])
+  @@index([status, requestedAt])
+  @@index([productId, status])
+}
+
+enum OrderPaymentMode {
+  CASH
+  CREDIT
+}
+
+enum DeliveryMode {
+  COURIER
+  COMPANY
+}
+
+enum OrderStatus {
+  PENDING
+  VALIDATED
+}
+
+/// Amounts are in millimes and never change once the order is made.
+model Order {
+  id            String           @id @default(uuid())
+  /// Shown as C-0001.
+  number        Int              @unique @default(autoincrement())
+  repairerId    String
+  boutiqueId    String
+  status        OrderStatus      @default(PENDING)
+  paymentMode   OrderPaymentMode
+  deliveryMode  DeliveryMode
+  total         Int
+  /// Address of the repairer at the time of the order.
+  address       String
+  createdAt     DateTime         @default(now())
+  validatedAt   DateTime?
+  validatedById String?
+
+  repairer    Repairer     @relation(fields: [repairerId], references: [id])
+  boutique    Boutique     @relation(fields: [boutiqueId], references: [id])
+  validatedBy Staff?       @relation(fields: [validatedById], references: [id])
+  items       OrderItem[]
+  creditEntry CreditEntry?
+
+  @@index([repairerId, number])
+  @@index([boutiqueId, status, number])
+}
+
+model OrderItem {
+  id        String  @id @default(uuid())
+  orderId   String
+  productId String
+  repairId  String?
+  /// Copied from the product, which can change later.
+  label     String
+  models    String
+  reference String
+  quantity  Int
+  unitPrice Int
+  /// From 1. An order above 1000 DT can be split into several tickets.
+  ticket    Int     @default(1)
+
+  order   Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product Product @relation(fields: [productId], references: [id])
+  repair  Repair? @relation(fields: [repairId], references: [id], onDelete: SetNull)
+
+  @@index([orderId])
 }

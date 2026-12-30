@@ -41,6 +41,7 @@ const staffSelect = {
   identifier: true,
   firstName: true,
   lastName: true,
+  boutique: { select: { id: true, name: true } },
 } satisfies Prisma.StaffSelect;
 
 type AccountRow = Prisma.RepairerGetPayload<{ select: typeof accountSelect }>;
@@ -182,5 +183,6 @@ function toStaffAccount(row: Prisma.StaffGetPayload<{ select: typeof staffSelect
     identifier: row.identifier,
     firstName: row.firstName,
     lastName: row.lastName,
+    boutique: row.boutique,
   };
 }

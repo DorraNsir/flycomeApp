@@ -14,6 +14,7 @@ import type {
 
 import { generatePassword, hashPassword } from '../auth/credentials.js';
 import type { Prisma } from '../generated/prisma/client.js';
+import { orderReference } from '../orders/order-mapper.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 
 const PAGE_SIZE = 30;
@@ -119,13 +120,15 @@ export class AdminService {
           method: true,
           createdAt: true,
           cancelledAt: true,
+          order: { select: { number: true } },
         },
         orderBy: { createdAt: 'desc' },
         take: MAX_ENTRIES,
       }),
     ]);
-    const creditEntries = entries.map((entry): CreditEntry => ({
+    const creditEntries = entries.map(({ order, ...entry }): CreditEntry => ({
       ...entry,
+      orderReference: order && orderReference(order.number),
       createdAt: entry.createdAt.toISOString(),
       cancelledAt: entry.cancelledAt?.toISOString() ?? null,
     }));

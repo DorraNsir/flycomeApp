@@ -6,6 +6,7 @@ import {
 } from '@nestjs/common';
 import {
   type ApiErrorBody,
+  availableCredit,
   type CreditEntryKind,
   type CreditEntryRequest,
   formatMoney,
@@ -25,7 +26,7 @@ interface LockedAccount {
 }
 
 /** What an entry does to the debt. */
-const SIGN: Record<CreditEntryKind, 1 | -1> = { OPENING: 1, PAYMENT: -1 };
+const SIGN: Record<CreditEntryKind, 1 | -1> = { OPENING: 1, PAYMENT: -1, ORDER: 1 };
 
 /** 1 000 000 DT, well inside what the database column can hold. */
 const MAX_DEBT = 1_000_000_000;
@@ -74,6 +75,9 @@ export class CreditService {
       const entry = await tx.creditEntry.findFirst({ where: { id: entryId, repairerId } });
       if (!entry) throw new NotFoundException('Opération introuvable');
       if (entry.cancelledAt) throw outdated();
+      if (entry.kind === 'ORDER') {
+        throw new ConflictException("Une commande ne s'annule pas depuis le crédit");
+      }
 
       const next = debt - SIGN[entry.kind] * entry.amount;
       if (next < 0) {
@@ -102,15 +106,36 @@ export class CreditService {
     });
   }
 
+  /** Puts an order on the account of the repairer, within the limit (RG-02). */
+  async chargeOrder(
+    tx: Prisma.TransactionClient,
+    repairerId: string,
+    order: { id: string; total: number },
+  ): Promise<void> {
+    await lockRepairer(tx, repairerId);
+    const { debt, creditLimit } = await tx.repairer.findUniqueOrThrow({
+      where: { id: repairerId },
+      select: { debt: true, creditLimit: true },
+    });
+    const available = availableCredit({ debt, creditLimit });
+    if (order.total > available) {
+      throw new BadRequestException(
+        `Cette commande dépasse votre crédit disponible (${formatMoney(available)})`,
+      );
+    }
+    await tx.creditEntry.create({
+      data: { repairerId, kind: 'ORDER', amount: order.total, orderId: order.id },
+    });
+    await save(tx, repairerId, { creditLimit, debt: debt + order.total });
+  }
+
   /** Locks the account, so that two changes at the same time cannot lose one of them. */
   private async change(
     repairerId: string,
     apply: (tx: Prisma.TransactionClient, account: LockedAccount) => Promise<void>,
   ): Promise<void> {
     await this.prisma.$transaction(async (tx) => {
-      const locked = await tx.$queryRaw<unknown[]>`
-        SELECT 1 FROM "Repairer" WHERE "id" = ${repairerId} FOR UPDATE`;
-      if (locked.length === 0) throw new NotFoundException('Compte introuvable');
+      await lockRepairer(tx, repairerId);
       const account = await tx.repairer.findUniqueOrThrow({
         where: { id: repairerId },
         select: { status: true, creditLimit: true, debt: true, proUntil: true },
@@ -122,6 +147,13 @@ export class CreditService {
       await apply(tx, account);
     });
   }
+}
+
+/** Until the end of the transaction, nothing else changes the credit or the cart of the repairer. */
+export async function lockRepairer(tx: Prisma.TransactionClient, id: string): Promise<void> {
+  const locked = await tx.$queryRaw<unknown[]>`
+    SELECT 1 FROM "Repairer" WHERE "id" = ${id} FOR UPDATE`;
+  if (locked.length === 0) throw new NotFoundException('Compte introuvable');
 }
 
 async function save(

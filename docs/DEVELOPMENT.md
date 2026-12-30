@@ -110,16 +110,23 @@ super admin from the terminal:
 pnpm admin:create SA-01 <first name> <last name>   # prints the password, once
 ```
 
+Add a shop (`tunis`, `sousse`, `sfax`, `nabeul` or `gabes`) to create the admin of that shop instead. This
+account only sees the requests and orders of its shop, not the repairers' accounts or their credit:
+
+```bash
+pnpm admin:create NAB-01 <first name> <last name> nabeul
+```
+
 It runs the compiled API, so run `pnpm dev` or `pnpm build` first. Running it again for the same identifier
 gives a new password and logs that account out.
 
-The super admin logs in with the same form as the repairers and gets a separate space. Sign-ups are grouped by
+Admins log in with the same form as the repairers and get a separate space. For the super admin, sign-ups are grouped by
 Flycom shop, and the app checks for new ones every 15 seconds while it is open. There are no push
 notifications yet: they need a development build, not Expo Go. Approving an account shows its identifier and
 password once, with a button that prepares the WhatsApp message.
 
-The super admin also sets the credit limit of each repairer, records payments and offers Pro months. Orders do
-not exist yet, so the only debt is the one typed in as "Dette avant l'application". `Repairer.debt` must only be
+The super admin also sets the credit limit of each repairer, records payments and offers Pro months. The debt comes
+from the orders paid "Sur mon compte" and from the amount typed in as "Dette avant l'application". `Repairer.debt` must only be
 changed by `CreditService`, together with a credit entry.
 
 ## Catalogue
@@ -145,6 +152,18 @@ pnpm catalog:import catalog/demo.csv   # path from apps/api, or a full path
 
 The file is the whole catalogue: a product that is no longer in it is hidden, and the stock is replaced. If a
 line is wrong, nothing is imported and the mistakes are listed.
+
+## Cart and orders
+
+1. The repairer adds products to the cart. Each line is a request to their Flycom shop.
+2. The shop answers in the "Demandes" tab. A confirmed line is reserved for 2 hours (`RESERVATION_HOURS`),
+   then the repairer has to ask again. Changing the quantity also asks again.
+3. Ordering takes the confirmed lines only. It lowers the stock of the shop, never below 0, and adds the total to
+   the debt when it is paid on account, within the credit limit. The next catalogue import replaces the stock.
+4. The shop validates the order in the "Commandes" tab.
+
+Order numbers are shared by all shops and can have gaps. Couriers, delivery tracking, cancellation and loyalty
+points do not exist yet.
 
 ## Adding dependencies
 

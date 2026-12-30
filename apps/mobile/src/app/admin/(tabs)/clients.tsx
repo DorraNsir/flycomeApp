@@ -5,14 +5,12 @@ import { type ComponentProps, useState } from 'react';
 import { ActivityIndicator, Pressable, RefreshControl, StyleSheet, Text, View } from 'react-native';
 
 import { Blink } from '@/components/blink';
-import { Chips } from '@/components/chips';
+import { BoutiqueChips } from '@/components/boutique-chips';
 import { FormError } from '@/components/form-error';
 import { Screen } from '@/components/screen';
 import { useAdminSummary } from '@/lib/admin-summary';
+import { useShop } from '@/lib/shop';
 import { colors, radius } from '@/lib/theme';
-
-/** Value of the chip that shows the whole network. */
-const ALL = '';
 
 const TILES: { filter: RepairerFilter; icon: ComponentProps<typeof Ionicons>['name'] }[] = [
   { filter: 'active', icon: 'checkmark-circle' },
@@ -23,11 +21,12 @@ const TILES: { filter: RepairerFilter; icon: ComponentProps<typeof Ionicons>['na
 
 export default function AdminClientsScreen() {
   const router = useRouter();
-  const { summary, boutiqueId, selectBoutique, unseen, error, refresh } = useAdminSummary();
+  const { summary, unseen, error, refresh } = useAdminSummary();
+  const { selected: shop } = useShop();
   const [isRefreshing, setIsRefreshing] = useState(false);
   const arrivals = summary?.boutiques.filter((boutique) => boutique.unseen > 0) ?? [];
   const firstArrival = arrivals[0];
-  const selected = summary?.boutiques.find(({ id }) => id === boutiqueId);
+  const selected = summary?.boutiques.find(({ id }) => id === shop?.id);
   const counts = selected ?? summary;
 
   async function pullToRefresh() {
@@ -69,16 +68,7 @@ export default function AdminClientsScreen() {
         </Pressable>
       )}
 
-      {summary && (
-        <Chips
-          options={[
-            { value: ALL, label: 'Toutes' },
-            ...summary.boutiques.map(({ id, name }) => ({ value: id, label: name })),
-          ]}
-          selected={[selected?.id ?? ALL]}
-          onPress={(value) => selectBoutique(value === ALL ? null : value)}
-        />
-      )}
+      <BoutiqueChips />
 
       <Text style={styles.section}>{selected ? 'À valider' : 'À valider par boutique'}</Text>
       {!summary && !error && <ActivityIndicator color={colors.black} />}

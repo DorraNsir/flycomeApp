@@ -8,10 +8,15 @@ export function formatDate(iso: string): string {
   return `${pad(date.getDate())}/${pad(date.getMonth() + 1)}/${date.getFullYear()}`;
 }
 
+/** "09:05", in the time zone of the phone. */
+export function formatTime(iso: string): string {
+  const date = new Date(iso);
+  return `${pad(date.getHours())}:${pad(date.getMinutes())}`;
+}
+
 /** "28/12/2026 à 09:05", in the time zone of the phone. */
 export function formatDateTime(iso: string): string {
-  const date = new Date(iso);
-  return `${formatDate(iso)} à ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+  return `${formatDate(iso)} à ${formatTime(iso)}`;
 }
 
 /** Text of an amount input: 180500 -> "180,5". */
