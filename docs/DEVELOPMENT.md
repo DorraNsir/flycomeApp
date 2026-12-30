@@ -122,6 +122,30 @@ The super admin also sets the credit limit of each repairer, records payments an
 not exist yet, so the only debt is the one typed in as "Dette avant l'application". `Repairer.debt` must only be
 changed by `CreditService`, together with a credit entry.
 
+## Catalogue
+
+The products come from a CSV file, which can be edited in Excel or LibreOffice (separator `;`, UTF-8).
+[demo.csv](../apps/api/catalog/demo.csv) holds sample products: its prices, stock and compatibilities are
+invented.
+
+```bash
+pnpm catalog:import catalog/demo.csv   # path from apps/api, or a full path
+```
+
+| Column                                       | Content                                                                           |
+| -------------------------------------------- | --------------------------------------------------------------------------------- |
+| `reference`                                  | Unique. Identifies the product from one import to the next                        |
+| `type`                                       | `ecran`, `batterie`, `charge`, `camera`, `son`, `vitre`, `bouton` or `accessoire` |
+| `nom`                                        | Required for accessories                                                          |
+| `qualite`, `chassis`, `couleur`              | Optional. `chassis` is `oui`, `non` or empty                                      |
+| `prix`                                       | In dinars: `45` or `45,500`                                                       |
+| `modeles`                                    | Every model that takes the part: `Samsung Galaxy A03 \| Samsung Galaxy A03s`      |
+| `marque`, `famille`, `connectique`           | Filters of the accessories                                                        |
+| `tunis`, `sousse`, `sfax`, `nabeul`, `gabes` | Quantity in each shop. Empty means 0                                              |
+
+The file is the whole catalogue: a product that is no longer in it is hidden, and the stock is replaced. If a
+line is wrong, nothing is imported and the mistakes are listed.
+
 ## Adding dependencies
 
 ```bash

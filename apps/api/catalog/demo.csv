@@ -1,0 +1,2123 @@
+reference;type;nom;qualite;chassis;couleur;prix;modeles;marque;famille;connectique;tunis;sousse;sfax;nabeul;gabes
+LCD-0001;ecran;;Incell;non;Noir;36;Samsung Galaxy A03 | Samsung Galaxy A03s | Samsung Galaxy A02s;;;;4;2;5;2;9
+LCD-0002;ecran;;Star-X Premium;non;Noir;45;Samsung Galaxy A03 | Samsung Galaxy A03s | Samsung Galaxy A02s;;;;11;1;6;0;4
+LCD-0003;ecran;;Star-X Premium;oui;Noir;54;Samsung Galaxy A03 | Samsung Galaxy A03s | Samsung Galaxy A02s;;;;2;11;4;4;9
+BAT-0004;batterie;;Star-X Premium;;;20;Samsung Galaxy A03 | Samsung Galaxy A03s | Samsung Galaxy A02s;;;;0;4;9;0;10
+BAT-0005;batterie;;Original;;;38;Samsung Galaxy A03 | Samsung Galaxy A03s | Samsung Galaxy A02s;;;;7;0;0;1;10
+CHG-0006;charge;;Standard;;;12;Samsung Galaxy A02s;;;;1;0;7;6;11
+CAM-0007;camera;;Original;;;19;Samsung Galaxy A02s;;;;8;0;4;9;6
+VIT-0008;vitre;;Standard;;Noir;14;Samsung Galaxy A02s;;;;4;5;11;10;0
+BTN-0009;bouton;;Standard;;;7;Samsung Galaxy A02s;;;;0;0;9;0;9
+CHG-0010;charge;;Standard;;;12;Samsung Galaxy A03;;;;0;0;9;0;5
+SON-0011;son;;Standard;;;8;Samsung Galaxy A03;;;;7;0;0;9;0
+VIT-0012;vitre;;Standard;;Bleu;14;Samsung Galaxy A03;;;;10;0;0;0;0
+CHG-0013;charge;;Standard;;;12;Samsung Galaxy A03s;;;;3;7;0;5;2
+CAM-0014;camera;;Original;;;19;Samsung Galaxy A03s;;;;0;11;1;2;0
+VIT-0015;vitre;;Standard;;Blanc;14;Samsung Galaxy A03s;;;;2;0;5;5;1
+LCD-0016;ecran;;Incell;non;Noir;37;Samsung Galaxy A04 | Samsung Galaxy A04s | Samsung Galaxy A13;;;;4;0;3;2;4
+LCD-0017;ecran;;Star-X Premium;non;Noir;46;Samsung Galaxy A04 | Samsung Galaxy A04s | Samsung Galaxy A13;;;;5;0;0;4;8
+LCD-0018;ecran;;Star-X Premium;oui;Noir;56;Samsung Galaxy A04 | Samsung Galaxy A04s | Samsung Galaxy A13;;;;0;0;4;0;8
+BAT-0019;batterie;;Star-X Premium;;;20;Samsung Galaxy A04 | Samsung Galaxy A04s | Samsung Galaxy A13;;;;10;1;8;0;8
+BAT-0020;batterie;;Original;;;38;Samsung Galaxy A04 | Samsung Galaxy A04s | Samsung Galaxy A13;;;;12;0;7;9;10
+CHG-0021;charge;;Standard;;;12;Samsung Galaxy A04;;;;2;7;9;4;4
+SON-0022;son;;Standard;;;8;Samsung Galaxy A04;;;;6;3;0;0;0
+VIT-0023;vitre;;Standard;;Noir;14;Samsung Galaxy A04;;;;0;0;10;11;0
+CHG-0024;charge;;Standard;;;12;Samsung Galaxy A04s;;;;0;11;12;1;12
+CAM-0025;camera;;Original;;;19;Samsung Galaxy A04s;;;;0;2;8;8;2
+VIT-0026;vitre;;Standard;;Bleu;14;Samsung Galaxy A04s;;;;4;9;10;0;5
+BTN-0027;bouton;;Standard;;;7;Samsung Galaxy A04s;;;;2;12;8;6;5
+LCD-0028;ecran;;Incell;non;Noir;37;Samsung Galaxy A05;;;;2;5;7;10;2
+LCD-0029;ecran;;Star-X Premium;non;Noir;47;Samsung Galaxy A05;;;;12;1;10;5;0
+LCD-0030;ecran;;Star-X Premium;oui;Noir;57;Samsung Galaxy A05;;;;5;11;0;8;0
+BAT-0031;batterie;;Star-X Premium;;;21;Samsung Galaxy A05;;;;7;9;0;8;9
+CHG-0032;charge;;Standard;;;12;Samsung Galaxy A05;;;;9;0;0;4;6
+SON-0033;son;;Standard;;;8;Samsung Galaxy A05;;;;4;12;11;6;4
+VIT-0034;vitre;;Standard;;Blanc;14;Samsung Galaxy A05;;;;10;0;11;7;6
+LCD-0035;ecran;;Incell;non;Noir;38;Samsung Galaxy A05s;;;;12;10;0;9;5
+LCD-0036;ecran;;Star-X Premium;non;Noir;47;Samsung Galaxy A05s;;;;0;0;11;1;0
+LCD-0037;ecran;;Star-X Premium;oui;Noir;57;Samsung Galaxy A05s;;;;0;10;0;3;0
+BAT-0038;batterie;;Star-X Premium;;;21;Samsung Galaxy A05s;;;;11;0;12;8;1
+BAT-0039;batterie;;Original;;;39;Samsung Galaxy A05s;;;;0;1;5;1;3
+CHG-0040;charge;;Standard;;;12;Samsung Galaxy A05s;;;;3;0;11;10;0
+CAM-0041;camera;;Original;;;20;Samsung Galaxy A05s;;;;8;1;0;3;3
+VIT-0042;vitre;;Standard;;Noir;14;Samsung Galaxy A05s;;;;9;0;5;10;0
+LCD-0043;ecran;;Incell;non;Noir;38;Samsung Galaxy A06;;;;5;5;8;0;12
+LCD-0044;ecran;;Star-X Premium;non;Noir;48;Samsung Galaxy A06;;;;0;10;3;0;7
+LCD-0045;ecran;;Star-X Premium;oui;Noir;58;Samsung Galaxy A06;;;;5;7;0;0;9
+BAT-0046;batterie;;Star-X Premium;;;21;Samsung Galaxy A06;;;;6;12;11;1;4
+CHG-0047;charge;;Standard;;;12;Samsung Galaxy A06;;;;6;0;0;7;9
+SON-0048;son;;Standard;;;8;Samsung Galaxy A06;;;;2;3;5;12;0
+VIT-0049;vitre;;Standard;;Bleu;14;Samsung Galaxy A06;;;;4;2;7;0;0
+LCD-0050;ecran;;Incell;non;Noir;38;Samsung Galaxy A10 | Samsung Galaxy A10s;;;;4;0;0;0;0
+LCD-0051;ecran;;Star-X Premium;non;Noir;48;Samsung Galaxy A10 | Samsung Galaxy A10s;;;;0;4;1;9;8
+LCD-0052;ecran;;Star-X Premium;oui;Noir;58;Samsung Galaxy A10 | Samsung Galaxy A10s;;;;10;0;0;0;10
+BAT-0053;batterie;;Star-X Premium;;;21;Samsung Galaxy A10 | Samsung Galaxy A10s;;;;1;2;0;3;6
+CHG-0054;charge;;Standard;;;12;Samsung Galaxy A10;;;;0;0;4;11;0
+CAM-0055;camera;;Original;;;20;Samsung Galaxy A10;;;;0;5;12;0;8
+VIT-0056;vitre;;Standard;;Blanc;14;Samsung Galaxy A10;;;;0;0;0;0;2
+BTN-0057;bouton;;Standard;;;7;Samsung Galaxy A10;;;;9;7;3;0;0
+CHG-0058;charge;;Standard;;;12;Samsung Galaxy A10s;;;;8;8;8;8;0
+SON-0059;son;;Standard;;;8;Samsung Galaxy A10s;;;;11;10;8;10;0
+VIT-0060;vitre;;Standard;;Noir;14;Samsung Galaxy A10s;;;;0;0;7;0;6
+LCD-0061;ecran;;Incell;non;Noir;39;Samsung Galaxy A11;;;;0;10;2;6;0
+LCD-0062;ecran;;Star-X Premium;non;Noir;49;Samsung Galaxy A11;;;;12;8;0;2;7
+LCD-0063;ecran;;Star-X Premium;oui;Noir;59;Samsung Galaxy A11;;;;9;2;8;7;10
+BAT-0064;batterie;;Star-X Premium;;;21;Samsung Galaxy A11;;;;11;5;0;4;6
+CHG-0065;charge;;Standard;;;12;Samsung Galaxy A11;;;;1;6;9;1;0
+CAM-0066;camera;;Original;;;21;Samsung Galaxy A11;;;;11;1;0;1;0
+VIT-0067;vitre;;Standard;;Bleu;14;Samsung Galaxy A11;;;;5;0;1;0;0
+LCD-0068;ecran;;Incell;non;Noir;39;Samsung Galaxy A12;;;;0;7;8;5;6
+LCD-0069;ecran;;Star-X Premium;non;Noir;50;Samsung Galaxy A12;;;;7;9;7;0;6
+LCD-0070;ecran;;Star-X Premium;oui;Noir;60;Samsung Galaxy A12;;;;0;12;9;0;6
+BAT-0071;batterie;;Star-X Premium;;;21;Samsung Galaxy A12;;;;9;7;5;4;0
+CHG-0072;charge;;Standard;;;12;Samsung Galaxy A12;;;;12;5;7;10;7
+SON-0073;son;;Standard;;;8;Samsung Galaxy A12;;;;7;10;0;1;2
+VIT-0074;vitre;;Standard;;Blanc;14;Samsung Galaxy A12;;;;9;11;8;7;8
+CHG-0075;charge;;Standard;;;12;Samsung Galaxy A13;;;;0;1;0;1;10
+CAM-0076;camera;;Original;;;21;Samsung Galaxy A13;;;;2;10;6;5;2
+VIT-0077;vitre;;Standard;;Noir;14;Samsung Galaxy A13;;;;6;2;11;6;3
+BTN-0078;bouton;;Standard;;;7;Samsung Galaxy A13;;;;1;12;5;8;6
+LCD-0079;ecran;;Incell;non;Noir;40;Samsung Galaxy A14;;;;5;10;0;11;0
+LCD-0080;ecran;;Star-X Premium;non;Noir;51;Samsung Galaxy A14;;;;11;0;11;0;0
+LCD-0081;ecran;;Star-X Premium;oui;Noir;61;Samsung Galaxy A14;;;;7;12;0;4;11
+BAT-0082;batterie;;Star-X Premium;;;21;Samsung Galaxy A14;;;;2;11;0;4;6
+CHG-0083;charge;;Standard;;;12;Samsung Galaxy A14;;;;5;7;1;0;8
+SON-0084;son;;Standard;;;8;Samsung Galaxy A14;;;;0;4;3;0;0
+VIT-0085;vitre;;Standard;;Bleu;14;Samsung Galaxy A14;;;;11;1;0;12;5
+LCD-0086;ecran;;Incell;non;Noir;40;Samsung Galaxy A15;;;;0;0;12;11;8
+LCD-0087;ecran;;Star-X Premium;non;Noir;51;Samsung Galaxy A15;;;;0;5;5;1;12
+LCD-0088;ecran;;Star-X Premium;oui;Noir;62;Samsung Galaxy A15;;;;12;6;2;0;8
+BAT-0089;batterie;;Star-X Premium;;;21;Samsung Galaxy A15;;;;6;2;10;0;7
+CHG-0090;charge;;Standard;;;12;Samsung Galaxy A15;;;;12;7;12;7;12
+CAM-0091;camera;;Original;;;21;Samsung Galaxy A15;;;;9;10;5;2;5
+VIT-0092;vitre;;Standard;;Blanc;14;Samsung Galaxy A15;;;;0;11;4;4;2
+LCD-0093;ecran;;Incell;non;Noir;41;Samsung Galaxy A16;;;;3;0;3;0;3
+LCD-0094;ecran;;Star-X Premium;non;Noir;51;Samsung Galaxy A16;;;;0;0;4;11;11
+LCD-0095;ecran;;Star-X Premium;oui;Noir;62;Samsung Galaxy A16;;;;0;10;1;5;0
+BAT-0096;batterie;;Star-X Premium;;;22;Samsung Galaxy A16;;;;0;1;0;10;0
+BAT-0097;batterie;;Original;;;40;Samsung Galaxy A16;;;;0;0;3;0;6
+CHG-0098;charge;;Standard;;;12;Samsung Galaxy A16;;;;0;12;11;11;0
+SON-0099;son;;Standard;;;8;Samsung Galaxy A16;;;;5;12;0;2;9
+VIT-0100;vitre;;Standard;;Noir;14;Samsung Galaxy A16;;;;0;0;5;12;5
+LCD-0101;ecran;;Incell;non;Noir;41;Samsung Galaxy A20;;;;8;6;7;3;4
+LCD-0102;ecran;;Star-X Premium;non;Noir;52;Samsung Galaxy A20;;;;3;0;1;0;1
+LCD-0103;ecran;;Star-X Premium;oui;Noir;63;Samsung Galaxy A20;;;;0;0;12;12;5
+BAT-0104;batterie;;Star-X Premium;;;22;Samsung Galaxy A20;;;;3;0;0;2;11
+CHG-0105;charge;;Standard;;;12;Samsung Galaxy A20;;;;10;5;0;11;9
+CAM-0106;camera;;Original;;;22;Samsung Galaxy A20;;;;2;11;4;0;9
+VIT-0107;vitre;;Standard;;Bleu;14;Samsung Galaxy A20;;;;8;0;11;10;4
+BTN-0108;bouton;;Standard;;;7;Samsung Galaxy A20;;;;0;6;1;8;7
+LCD-0109;ecran;;Incell;non;Noir;41;Samsung Galaxy A20s;;;;0;5;7;0;5
+LCD-0110;ecran;;Star-X Premium;non;Noir;52;Samsung Galaxy A20s;;;;8;7;1;4;0
+LCD-0111;ecran;;Star-X Premium;oui;Noir;63;Samsung Galaxy A20s;;;;9;12;0;1;8
+BAT-0112;batterie;;Star-X Premium;;;22;Samsung Galaxy A20s;;;;4;4;7;1;8
+CHG-0113;charge;;Standard;;;12;Samsung Galaxy A20s;;;;0;0;0;3;5
+SON-0114;son;;Standard;;;8;Samsung Galaxy A20s;;;;9;1;0;8;0
+VIT-0115;vitre;;Standard;;Blanc;14;Samsung Galaxy A20s;;;;0;0;12;4;7
+LCD-0116;ecran;;Incell;non;Noir;42;Samsung Galaxy A21s;;;;6;3;1;5;9
+LCD-0117;ecran;;Star-X Premium;non;Noir;53;Samsung Galaxy A21s;;;;7;12;0;4;0
+LCD-0118;ecran;;Star-X Premium;oui;Noir;64;Samsung Galaxy A21s;;;;9;9;11;0;11
+BAT-0119;batterie;;Star-X Premium;;;22;Samsung Galaxy A21s;;;;0;12;0;5;11
+BAT-0120;batterie;;Original;;;41;Samsung Galaxy A21s;;;;8;9;0;5;7
+CHG-0121;charge;;Standard;;;12;Samsung Galaxy A21s;;;;5;0;2;6;0
+CAM-0122;camera;;Original;;;22;Samsung Galaxy A21s;;;;9;0;0;0;1
+VIT-0123;vitre;;Standard;;Noir;14;Samsung Galaxy A21s;;;;0;6;0;1;4
+LCD-0124;ecran;;Incell;non;Noir;42;Samsung Galaxy A22;;;;0;0;0;2;6
+LCD-0125;ecran;;Star-X Premium;non;Noir;53;Samsung Galaxy A22;;;;0;0;3;10;10
+LCD-0126;ecran;;Star-X Premium;oui;Noir;64;Samsung Galaxy A22;;;;0;5;9;0;5
+BAT-0127;batterie;;Star-X Premium;;;22;Samsung Galaxy A22;;;;9;8;0;0;0
+CHG-0128;charge;;Standard;;;12;Samsung Galaxy A22;;;;3;12;8;4;9
+SON-0129;son;;Standard;;;8;Samsung Galaxy A22;;;;7;0;4;0;0
+VIT-0130;vitre;;Standard;;Bleu;15;Samsung Galaxy A22;;;;9;4;10;10;8
+LCD-0131;ecran;;Incell;non;Noir;42;Samsung Galaxy A23;;;;0;0;2;0;0
+LCD-0132;ecran;;Star-X Premium;non;Noir;54;Samsung Galaxy A23;;;;3;0;5;2;11
+LCD-0133;ecran;;Star-X Premium;oui;Noir;65;Samsung Galaxy A23;;;;10;0;0;7;7
+BAT-0134;batterie;;Star-X Premium;;;22;Samsung Galaxy A23;;;;0;0;10;1;0
+CHG-0135;charge;;Standard;;;12;Samsung Galaxy A23;;;;1;8;12;0;9
+CAM-0136;camera;;Original;;;22;Samsung Galaxy A23;;;;3;11;8;0;12
+VIT-0137;vitre;;Standard;;Blanc;15;Samsung Galaxy A23;;;;0;0;0;0;9
+BTN-0138;bouton;;Standard;;;7;Samsung Galaxy A23;;;;1;4;8;0;0
+LCD-0139;ecran;;Incell;non;Noir;43;Samsung Galaxy A24;;;;8;0;1;2;2
+LCD-0140;ecran;;Star-X Premium;non;Noir;54;Samsung Galaxy A24;;;;0;2;0;8;5
+LCD-0141;ecran;;Star-X Premium;oui;Noir;65;Samsung Galaxy A24;;;;6;6;5;12;5
+BAT-0142;batterie;;Star-X Premium;;;22;Samsung Galaxy A24;;;;0;10;8;0;0
+BAT-0143;batterie;;Original;;;41;Samsung Galaxy A24;;;;3;0;5;7;0
+CHG-0144;charge;;Standard;;;12;Samsung Galaxy A24;;;;0;2;12;2;7
+SON-0145;son;;Standard;;;8;Samsung Galaxy A24;;;;0;10;8;6;11
+VIT-0146;vitre;;Standard;;Noir;15;Samsung Galaxy A24;;;;9;6;1;0;0
+LCD-0147;ecran;;Incell;non;Noir;43;Samsung Galaxy A25;;;;3;1;5;7;0
+LCD-0148;ecran;;Star-X Premium;non;Noir;54;Samsung Galaxy A25;;;;8;0;4;3;8
+LCD-0149;ecran;;Star-X Premium;oui;Noir;66;Samsung Galaxy A25;;;;0;5;1;2;0
+BAT-0150;batterie;;Star-X Premium;;;22;Samsung Galaxy A25;;;;2;0;0;12;12
+CHG-0151;charge;;Standard;;;13;Samsung Galaxy A25;;;;0;0;11;0;9
+CAM-0152;camera;;Original;;;23;Samsung Galaxy A25;;;;5;7;0;0;6
+VIT-0153;vitre;;Standard;;Bleu;15;Samsung Galaxy A25;;;;0;3;6;6;0
+LCD-0154;ecran;;Incell;non;Noir;43;Samsung Galaxy A26;;;;0;6;0;0;8
+LCD-0155;ecran;;Star-X Premium;non;Noir;55;Samsung Galaxy A26;;;;0;6;5;1;2
+LCD-0156;ecran;;Star-X Premium;oui;Noir;66;Samsung Galaxy A26;;;;8;0;7;1;0
+BAT-0157;batterie;;Star-X Premium;;;22;Samsung Galaxy A26;;;;6;4;1;0;5
+CHG-0158;charge;;Standard;;;13;Samsung Galaxy A26;;;;11;0;0;8;10
+SON-0159;son;;Standard;;;8;Samsung Galaxy A26;;;;0;0;4;4;0
+VIT-0160;vitre;;Standard;;Blanc;15;Samsung Galaxy A26;;;;6;2;6;0;4
+LCD-0161;ecran;;Incell;non;Noir;79;Samsung Galaxy A30;;;;0;7;12;0;9
+LCD-0162;ecran;;Star-X Premium;non;Noir;99;Samsung Galaxy A30;;;;7;4;1;5;0
+LCD-0163;ecran;;Star-X Premium;oui;Noir;120;Samsung Galaxy A30;;;;0;2;0;8;0
+LCD-0164;ecran;;OLED;oui;Noir;182;Samsung Galaxy A30;;;;3;2;2;10;5
+BAT-0165;batterie;;Star-X Premium;;;30;Samsung Galaxy A30;;;;0;12;1;12;5
+BAT-0166;batterie;;Original;;;56;Samsung Galaxy A30;;;;3;12;7;5;5
+CHG-0167;charge;;Standard;;;16;Samsung Galaxy A30;;;;9;3;9;6;6
+CAM-0168;camera;;Original;;;41;Samsung Galaxy A30;;;;9;8;6;0;0
+VIT-0169;vitre;;Standard;;Noir;19;Samsung Galaxy A30;;;;10;0;0;3;10
+BTN-0170;bouton;;Standard;;;9;Samsung Galaxy A30;;;;10;0;4;8;0
+LCD-0171;ecran;;Incell;non;Noir;79;Samsung Galaxy A30s;;;;0;3;0;0;1
+LCD-0172;ecran;;Star-X Premium;non;Noir;100;Samsung Galaxy A30s;;;;6;7;0;2;0
+LCD-0173;ecran;;Star-X Premium;oui;Noir;121;Samsung Galaxy A30s;;;;10;11;7;11;5
+LCD-0174;ecran;;OLED;oui;Noir;184;Samsung Galaxy A30s;;;;7;4;6;9;0
+BAT-0175;batterie;;Star-X Premium;;;30;Samsung Galaxy A30s;;;;2;8;8;7;10
+CHG-0176;charge;;Standard;;;16;Samsung Galaxy A30s;;;;7;9;0;9;0
+SON-0177;son;;Standard;;;10;Samsung Galaxy A30s;;;;8;0;9;9;5
+VIT-0178;vitre;;Standard;;Bleu;19;Samsung Galaxy A30s;;;;0;0;0;12;0
+LCD-0179;ecran;;Incell;non;Noir;80;Samsung Galaxy A31;;;;5;1;5;0;12
+LCD-0180;ecran;;Star-X Premium;non;Noir;101;Samsung Galaxy A31;;;;0;0;7;4;9
+LCD-0181;ecran;;Star-X Premium;oui;Noir;122;Samsung Galaxy A31;;;;10;1;1;7;4
+LCD-0182;ecran;;OLED;oui;Noir;185;Samsung Galaxy A31;;;;11;10;11;8;5
+BAT-0183;batterie;;Star-X Premium;;;30;Samsung Galaxy A31;;;;0;1;5;0;0
+CHG-0184;charge;;Standard;;;16;Samsung Galaxy A31;;;;1;0;11;6;10
+CAM-0185;camera;;Original;;;42;Samsung Galaxy A31;;;;1;1;6;12;8
+VIT-0186;vitre;;Standard;;Blanc;20;Samsung Galaxy A31;;;;0;4;3;0;2
+LCD-0187;ecran;;Incell;non;Noir;81;Samsung Galaxy A32;;;;0;0;11;0;7
+LCD-0188;ecran;;Star-X Premium;non;Noir;102;Samsung Galaxy A32;;;;9;0;4;11;6
+LCD-0189;ecran;;Star-X Premium;oui;Noir;123;Samsung Galaxy A32;;;;0;7;10;10;4
+LCD-0190;ecran;;OLED;oui;Noir;187;Samsung Galaxy A32;;;;2;2;1;7;6
+BAT-0191;batterie;;Star-X Premium;;;30;Samsung Galaxy A32;;;;8;0;12;12;0
+BAT-0192;batterie;;Original;;;57;Samsung Galaxy A32;;;;10;0;8;0;4
+CHG-0193;charge;;Standard;;;16;Samsung Galaxy A32;;;;11;2;12;12;5
+SON-0194;son;;Standard;;;10;Samsung Galaxy A32;;;;6;0;2;9;0
+VIT-0195;vitre;;Standard;;Noir;20;Samsung Galaxy A32;;;;8;5;4;11;11
+LCD-0196;ecran;;Incell;non;Noir;81;Samsung Galaxy A33;;;;9;3;6;2;8
+LCD-0197;ecran;;Star-X Premium;non;Noir;103;Samsung Galaxy A33;;;;0;0;0;9;5
+LCD-0198;ecran;;Star-X Premium;oui;Noir;124;Samsung Galaxy A33;;;;0;7;12;0;10
+LCD-0199;ecran;;OLED;oui;Noir;188;Samsung Galaxy A33;;;;0;4;10;6;12
+BAT-0200;batterie;;Star-X Premium;;;30;Samsung Galaxy A33;;;;8;3;0;2;0
+CHG-0201;charge;;Standard;;;17;Samsung Galaxy A33;;;;0;8;9;10;0
+CAM-0202;camera;;Original;;;43;Samsung Galaxy A33;;;;8;0;1;8;0
+VIT-0203;vitre;;Standard;;Bleu;20;Samsung Galaxy A33;;;;11;7;7;0;11
+BTN-0204;bouton;;Standard;;;9;Samsung Galaxy A33;;;;0;11;11;11;12
+LCD-0205;ecran;;Incell;non;Noir;82;Samsung Galaxy A34;;;;3;0;12;11;3
+LCD-0206;ecran;;Star-X Premium;non;Noir;103;Samsung Galaxy A34;;;;4;4;0;12;0
+LCD-0207;ecran;;Star-X Premium;oui;Noir;125;Samsung Galaxy A34;;;;0;0;0;4;6
+LCD-0208;ecran;;OLED;oui;Noir;190;Samsung Galaxy A34;;;;0;6;0;0;12
+BAT-0209;batterie;;Star-X Premium;;;31;Samsung Galaxy A34;;;;2;0;0;3;7
+CHG-0210;charge;;Standard;;;17;Samsung Galaxy A34;;;;11;0;0;0;0
+SON-0211;son;;Standard;;;10;Samsung Galaxy A34;;;;5;9;0;4;12
+VIT-0212;vitre;;Standard;;Blanc;20;Samsung Galaxy A34;;;;10;0;0;0;1
+LCD-0213;ecran;;Incell;non;Noir;82;Samsung Galaxy A35;;;;10;12;8;0;12
+LCD-0214;ecran;;Star-X Premium;non;Noir;104;Samsung Galaxy A35;;;;6;4;4;0;0
+LCD-0215;ecran;;Star-X Premium;oui;Noir;126;Samsung Galaxy A35;;;;0;3;9;0;11
+LCD-0216;ecran;;OLED;oui;Noir;191;Samsung Galaxy A35;;;;2;0;0;11;0
+BAT-0217;batterie;;Star-X Premium;;;31;Samsung Galaxy A35;;;;8;1;11;9;3
+BAT-0218;batterie;;Original;;;57;Samsung Galaxy A35;;;;6;10;6;0;3
+CHG-0219;charge;;Standard;;;17;Samsung Galaxy A35;;;;5;0;12;4;7
+CAM-0220;camera;;Original;;;43;Samsung Galaxy A35;;;;12;12;2;6;11
+VIT-0221;vitre;;Standard;;Noir;20;Samsung Galaxy A35;;;;0;2;0;7;0
+LCD-0222;ecran;;Incell;non;Noir;83;Samsung Galaxy A36;;;;7;4;0;3;7
+LCD-0223;ecran;;Star-X Premium;non;Noir;105;Samsung Galaxy A36;;;;0;7;10;0;8
+LCD-0224;ecran;;Star-X Premium;oui;Noir;127;Samsung Galaxy A36;;;;2;5;8;6;10
+LCD-0225;ecran;;OLED;oui;Noir;192;Samsung Galaxy A36;;;;8;1;10;10;6
+BAT-0226;batterie;;Star-X Premium;;;31;Samsung Galaxy A36;;;;1;0;0;2;7
+CHG-0227;charge;;Standard;;;17;Samsung Galaxy A36;;;;2;0;5;10;0
+SON-0228;son;;Standard;;;10;Samsung Galaxy A36;;;;5;8;0;2;0
+VIT-0229;vitre;;Standard;;Bleu;20;Samsung Galaxy A36;;;;0;7;10;7;0
+LCD-0230;ecran;;Incell;non;Noir;84;Samsung Galaxy A50;;;;0;2;5;0;7
+LCD-0231;ecran;;Star-X Premium;non;Noir;106;Samsung Galaxy A50;;;;6;10;11;5;0
+LCD-0232;ecran;;Star-X Premium;oui;Noir;128;Samsung Galaxy A50;;;;12;4;11;11;10
+LCD-0233;ecran;;OLED;oui;Noir;194;Samsung Galaxy A50;;;;0;10;5;8;6
+BAT-0234;batterie;;Star-X Premium;;;31;Samsung Galaxy A50;;;;0;9;6;5;10
+CHG-0235;charge;;Standard;;;17;Samsung Galaxy A50;;;;8;0;9;8;12
+CAM-0236;camera;;Original;;;44;Samsung Galaxy A50;;;;8;0;1;5;2
+VIT-0237;vitre;;Standard;;Blanc;20;Samsung Galaxy A50;;;;0;0;11;1;2
+BTN-0238;bouton;;Standard;;;9;Samsung Galaxy A50;;;;5;10;1;5;5
+LCD-0239;ecran;;Incell;non;Noir;84;Samsung Galaxy A51 | Samsung Galaxy A52;;;;12;8;11;11;1
+LCD-0240;ecran;;Star-X Premium;non;Noir;106;Samsung Galaxy A51 | Samsung Galaxy A52;;;;2;10;7;10;10
+LCD-0241;ecran;;Star-X Premium;oui;Noir;129;Samsung Galaxy A51 | Samsung Galaxy A52;;;;2;0;10;0;10
+LCD-0242;ecran;;OLED;oui;Noir;195;Samsung Galaxy A51 | Samsung Galaxy A52;;;;4;11;0;4;8
+BAT-0243;batterie;;Star-X Premium;;;31;Samsung Galaxy A51 | Samsung Galaxy A52;;;;5;11;0;12;12
+BAT-0244;batterie;;Original;;;58;Samsung Galaxy A51 | Samsung Galaxy A52;;;;7;0;0;4;2
+CHG-0245;charge;;Standard;;;17;Samsung Galaxy A51;;;;9;9;1;3;0
+SON-0246;son;;Standard;;;10;Samsung Galaxy A51;;;;7;4;2;5;0
+VIT-0247;vitre;;Standard;;Noir;20;Samsung Galaxy A51;;;;10;0;6;11;12
+CHG-0248;charge;;Standard;;;17;Samsung Galaxy A52;;;;6;4;5;0;0
+CAM-0249;camera;;Original;;;45;Samsung Galaxy A52;;;;1;6;11;8;1
+VIT-0250;vitre;;Standard;;Bleu;20;Samsung Galaxy A52;;;;11;9;1;6;12
+LCD-0251;ecran;;Incell;non;Noir;86;Samsung Galaxy A52s;;;;1;0;0;12;10
+LCD-0252;ecran;;Star-X Premium;non;Noir;108;Samsung Galaxy A52s;;;;4;12;0;11;0
+LCD-0253;ecran;;Star-X Premium;oui;Noir;131;Samsung Galaxy A52s;;;;2;10;7;5;0
+LCD-0254;ecran;;OLED;oui;Noir;198;Samsung Galaxy A52s;;;;2;2;11;1;0
+BAT-0255;batterie;;Star-X Premium;;;31;Samsung Galaxy A52s;;;;5;9;6;6;0
+CHG-0256;charge;;Standard;;;17;Samsung Galaxy A52s;;;;0;2;7;10;9
+SON-0257;son;;Standard;;;11;Samsung Galaxy A52s;;;;0;0;0;9;8
+VIT-0258;vitre;;Standard;;Blanc;20;Samsung Galaxy A52s;;;;12;7;7;3;0
+LCD-0259;ecran;;Incell;non;Noir;86;Samsung Galaxy A53;;;;9;9;9;8;0
+LCD-0260;ecran;;Star-X Premium;non;Noir;109;Samsung Galaxy A53;;;;1;5;10;10;11
+LCD-0261;ecran;;Star-X Premium;oui;Noir;132;Samsung Galaxy A53;;;;2;0;1;5;12
+LCD-0262;ecran;;OLED;oui;Noir;200;Samsung Galaxy A53;;;;8;3;3;1;0
+BAT-0263;batterie;;Star-X Premium;;;31;Samsung Galaxy A53;;;;7;0;11;0;12
+BAT-0264;batterie;;Original;;;59;Samsung Galaxy A53;;;;0;0;12;0;1
+CHG-0265;charge;;Standard;;;17;Samsung Galaxy A53;;;;0;11;11;5;9
+CAM-0266;camera;;Original;;;45;Samsung Galaxy A53;;;;0;3;7;2;0
+VIT-0267;vitre;;Standard;;Noir;20;Samsung Galaxy A53;;;;12;10;0;11;0
+BTN-0268;bouton;;Standard;;;10;Samsung Galaxy A53;;;;3;3;0;10;10
+LCD-0269;ecran;;Incell;non;Noir;87;Samsung Galaxy A54;;;;1;6;4;10;0
+LCD-0270;ecran;;Star-X Premium;non;Noir;110;Samsung Galaxy A54;;;;0;8;6;1;0
+LCD-0271;ecran;;Star-X Premium;oui;Noir;132;Samsung Galaxy A54;;;;6;2;0;0;3
+LCD-0272;ecran;;OLED;oui;Noir;201;Samsung Galaxy A54;;;;8;0;5;5;8
+BAT-0273;batterie;;Star-X Premium;;;31;Samsung Galaxy A54;;;;0;7;0;9;8
+CHG-0274;charge;;Standard;;;17;Samsung Galaxy A54;;;;4;12;0;2;5
+SON-0275;son;;Standard;;;11;Samsung Galaxy A54;;;;8;4;10;3;12
+VIT-0276;vitre;;Standard;;Bleu;20;Samsung Galaxy A54;;;;0;7;7;3;11
+LCD-0277;ecran;;Incell;non;Noir;87;Samsung Galaxy A55;;;;2;5;0;0;0
+LCD-0278;ecran;;Star-X Premium;non;Noir;110;Samsung Galaxy A55;;;;0;0;1;2;6
+LCD-0279;ecran;;Star-X Premium;oui;Noir;133;Samsung Galaxy A55;;;;7;0;10;3;6
+LCD-0280;ecran;;OLED;oui;Noir;202;Samsung Galaxy A55;;;;3;12;0;9;11
+BAT-0281;batterie;;Star-X Premium;;;32;Samsung Galaxy A55;;;;0;0;6;0;11
+CHG-0282;charge;;Standard;;;17;Samsung Galaxy A55;;;;3;8;6;1;2
+CAM-0283;camera;;Original;;;46;Samsung Galaxy A55;;;;9;11;7;0;10
+VIT-0284;vitre;;Standard;;Blanc;20;Samsung Galaxy A55;;;;0;0;9;1;0
+LCD-0285;ecran;;Incell;non;Noir;88;Samsung Galaxy A56;;;;0;10;2;12;0
+LCD-0286;ecran;;Star-X Premium;non;Noir;111;Samsung Galaxy A56;;;;2;2;12;0;9
+LCD-0287;ecran;;Star-X Premium;oui;Noir;134;Samsung Galaxy A56;;;;10;4;0;11;0
+LCD-0288;ecran;;OLED;oui;Noir;204;Samsung Galaxy A56;;;;12;3;5;3;6
+BAT-0289;batterie;;Star-X Premium;;;32;Samsung Galaxy A56;;;;12;9;7;12;0
+BAT-0290;batterie;;Original;;;59;Samsung Galaxy A56;;;;6;0;12;3;2
+CHG-0291;charge;;Standard;;;17;Samsung Galaxy A56;;;;0;4;0;4;0
+SON-0292;son;;Standard;;;11;Samsung Galaxy A56;;;;0;5;0;8;2
+VIT-0293;vitre;;Standard;;Noir;21;Samsung Galaxy A56;;;;0;5;0;9;0
+LCD-0294;ecran;;Incell;non;Noir;89;Samsung Galaxy A70;;;;7;10;0;10;4
+LCD-0295;ecran;;Star-X Premium;non;Noir;112;Samsung Galaxy A70;;;;9;8;4;3;7
+LCD-0296;ecran;;Star-X Premium;oui;Noir;135;Samsung Galaxy A70;;;;4;1;12;4;6
+LCD-0297;ecran;;OLED;oui;Noir;205;Samsung Galaxy A70;;;;0;5;0;0;12
+BAT-0298;batterie;;Star-X Premium;;;32;Samsung Galaxy A70;;;;8;0;0;1;6
+CHG-0299;charge;;Standard;;;17;Samsung Galaxy A70;;;;3;12;6;7;5
+CAM-0300;camera;;Original;;;47;Samsung Galaxy A70;;;;1;7;10;6;5
+VIT-0301;vitre;;Standard;;Bleu;21;Samsung Galaxy A70;;;;5;1;9;4;0
+BTN-0302;bouton;;Standard;;;10;Samsung Galaxy A70;;;;0;0;0;0;1
+LCD-0303;ecran;;Incell;non;Noir;89;Samsung Galaxy A71;;;;0;0;0;2;0
+LCD-0304;ecran;;Star-X Premium;non;Noir;113;Samsung Galaxy A71;;;;5;0;0;7;11
+LCD-0305;ecran;;Star-X Premium;oui;Noir;136;Samsung Galaxy A71;;;;6;0;0;0;6
+LCD-0306;ecran;;OLED;oui;Noir;207;Samsung Galaxy A71;;;;8;12;8;0;5
+BAT-0307;batterie;;Star-X Premium;;;32;Samsung Galaxy A71;;;;12;3;5;9;10
+CHG-0308;charge;;Standard;;;17;Samsung Galaxy A71;;;;6;5;1;1;12
+SON-0309;son;;Standard;;;11;Samsung Galaxy A71;;;;9;5;3;0;0
+VIT-0310;vitre;;Standard;;Blanc;21;Samsung Galaxy A71;;;;6;0;6;0;0
+LCD-0311;ecran;;Incell;non;Noir;90;Samsung Galaxy A72;;;;5;0;8;0;0
+LCD-0312;ecran;;Star-X Premium;non;Noir;114;Samsung Galaxy A72;;;;8;2;5;11;12
+LCD-0313;ecran;;Star-X Premium;oui;Noir;137;Samsung Galaxy A72;;;;0;0;0;0;8
+LCD-0314;ecran;;OLED;oui;Noir;208;Samsung Galaxy A72;;;;6;0;9;0;9
+BAT-0315;batterie;;Star-X Premium;;;32;Samsung Galaxy A72;;;;4;7;5;12;0
+BAT-0316;batterie;;Original;;;60;Samsung Galaxy A72;;;;2;3;2;0;0
+CHG-0317;charge;;Standard;;;17;Samsung Galaxy A72;;;;2;0;3;1;9
+CAM-0318;camera;;Original;;;47;Samsung Galaxy A72;;;;12;0;7;2;11
+VIT-0319;vitre;;Standard;;Noir;21;Samsung Galaxy A72;;;;8;9;0;0;1
+LCD-0320;ecran;;Incell;non;Noir;90;Samsung Galaxy A73;;;;0;0;0;2;6
+LCD-0321;ecran;;Star-X Premium;non;Noir;114;Samsung Galaxy A73;;;;0;0;12;8;0
+LCD-0322;ecran;;Star-X Premium;oui;Noir;138;Samsung Galaxy A73;;;;4;0;11;10;8
+LCD-0323;ecran;;OLED;oui;Noir;210;Samsung Galaxy A73;;;;0;12;10;5;2
+BAT-0324;batterie;;Star-X Premium;;;32;Samsung Galaxy A73;;;;0;0;0;5;9
+CHG-0325;charge;;Standard;;;18;Samsung Galaxy A73;;;;1;0;6;0;0
+SON-0326;son;;Standard;;;11;Samsung Galaxy A73;;;;1;4;2;12;11
+VIT-0327;vitre;;Standard;;Bleu;21;Samsung Galaxy A73;;;;4;0;7;12;0
+LCD-0328;ecran;;Incell;non;Noir;91;Samsung Galaxy S8;;;;2;0;7;1;0
+LCD-0329;ecran;;Star-X Premium;non;Noir;115;Samsung Galaxy S8;;;;0;4;2;6;10
+LCD-0330;ecran;;Star-X Premium;oui;Noir;139;Samsung Galaxy S8;;;;7;10;9;0;0
+LCD-0331;ecran;;OLED;oui;Noir;211;Samsung Galaxy S8;;;;10;7;1;9;0
+BAT-0332;batterie;;Star-X Premium;;;32;Samsung Galaxy S8;;;;0;3;11;7;4
+CHG-0333;charge;;Standard;;;18;Samsung Galaxy S8;;;;0;12;5;1;6
+CAM-0334;camera;;Original;;;48;Samsung Galaxy S8;;;;4;8;6;1;11
+VIT-0335;vitre;;Standard;;Blanc;21;Samsung Galaxy S8;;;;0;5;0;0;0
+BTN-0336;bouton;;Standard;;;10;Samsung Galaxy S8;;;;11;0;0;2;0
+LCD-0337;ecran;;Incell;non;Noir;92;Samsung Galaxy S9;;;;9;0;0;2;0
+LCD-0338;ecran;;Star-X Premium;non;Noir;116;Samsung Galaxy S9;;;;12;7;0;10;0
+LCD-0339;ecran;;Star-X Premium;oui;Noir;140;Samsung Galaxy S9;;;;8;0;4;2;8
+LCD-0340;ecran;;OLED;oui;Noir;212;Samsung Galaxy S9;;;;0;2;10;0;7
+BAT-0341;batterie;;Star-X Premium;;;32;Samsung Galaxy S9;;;;12;0;11;0;0
+BAT-0342;batterie;;Original;;;61;Samsung Galaxy S9;;;;3;0;2;1;0
+CHG-0343;charge;;Standard;;;18;Samsung Galaxy S9;;;;0;9;0;9;6
+SON-0344;son;;Standard;;;11;Samsung Galaxy S9;;;;6;0;6;6;0
+VIT-0345;vitre;;Standard;;Noir;21;Samsung Galaxy S9;;;;0;0;11;0;9
+LCD-0346;ecran;;Incell;non;Noir;92;Samsung Galaxy S10;;;;9;0;0;0;7
+LCD-0347;ecran;;Star-X Premium;non;Noir;117;Samsung Galaxy S10;;;;0;3;5;10;0
+LCD-0348;ecran;;Star-X Premium;oui;Noir;141;Samsung Galaxy S10;;;;7;0;2;11;3
+LCD-0349;ecran;;OLED;oui;Noir;214;Samsung Galaxy S10;;;;3;9;0;2;11
+BAT-0350;batterie;;Star-X Premium;;;32;Samsung Galaxy S10;;;;0;1;8;5;9
+CHG-0351;charge;;Standard;;;18;Samsung Galaxy S10;;;;0;1;0;1;9
+CAM-0352;camera;;Original;;;49;Samsung Galaxy S10;;;;10;8;3;5;7
+VIT-0353;vitre;;Standard;;Bleu;21;Samsung Galaxy S10;;;;6;10;0;0;0
+LCD-0354;ecran;;Incell;non;Noir;116;Samsung Galaxy S20;;;;0;0;0;8;3
+LCD-0355;ecran;;Star-X Premium;non;Noir;147;Samsung Galaxy S20;;;;5;3;11;0;10
+LCD-0356;ecran;;Star-X Premium;oui;Noir;177;Samsung Galaxy S20;;;;11;10;3;6;0
+LCD-0357;ecran;;OLED;oui;Noir;269;Samsung Galaxy S20;;;;5;1;11;0;12
+BAT-0358;batterie;;Star-X Premium;;;36;Samsung Galaxy S20;;;;1;9;9;7;10
+CHG-0359;charge;;Standard;;;20;Samsung Galaxy S20;;;;0;0;8;0;10
+SON-0360;son;;Standard;;;12;Samsung Galaxy S20;;;;12;6;5;0;5
+VIT-0361;vitre;;Standard;;Blanc;24;Samsung Galaxy S20;;;;3;5;11;11;2
+LCD-0362;ecran;;Incell;non;Noir;117;Samsung Galaxy S21;;;;3;9;0;0;5
+LCD-0363;ecran;;Star-X Premium;non;Noir;148;Samsung Galaxy S21;;;;10;6;9;5;10
+LCD-0364;ecran;;Star-X Premium;oui;Noir;178;Samsung Galaxy S21;;;;1;0;9;0;11
+LCD-0365;ecran;;OLED;oui;Noir;271;Samsung Galaxy S21;;;;5;10;1;10;0
+BAT-0366;batterie;;Star-X Premium;;;36;Samsung Galaxy S21;;;;0;1;1;0;7
+BAT-0367;batterie;;Original;;;68;Samsung Galaxy S21;;;;9;1;9;0;0
+CHG-0368;charge;;Standard;;;20;Samsung Galaxy S21;;;;0;11;0;12;3
+CAM-0369;camera;;Original;;;62;Samsung Galaxy S21;;;;8;1;0;7;0
+VIT-0370;vitre;;Standard;;Noir;24;Samsung Galaxy S21;;;;0;11;2;7;8
+BTN-0371;bouton;;Standard;;;11;Samsung Galaxy S21;;;;0;11;0;0;0
+LCD-0372;ecran;;Incell;non;Noir;118;Samsung Galaxy S22;;;;0;5;0;0;1
+LCD-0373;ecran;;Star-X Premium;non;Noir;149;Samsung Galaxy S22;;;;3;2;5;11;0
+LCD-0374;ecran;;Star-X Premium;oui;Noir;180;Samsung Galaxy S22;;;;2;0;7;11;2
+LCD-0375;ecran;;OLED;oui;Noir;273;Samsung Galaxy S22;;;;9;2;0;11;8
+BAT-0376;batterie;;Star-X Premium;;;37;Samsung Galaxy S22;;;;8;0;1;0;4
+CHG-0377;charge;;Standard;;;20;Samsung Galaxy S22;;;;2;8;7;1;4
+SON-0378;son;;Standard;;;12;Samsung Galaxy S22;;;;9;0;5;4;3
+VIT-0379;vitre;;Standard;;Bleu;24;Samsung Galaxy S22;;;;1;0;0;4;0
+LCD-0380;ecran;;Incell;non;Noir;118;Samsung Galaxy S23;;;;12;4;10;0;7
+LCD-0381;ecran;;Star-X Premium;non;Noir;150;Samsung Galaxy S23;;;;10;10;0;4;2
+LCD-0382;ecran;;Star-X Premium;oui;Noir;181;Samsung Galaxy S23;;;;0;12;0;3;5
+LCD-0383;ecran;;OLED;oui;Noir;274;Samsung Galaxy S23;;;;0;8;0;8;7
+BAT-0384;batterie;;Star-X Premium;;;37;Samsung Galaxy S23;;;;0;3;0;6;6
+CHG-0385;charge;;Standard;;;20;Samsung Galaxy S23;;;;12;2;0;11;2
+CAM-0386;camera;;Original;;;62;Samsung Galaxy S23;;;;3;5;9;9;0
+VIT-0387;vitre;;Standard;;Blanc;25;Samsung Galaxy S23;;;;0;0;12;11;0
+LCD-0388;ecran;;Incell;non;Noir;119;Samsung Galaxy S24;;;;12;1;4;0;0
+LCD-0389;ecran;;Star-X Premium;non;Noir;151;Samsung Galaxy S24;;;;4;12;0;0;1
+LCD-0390;ecran;;Star-X Premium;oui;Noir;182;Samsung Galaxy S24;;;;12;12;3;12;5
+LCD-0391;ecran;;OLED;oui;Noir;276;Samsung Galaxy S24;;;;2;6;0;8;12
+BAT-0392;batterie;;Star-X Premium;;;37;Samsung Galaxy S24;;;;5;0;7;8;0
+BAT-0393;batterie;;Original;;;69;Samsung Galaxy S24;;;;8;0;0;0;7
+CHG-0394;charge;;Standard;;;21;Samsung Galaxy S24;;;;0;2;0;0;5
+SON-0395;son;;Standard;;;12;Samsung Galaxy S24;;;;8;0;0;0;4
+VIT-0396;vitre;;Standard;;Noir;25;Samsung Galaxy S24;;;;0;0;0;4;5
+LCD-0397;ecran;;Incell;non;Noir;120;Samsung Galaxy S25;;;;4;2;0;2;5
+LCD-0398;ecran;;Star-X Premium;non;Noir;152;Samsung Galaxy S25;;;;0;10;7;8;6
+LCD-0399;ecran;;Star-X Premium;oui;Noir;183;Samsung Galaxy S25;;;;3;1;1;0;0
+LCD-0400;ecran;;OLED;oui;Noir;278;Samsung Galaxy S25;;;;7;12;0;9;8
+BAT-0401;batterie;;Star-X Premium;;;37;Samsung Galaxy S25;;;;5;1;0;11;8
+CHG-0402;charge;;Standard;;;21;Samsung Galaxy S25;;;;3;2;10;3;8
+CAM-0403;camera;;Original;;;63;Samsung Galaxy S25;;;;5;11;8;0;12
+VIT-0404;vitre;;Standard;;Bleu;25;Samsung Galaxy S25;;;;11;6;9;6;8
+BTN-0405;bouton;;Standard;;;11;Samsung Galaxy S25;;;;6;12;6;6;0
+LCD-0406;ecran;;Incell;non;Noir;121;Samsung Galaxy S20 FE;;;;8;1;5;12;9
+LCD-0407;ecran;;Star-X Premium;non;Noir;153;Samsung Galaxy S20 FE;;;;0;0;11;0;3
+LCD-0408;ecran;;Star-X Premium;oui;Noir;184;Samsung Galaxy S20 FE;;;;9;0;4;2;11
+LCD-0409;ecran;;OLED;oui;Noir;280;Samsung Galaxy S20 FE;;;;7;2;0;9;7
+BAT-0410;batterie;;Star-X Premium;;;37;Samsung Galaxy S20 FE;;;;11;0;0;6;2
+CHG-0411;charge;;Standard;;;21;Samsung Galaxy S20 FE;;;;11;10;5;10;0
+SON-0412;son;;Standard;;;12;Samsung Galaxy S20 FE;;;;11;0;11;0;3
+VIT-0413;vitre;;Standard;;Blanc;25;Samsung Galaxy S20 FE;;;;2;11;3;9;8
+LCD-0414;ecran;;Incell;non;Noir;122;Samsung Galaxy S21 FE;;;;7;10;0;5;0
+LCD-0415;ecran;;Star-X Premium;non;Noir;154;Samsung Galaxy S21 FE;;;;5;0;9;5;0
+LCD-0416;ecran;;Star-X Premium;oui;Noir;186;Samsung Galaxy S21 FE;;;;3;0;4;5;2
+LCD-0417;ecran;;OLED;oui;Noir;282;Samsung Galaxy S21 FE;;;;11;12;7;5;6
+BAT-0418;batterie;;Star-X Premium;;;37;Samsung Galaxy S21 FE;;;;5;0;2;0;0
+BAT-0419;batterie;;Original;;;70;Samsung Galaxy S21 FE;;;;0;12;0;10;0
+CHG-0420;charge;;Standard;;;21;Samsung Galaxy S21 FE;;;;12;6;12;10;7
+CAM-0421;camera;;Original;;;64;Samsung Galaxy S21 FE;;;;7;8;5;5;1
+VIT-0422;vitre;;Standard;;Noir;25;Samsung Galaxy S21 FE;;;;6;0;0;0;11
+LCD-0423;ecran;;Incell;non;Noir;166;Samsung Galaxy S22 Ultra;;;;2;5;12;2;7
+LCD-0424;ecran;;Star-X Premium;non;Noir;210;Samsung Galaxy S22 Ultra;;;;0;0;8;12;12
+LCD-0425;ecran;;Star-X Premium;oui;Noir;254;Samsung Galaxy S22 Ultra;;;;8;6;10;12;8
+LCD-0426;ecran;;OLED;oui;Noir;385;Samsung Galaxy S22 Ultra;;;;12;9;6;0;2
+BAT-0427;batterie;;Star-X Premium;;;44;Samsung Galaxy S22 Ultra;;;;11;0;8;9;3
+CHG-0428;charge;;Standard;;;26;Samsung Galaxy S22 Ultra;;;;7;10;9;0;9
+SON-0429;son;;Standard;;;15;Samsung Galaxy S22 Ultra;;;;9;7;12;1;0
+VIT-0430;vitre;;Standard;;Bleu;31;Samsung Galaxy S22 Ultra;;;;8;2;3;12;5
+LCD-0431;ecran;;Incell;non;Noir;167;Samsung Galaxy S23 Ultra;;;;5;6;10;9;3
+LCD-0432;ecran;;Star-X Premium;non;Noir;211;Samsung Galaxy S23 Ultra;;;;5;11;1;0;0
+LCD-0433;ecran;;Star-X Premium;oui;Noir;256;Samsung Galaxy S23 Ultra;;;;6;6;4;2;6
+LCD-0434;ecran;;OLED;oui;Noir;388;Samsung Galaxy S23 Ultra;;;;8;2;9;0;0
+BAT-0435;batterie;;Star-X Premium;;;44;Samsung Galaxy S23 Ultra;;;;8;2;0;7;6
+CHG-0436;charge;;Standard;;;26;Samsung Galaxy S23 Ultra;;;;7;9;7;2;4
+CAM-0437;camera;;Original;;;88;Samsung Galaxy S23 Ultra;;;;1;7;5;0;9
+VIT-0438;vitre;;Standard;;Blanc;31;Samsung Galaxy S23 Ultra;;;;4;9;12;12;0
+BTN-0439;bouton;;Standard;;;14;Samsung Galaxy S23 Ultra;;;;0;6;5;10;0
+LCD-0440;ecran;;Incell;non;Noir;168;Samsung Galaxy S24 Ultra;;;;1;2;6;7;1
+LCD-0441;ecran;;Star-X Premium;non;Noir;213;Samsung Galaxy S24 Ultra;;;;11;4;8;7;8
+LCD-0442;ecran;;Star-X Premium;oui;Noir;257;Samsung Galaxy S24 Ultra;;;;0;8;0;8;4
+LCD-0443;ecran;;OLED;oui;Noir;390;Samsung Galaxy S24 Ultra;;;;12;3;0;2;2
+BAT-0444;batterie;;Star-X Premium;;;44;Samsung Galaxy S24 Ultra;;;;0;0;4;7;0
+BAT-0445;batterie;;Original;;;82;Samsung Galaxy S24 Ultra;;;;7;8;3;5;11
+CHG-0446;charge;;Standard;;;26;Samsung Galaxy S24 Ultra;;;;8;1;9;11;10
+SON-0447;son;;Standard;;;15;Samsung Galaxy S24 Ultra;;;;5;2;8;8;10
+VIT-0448;vitre;;Standard;;Noir;31;Samsung Galaxy S24 Ultra;;;;0;10;12;4;3
+LCD-0449;ecran;;Incell;non;Noir;170;Samsung Galaxy S25 Ultra;;;;11;0;0;0;9
+LCD-0450;ecran;;Star-X Premium;non;Noir;214;Samsung Galaxy S25 Ultra;;;;0;9;0;6;0
+LCD-0451;ecran;;Star-X Premium;oui;Noir;259;Samsung Galaxy S25 Ultra;;;;2;2;4;1;4
+LCD-0452;ecran;;OLED;oui;Noir;393;Samsung Galaxy S25 Ultra;;;;0;0;10;1;5
+BAT-0453;batterie;;Star-X Premium;;;44;Samsung Galaxy S25 Ultra;;;;7;6;3;10;0
+CHG-0454;charge;;Standard;;;26;Samsung Galaxy S25 Ultra;;;;0;0;0;8;2
+CAM-0455;camera;;Original;;;89;Samsung Galaxy S25 Ultra;;;;12;12;6;0;8
+VIT-0456;vitre;;Standard;;Bleu;31;Samsung Galaxy S25 Ultra;;;;2;0;0;11;1
+LCD-0457;ecran;;Incell;non;Noir;100;Samsung Galaxy Note 10;;;;12;0;0;0;0
+LCD-0458;ecran;;Star-X Premium;non;Noir;127;Samsung Galaxy Note 10;;;;1;11;0;0;7
+LCD-0459;ecran;;Star-X Premium;oui;Noir;153;Samsung Galaxy Note 10;;;;0;5;0;12;3
+LCD-0460;ecran;;OLED;oui;Noir;232;Samsung Galaxy Note 10;;;;12;0;9;0;0
+BAT-0461;batterie;;Star-X Premium;;;34;Samsung Galaxy Note 10;;;;4;2;2;7;2
+CHG-0462;charge;;Standard;;;19;Samsung Galaxy Note 10;;;;0;1;2;10;0
+SON-0463;son;;Standard;;;11;Samsung Galaxy Note 10;;;;6;5;0;6;8
+VIT-0464;vitre;;Standard;;Blanc;22;Samsung Galaxy Note 10;;;;10;0;0;12;0
+LCD-0465;ecran;;Incell;non;Noir;101;Samsung Galaxy Note 20;;;;0;0;8;1;4
+LCD-0466;ecran;;Star-X Premium;non;Noir;128;Samsung Galaxy Note 20;;;;0;4;0;0;2
+LCD-0467;ecran;;Star-X Premium;oui;Noir;154;Samsung Galaxy Note 20;;;;7;0;5;9;2
+LCD-0468;ecran;;OLED;oui;Noir;234;Samsung Galaxy Note 20;;;;10;2;2;11;0
+BAT-0469;batterie;;Star-X Premium;;;34;Samsung Galaxy Note 20;;;;0;0;0;2;6
+BAT-0470;batterie;;Original;;;64;Samsung Galaxy Note 20;;;;3;4;6;0;0
+CHG-0471;charge;;Standard;;;19;Samsung Galaxy Note 20;;;;0;1;11;12;8
+CAM-0472;camera;;Original;;;53;Samsung Galaxy Note 20;;;;0;7;11;12;4
+VIT-0473;vitre;;Standard;;Noir;22;Samsung Galaxy Note 20;;;;9;0;12;1;12
+BTN-0474;bouton;;Standard;;;10;Samsung Galaxy Note 20;;;;3;10;11;0;6
+LCD-0475;ecran;;Incell;non;Noir;48;Apple iPhone 6;;;;0;0;4;12;2
+LCD-0476;ecran;;Star-X Premium;non;Noir;61;Apple iPhone 6;;;;4;0;4;0;12
+BAT-0477;batterie;;Star-X Premium;;;23;Apple iPhone 6;;;;8;0;11;2;9
+BAT-0478;batterie;;Original;;;44;Apple iPhone 6;;;;8;0;0;0;0
+CHG-0479;charge;;Standard;;;13;Apple iPhone 6;;;;8;8;4;0;0
+CAM-0480;camera;;Original;;;26;Apple iPhone 6;;;;0;8;7;1;6
+VIT-0481;vitre;;Standard;;Noir;15;Apple iPhone 6;;;;11;0;0;7;8
+BTN-0482;bouton;;Standard;;;8;Apple iPhone 6;;;;0;0;0;0;0
+LCD-0483;ecran;;Incell;non;Noir;49;Apple iPhone 6s;;;;6;7;11;12;0
+LCD-0484;ecran;;Star-X Premium;non;Noir;62;Apple iPhone 6s;;;;2;8;1;1;1
+BAT-0485;batterie;;Star-X Premium;;;24;Apple iPhone 6s;;;;0;8;5;6;12
+CHG-0486;charge;;Standard;;;13;Apple iPhone 6s;;;;3;0;0;12;6
+SON-0487;son;;Standard;;;9;Apple iPhone 6s;;;;5;1;12;12;11
+VIT-0488;vitre;;Standard;;Bleu;15;Apple iPhone 6s;;;;0;0;0;12;4
+LCD-0489;ecran;;Incell;non;Noir;50;Apple iPhone 7;;;;5;9;1;0;2
+LCD-0490;ecran;;Star-X Premium;non;Noir;63;Apple iPhone 7;;;;1;3;0;7;4
+BAT-0491;batterie;;Star-X Premium;;;24;Apple iPhone 7;;;;0;7;5;0;8
+CHG-0492;charge;;Standard;;;13;Apple iPhone 7;;;;6;1;0;9;8
+CAM-0493;camera;;Original;;;26;Apple iPhone 7;;;;9;11;0;7;11
+VIT-0494;vitre;;Standard;;Blanc;16;Apple iPhone 7;;;;4;10;0;12;8
+LCD-0495;ecran;;Incell;non;Noir;64;Apple iPhone 7 Plus;;;;5;9;0;6;4
+LCD-0496;ecran;;Star-X Premium;non;Noir;80;Apple iPhone 7 Plus;;;;0;10;12;0;1
+BAT-0497;batterie;;Star-X Premium;;;27;Apple iPhone 7 Plus;;;;2;3;11;1;0
+BAT-0498;batterie;;Original;;;50;Apple iPhone 7 Plus;;;;0;2;11;3;0
+CHG-0499;charge;;Standard;;;15;Apple iPhone 7 Plus;;;;0;9;9;2;4
+SON-0500;son;;Standard;;;9;Apple iPhone 7 Plus;;;;0;2;12;9;6
+VIT-0501;vitre;;Standard;;Noir;17;Apple iPhone 7 Plus;;;;11;4;12;0;0
+LCD-0502;ecran;;Incell;non;Noir;52;Apple iPhone 8;;;;3;0;1;8;4
+LCD-0503;ecran;;Star-X Premium;non;Noir;65;Apple iPhone 8;;;;0;0;7;5;0
+BAT-0504;batterie;;Star-X Premium;;;24;Apple iPhone 8;;;;12;5;2;7;6
+CHG-0505;charge;;Standard;;;13;Apple iPhone 8;;;;0;3;0;1;0
+CAM-0506;camera;;Original;;;27;Apple iPhone 8;;;;11;6;0;6;2
+VIT-0507;vitre;;Standard;;Bleu;16;Apple iPhone 8;;;;8;0;1;0;7
+BTN-0508;bouton;;Standard;;;8;Apple iPhone 8;;;;8;12;0;0;12
+LCD-0509;ecran;;Incell;non;Noir;66;Apple iPhone 8 Plus;;;;2;3;3;0;6
+LCD-0510;ecran;;Star-X Premium;non;Noir;83;Apple iPhone 8 Plus;;;;7;9;0;5;7
+BAT-0511;batterie;;Star-X Premium;;;27;Apple iPhone 8 Plus;;;;12;7;6;12;0
+CHG-0512;charge;;Standard;;;15;Apple iPhone 8 Plus;;;;7;10;8;12;2
+SON-0513;son;;Standard;;;9;Apple iPhone 8 Plus;;;;11;0;12;10;11
+VIT-0514;vitre;;Standard;;Blanc;18;Apple iPhone 8 Plus;;;;0;5;5;1;0
+LCD-0515;ecran;;Incell;non;Noir;96;Apple iPhone X;;;;7;11;0;4;5
+LCD-0516;ecran;;Star-X Premium;non;Noir;121;Apple iPhone X;;;;0;9;0;12;8
+LCD-0517;ecran;;OLED;non;Noir;222;Apple iPhone X;;;;11;1;7;0;1
+BAT-0518;batterie;;Star-X Premium;;;33;Apple iPhone X;;;;9;10;0;0;2
+BAT-0519;batterie;;Original;;;62;Apple iPhone X;;;;5;0;12;10;5
+CHG-0520;charge;;Standard;;;18;Apple iPhone X;;;;0;12;9;2;6
+CAM-0521;camera;;Original;;;51;Apple iPhone X;;;;1;4;2;9;8
+VIT-0522;vitre;;Standard;;Noir;22;Apple iPhone X;;;;1;0;3;0;9
+LCD-0523;ecran;;Incell;non;Noir;54;Apple iPhone XR;;;;12;0;0;7;7
+LCD-0524;ecran;;Star-X Premium;non;Noir;68;Apple iPhone XR;;;;4;4;0;2;8
+BAT-0525;batterie;;Star-X Premium;;;25;Apple iPhone XR;;;;6;0;7;4;12
+CHG-0526;charge;;Standard;;;14;Apple iPhone XR;;;;3;2;5;7;0
+SON-0527;son;;Standard;;;9;Apple iPhone XR;;;;10;1;12;0;2
+VIT-0528;vitre;;Standard;;Bleu;16;Apple iPhone XR;;;;9;7;4;9;6
+LCD-0529;ecran;;Incell;non;Noir;99;Apple iPhone XS;;;;8;0;8;3;0
+LCD-0530;ecran;;Star-X Premium;non;Noir;125;Apple iPhone XS;;;;5;1;12;7;0
+LCD-0531;ecran;;OLED;non;Noir;229;Apple iPhone XS;;;;0;0;11;11;1
+BAT-0532;batterie;;Star-X Premium;;;34;Apple iPhone XS;;;;2;1;11;5;2
+CHG-0533;charge;;Standard;;;18;Apple iPhone XS;;;;4;0;1;0;0
+CAM-0534;camera;;Original;;;52;Apple iPhone XS;;;;0;10;10;0;10
+VIT-0535;vitre;;Standard;;Blanc;22;Apple iPhone XS;;;;10;4;12;0;4
+BTN-0536;bouton;;Standard;;;10;Apple iPhone XS;;;;4;11;12;0;8
+LCD-0537;ecran;;Incell;non;Noir;100;Apple iPhone XS Max;;;;5;2;1;3;0
+LCD-0538;ecran;;Star-X Premium;non;Noir;127;Apple iPhone XS Max;;;;0;0;12;4;6
+LCD-0539;ecran;;OLED;non;Noir;233;Apple iPhone XS Max;;;;0;0;4;10;9
+BAT-0540;batterie;;Star-X Premium;;;34;Apple iPhone XS Max;;;;8;8;2;9;0
+BAT-0541;batterie;;Original;;;63;Apple iPhone XS Max;;;;6;11;6;0;0
+CHG-0542;charge;;Standard;;;19;Apple iPhone XS Max;;;;0;0;0;7;2
+SON-0543;son;;Standard;;;11;Apple iPhone XS Max;;;;0;0;6;10;1
+VIT-0544;vitre;;Standard;;Noir;22;Apple iPhone XS Max;;;;5;10;3;0;12
+LCD-0545;ecran;;Incell;non;Noir;57;Apple iPhone SE 2020;;;;0;11;12;8;9
+LCD-0546;ecran;;Star-X Premium;non;Noir;71;Apple iPhone SE 2020;;;;4;7;10;0;2
+BAT-0547;batterie;;Star-X Premium;;;25;Apple iPhone SE 2020;;;;7;0;0;1;11
+CHG-0548;charge;;Standard;;;14;Apple iPhone SE 2020;;;;0;7;0;0;3
+CAM-0549;camera;;Original;;;30;Apple iPhone SE 2020;;;;0;10;1;1;0
+VIT-0550;vitre;;Standard;;Bleu;16;Apple iPhone SE 2020;;;;5;6;9;8;4
+LCD-0551;ecran;;Incell;non;Noir;57;Apple iPhone SE 2022;;;;0;9;1;11;0
+LCD-0552;ecran;;Star-X Premium;non;Noir;73;Apple iPhone SE 2022;;;;0;3;11;5;1
+BAT-0553;batterie;;Star-X Premium;;;26;Apple iPhone SE 2022;;;;2;3;3;0;8
+CHG-0554;charge;;Standard;;;14;Apple iPhone SE 2022;;;;12;1;0;0;2
+SON-0555;son;;Standard;;;9;Apple iPhone SE 2022;;;;8;0;3;6;3
+VIT-0556;vitre;;Standard;;Blanc;17;Apple iPhone SE 2022;;;;9;8;1;11;12
+LCD-0557;ecran;;Incell;non;Noir;58;Apple iPhone 11;;;;5;9;7;5;10
+LCD-0558;ecran;;Star-X Premium;non;Noir;74;Apple iPhone 11;;;;3;0;11;5;1
+BAT-0559;batterie;;Star-X Premium;;;26;Apple iPhone 11;;;;11;12;1;0;11
+BAT-0560;batterie;;Original;;;48;Apple iPhone 11;;;;8;0;3;1;1
+CHG-0561;charge;;Standard;;;14;Apple iPhone 11;;;;0;0;10;3;0
+CAM-0562;camera;;Original;;;31;Apple iPhone 11;;;;6;0;0;0;0
+VIT-0563;vitre;;Standard;;Noir;17;Apple iPhone 11;;;;5;8;4;12;0
+BTN-0564;bouton;;Standard;;;8;Apple iPhone 11;;;;0;4;0;0;2
+LCD-0565;ecran;;Incell;non;Noir;133;Apple iPhone 11 Pro;;;;5;11;0;4;6
+LCD-0566;ecran;;Star-X Premium;non;Noir;168;Apple iPhone 11 Pro;;;;9;8;11;0;0
+LCD-0567;ecran;;OLED;non;Noir;308;Apple iPhone 11 Pro;;;;0;3;2;0;0
+BAT-0568;batterie;;Star-X Premium;;;39;Apple iPhone 11 Pro;;;;2;4;12;12;11
+CHG-0569;charge;;Standard;;;22;Apple iPhone 11 Pro;;;;4;12;2;2;0
+SON-0570;son;;Standard;;;13;Apple iPhone 11 Pro;;;;9;5;12;10;0
+VIT-0571;vitre;;Standard;;Bleu;26;Apple iPhone 11 Pro;;;;3;8;1;8;0
+LCD-0572;ecran;;Incell;non;Noir;183;Apple iPhone 11 Pro Max;;;;0;6;1;4;12
+LCD-0573;ecran;;Star-X Premium;non;Noir;231;Apple iPhone 11 Pro Max;;;;4;0;12;2;1
+LCD-0574;ecran;;OLED;non;Noir;424;Apple iPhone 11 Pro Max;;;;0;8;4;2;9
+BAT-0575;batterie;;Star-X Premium;;;46;Apple iPhone 11 Pro Max;;;;4;10;5;0;4
+CHG-0576;charge;;Standard;;;27;Apple iPhone 11 Pro Max;;;;3;9;10;0;8
+CAM-0577;camera;;Original;;;96;Apple iPhone 11 Pro Max;;;;0;12;4;5;6
+VIT-0578;vitre;;Standard;;Blanc;33;Apple iPhone 11 Pro Max;;;;4;12;12;0;2
+LCD-0579;ecran;;Incell;non;Noir;109;Apple iPhone 12 | Apple iPhone 12 Pro;;;;10;0;0;2;0
+LCD-0580;ecran;;Star-X Premium;non;Noir;138;Apple iPhone 12 | Apple iPhone 12 Pro;;;;12;0;12;2;0
+LCD-0581;ecran;;OLED;non;Noir;253;Apple iPhone 12 | Apple iPhone 12 Pro;;;;6;8;4;6;4
+BAT-0582;batterie;;Star-X Premium;;;35;Apple iPhone 12 | Apple iPhone 12 Pro;;;;0;0;6;7;0
+BAT-0583;batterie;;Original;;;66;Apple iPhone 12 | Apple iPhone 12 Pro;;;;5;7;0;5;0
+CHG-0584;charge;;Standard;;;19;Apple iPhone 12;;;;6;0;7;1;4
+SON-0585;son;;Standard;;;12;Apple iPhone 12;;;;4;1;12;0;11
+VIT-0586;vitre;;Standard;;Noir;23;Apple iPhone 12;;;;0;7;0;0;0
+LCD-0587;ecran;;Incell;non;Noir;111;Apple iPhone 12 mini;;;;5;12;4;3;0
+LCD-0588;ecran;;Star-X Premium;non;Noir;140;Apple iPhone 12 mini;;;;1;10;1;0;2
+LCD-0589;ecran;;OLED;non;Noir;256;Apple iPhone 12 mini;;;;0;0;0;5;9
+BAT-0590;batterie;;Star-X Premium;;;35;Apple iPhone 12 mini;;;;7;3;0;9;0
+CHG-0591;charge;;Standard;;;20;Apple iPhone 12 mini;;;;7;0;0;0;6
+CAM-0592;camera;;Original;;;58;Apple iPhone 12 mini;;;;0;12;0;9;7
+VIT-0593;vitre;;Standard;;Bleu;24;Apple iPhone 12 mini;;;;0;3;2;2;0
+BTN-0594;bouton;;Standard;;;11;Apple iPhone 12 mini;;;;0;1;0;1;11
+CHG-0595;charge;;Standard;;;23;Apple iPhone 12 Pro;;;;0;0;6;7;1
+SON-0596;son;;Standard;;;13;Apple iPhone 12 Pro;;;;11;12;0;5;8
+VIT-0597;vitre;;Standard;;Blanc;27;Apple iPhone 12 Pro;;;;2;6;6;11;0
+LCD-0598;ecran;;Incell;non;Noir;193;Apple iPhone 12 Pro Max;;;;8;0;0;12;9
+LCD-0599;ecran;;Star-X Premium;non;Noir;244;Apple iPhone 12 Pro Max;;;;3;10;3;4;6
+LCD-0600;ecran;;OLED;non;Noir;447;Apple iPhone 12 Pro Max;;;;0;12;6;8;8
+BAT-0601;batterie;;Star-X Premium;;;47;Apple iPhone 12 Pro Max;;;;4;12;11;0;0
+BAT-0602;batterie;;Original;;;88;Apple iPhone 12 Pro Max;;;;8;7;1;0;0
+CHG-0603;charge;;Standard;;;28;Apple iPhone 12 Pro Max;;;;8;7;2;0;1
+CAM-0604;camera;;Original;;;102;Apple iPhone 12 Pro Max;;;;11;3;7;6;11
+VIT-0605;vitre;;Standard;;Noir;34;Apple iPhone 12 Pro Max;;;;6;0;4;9;0
+LCD-0606;ecran;;Incell;non;Noir;115;Apple iPhone 13;;;;0;11;4;0;0
+LCD-0607;ecran;;Star-X Premium;non;Noir;145;Apple iPhone 13;;;;3;1;5;0;0
+LCD-0608;ecran;;OLED;non;Noir;266;Apple iPhone 13;;;;6;10;0;2;1
+BAT-0609;batterie;;Star-X Premium;;;36;Apple iPhone 13;;;;0;3;9;10;6
+CHG-0610;charge;;Standard;;;20;Apple iPhone 13;;;;4;2;10;10;11
+SON-0611;son;;Standard;;;12;Apple iPhone 13;;;;5;2;12;0;2
+VIT-0612;vitre;;Standard;;Bleu;24;Apple iPhone 13;;;;12;11;7;4;12
+LCD-0613;ecran;;Incell;non;Noir;117;Apple iPhone 13 mini;;;;0;6;11;9;5
+LCD-0614;ecran;;Star-X Premium;non;Noir;147;Apple iPhone 13 mini;;;;10;12;4;10;6
+LCD-0615;ecran;;OLED;non;Noir;270;Apple iPhone 13 mini;;;;2;2;12;7;0
+BAT-0616;batterie;;Star-X Premium;;;36;Apple iPhone 13 mini;;;;0;0;0;0;4
+CHG-0617;charge;;Standard;;;20;Apple iPhone 13 mini;;;;0;10;9;11;4
+CAM-0618;camera;;Original;;;61;Apple iPhone 13 mini;;;;7;0;0;9;5
+VIT-0619;vitre;;Standard;;Blanc;24;Apple iPhone 13 mini;;;;3;12;11;8;2
+BTN-0620;bouton;;Standard;;;11;Apple iPhone 13 mini;;;;0;0;3;10;6
+LCD-0621;ecran;;Incell;non;Noir;147;Apple iPhone 13 Pro;;;;11;3;7;2;12
+LCD-0622;ecran;;Star-X Premium;non;Noir;186;Apple iPhone 13 Pro;;;;0;0;0;9;5
+LCD-0623;ecran;;OLED;non;Noir;342;Apple iPhone 13 Pro;;;;7;3;10;6;8
+BAT-0624;batterie;;Star-X Premium;;;41;Apple iPhone 13 Pro;;;;11;0;4;0;8
+BAT-0625;batterie;;Original;;;77;Apple iPhone 13 Pro;;;;6;4;12;10;10
+CHG-0626;charge;;Standard;;;24;Apple iPhone 13 Pro;;;;6;5;0;0;10
+SON-0627;son;;Standard;;;14;Apple iPhone 13 Pro;;;;3;3;10;9;12
+VIT-0628;vitre;;Standard;;Noir;28;Apple iPhone 13 Pro;;;;5;0;0;0;10
+LCD-0629;ecran;;Incell;non;Noir;203;Apple iPhone 13 Pro Max;;;;0;5;12;0;12
+LCD-0630;ecran;;Star-X Premium;non;Noir;257;Apple iPhone 13 Pro Max;;;;4;9;0;0;0
+LCD-0631;ecran;;OLED;non;Noir;470;Apple iPhone 13 Pro Max;;;;1;4;0;12;1
+BAT-0632;batterie;;Star-X Premium;;;48;Apple iPhone 13 Pro Max;;;;11;9;12;0;0
+CHG-0633;charge;;Standard;;;29;Apple iPhone 13 Pro Max;;;;10;0;2;8;7
+CAM-0634;camera;;Original;;;107;Apple iPhone 13 Pro Max;;;;0;10;12;1;1
+VIT-0635;vitre;;Standard;;Bleu;36;Apple iPhone 13 Pro Max;;;;4;3;0;0;6
+LCD-0636;ecran;;Incell;non;Noir;121;Apple iPhone 14;;;;11;2;8;4;0
+LCD-0637;ecran;;Star-X Premium;non;Noir;153;Apple iPhone 14;;;;0;0;8;2;11
+LCD-0638;ecran;;OLED;non;Noir;280;Apple iPhone 14;;;;11;9;1;3;4
+BAT-0639;batterie;;Star-X Premium;;;37;Apple iPhone 14;;;;0;10;8;0;12
+CHG-0640;charge;;Standard;;;21;Apple iPhone 14;;;;0;1;0;12;12
+SON-0641;son;;Standard;;;12;Apple iPhone 14;;;;2;0;0;0;0
+VIT-0642;vitre;;Standard;;Blanc;25;Apple iPhone 14;;;;0;0;0;9;0
+LCD-0643;ecran;;Incell;non;Noir;153;Apple iPhone 14 Plus;;;;12;0;0;0;0
+LCD-0644;ecran;;Star-X Premium;non;Noir;193;Apple iPhone 14 Plus;;;;12;0;11;0;0
+LCD-0645;ecran;;OLED;non;Noir;354;Apple iPhone 14 Plus;;;;2;9;0;0;11
+BAT-0646;batterie;;Star-X Premium;;;42;Apple iPhone 14 Plus;;;;0;6;0;0;0
+BAT-0647;batterie;;Original;;;78;Apple iPhone 14 Plus;;;;8;0;0;1;3
+CHG-0648;charge;;Standard;;;24;Apple iPhone 14 Plus;;;;3;8;0;12;10
+CAM-0649;camera;;Original;;;81;Apple iPhone 14 Plus;;;;1;2;7;3;5
+VIT-0650;vitre;;Standard;;Noir;29;Apple iPhone 14 Plus;;;;3;2;3;5;0
+BTN-0651;bouton;;Standard;;;13;Apple iPhone 14 Plus;;;;0;12;5;0;9
+LCD-0652;ecran;;Incell;non;Noir;155;Apple iPhone 14 Pro;;;;1;6;0;4;10
+LCD-0653;ecran;;Star-X Premium;non;Noir;196;Apple iPhone 14 Pro;;;;2;0;0;1;7
+LCD-0654;ecran;;OLED;non;Noir;359;Apple iPhone 14 Pro;;;;11;0;0;9;0
+BAT-0655;batterie;;Star-X Premium;;;42;Apple iPhone 14 Pro;;;;0;10;5;0;4
+CHG-0656;charge;;Standard;;;24;Apple iPhone 14 Pro;;;;3;9;0;3;1
+SON-0657;son;;Standard;;;14;Apple iPhone 14 Pro;;;;0;2;9;2;4
+VIT-0658;vitre;;Standard;;Bleu;29;Apple iPhone 14 Pro;;;;12;3;1;0;8
+LCD-0659;ecran;;Incell;non;Noir;213;Apple iPhone 14 Pro Max;;;;0;2;0;12;0
+LCD-0660;ecran;;Star-X Premium;non;Noir;269;Apple iPhone 14 Pro Max;;;;4;0;9;0;5
+LCD-0661;ecran;;OLED;non;Noir;493;Apple iPhone 14 Pro Max;;;;8;4;7;11;2
+BAT-0662;batterie;;Star-X Premium;;;49;Apple iPhone 14 Pro Max;;;;0;4;10;0;10
+CHG-0663;charge;;Standard;;;30;Apple iPhone 14 Pro Max;;;;11;0;0;11;5
+CAM-0664;camera;;Original;;;112;Apple iPhone 14 Pro Max;;;;0;9;12;6;8
+VIT-0665;vitre;;Standard;;Blanc;37;Apple iPhone 14 Pro Max;;;;9;9;1;1;9
+LCD-0666;ecran;;Incell;non;Noir;127;Apple iPhone 15;;;;2;12;1;4;10
+LCD-0667;ecran;;Star-X Premium;non;Noir;160;Apple iPhone 15;;;;0;8;1;11;10
+LCD-0668;ecran;;OLED;non;Noir;294;Apple iPhone 15;;;;0;1;2;9;12
+BAT-0669;batterie;;Star-X Premium;;;38;Apple iPhone 15;;;;2;0;6;5;8
+BAT-0670;batterie;;Original;;;71;Apple iPhone 15;;;;2;5;8;6;10
+CHG-0671;charge;;Standard;;;21;Apple iPhone 15;;;;3;6;11;1;7
+SON-0672;son;;Standard;;;13;Apple iPhone 15;;;;0;0;2;7;0
+VIT-0673;vitre;;Standard;;Noir;26;Apple iPhone 15;;;;0;2;9;9;0
+LCD-0674;ecran;;Incell;non;Noir;160;Apple iPhone 15 Plus;;;;0;6;0;12;3
+LCD-0675;ecran;;Star-X Premium;non;Noir;203;Apple iPhone 15 Plus;;;;1;0;9;5;2
+LCD-0676;ecran;;OLED;non;Noir;371;Apple iPhone 15 Plus;;;;0;0;10;0;4
+BAT-0677;batterie;;Star-X Premium;;;43;Apple iPhone 15 Plus;;;;10;11;5;2;0
+CHG-0678;charge;;Standard;;;25;Apple iPhone 15 Plus;;;;3;11;0;0;0
+CAM-0679;camera;;Original;;;84;Apple iPhone 15 Plus;;;;0;0;0;6;0
+VIT-0680;vitre;;Standard;;Bleu;30;Apple iPhone 15 Plus;;;;5;2;4;1;0
+BTN-0681;bouton;;Standard;;;13;Apple iPhone 15 Plus;;;;3;5;0;5;0
+LCD-0682;ecran;;Incell;non;Noir;162;Apple iPhone 15 Pro;;;;0;7;11;10;2
+LCD-0683;ecran;;Star-X Premium;non;Noir;205;Apple iPhone 15 Pro;;;;0;7;5;7;5
+LCD-0684;ecran;;OLED;non;Noir;375;Apple iPhone 15 Pro;;;;0;6;8;12;6
+BAT-0685;batterie;;Star-X Premium;;;43;Apple iPhone 15 Pro;;;;3;12;0;4;6
+CHG-0686;charge;;Standard;;;25;Apple iPhone 15 Pro;;;;12;11;0;3;0
+SON-0687;son;;Standard;;;15;Apple iPhone 15 Pro;;;;7;0;1;1;1
+VIT-0688;vitre;;Standard;;Blanc;30;Apple iPhone 15 Pro;;;;10;9;10;5;0
+LCD-0689;ecran;;Incell;non;Noir;223;Apple iPhone 15 Pro Max;;;;11;0;0;0;10
+LCD-0690;ecran;;Star-X Premium;non;Noir;282;Apple iPhone 15 Pro Max;;;;0;0;0;2;8
+LCD-0691;ecran;;OLED;non;Noir;516;Apple iPhone 15 Pro Max;;;;9;11;7;8;5
+BAT-0692;batterie;;Star-X Premium;;;50;Apple iPhone 15 Pro Max;;;;7;6;3;5;7
+BAT-0693;batterie;;Original;;;94;Apple iPhone 15 Pro Max;;;;4;11;11;2;3
+CHG-0694;charge;;Standard;;;31;Apple iPhone 15 Pro Max;;;;0;11;1;11;0
+CAM-0695;camera;;Original;;;117;Apple iPhone 15 Pro Max;;;;0;3;7;10;0
+VIT-0696;vitre;;Standard;;Noir;38;Apple iPhone 15 Pro Max;;;;8;7;9;3;12
+LCD-0697;ecran;;Incell;non;Noir;133;Apple iPhone 16;;;;5;2;2;8;1
+LCD-0698;ecran;;Star-X Premium;non;Noir;168;Apple iPhone 16;;;;11;0;9;5;9
+LCD-0699;ecran;;OLED;non;Noir;307;Apple iPhone 16;;;;0;1;0;0;0
+BAT-0700;batterie;;Star-X Premium;;;39;Apple iPhone 16;;;;0;1;7;5;11
+CHG-0701;charge;;Standard;;;22;Apple iPhone 16;;;;0;2;11;7;10
+SON-0702;son;;Standard;;;13;Apple iPhone 16;;;;3;5;12;8;0
+VIT-0703;vitre;;Standard;;Bleu;26;Apple iPhone 16;;;;1;0;2;4;2
+LCD-0704;ecran;;Incell;non;Noir;168;Apple iPhone 16 Plus;;;;9;0;7;10;12
+LCD-0705;ecran;;Star-X Premium;non;Noir;212;Apple iPhone 16 Plus;;;;0;0;4;0;1
+LCD-0706;ecran;;OLED;non;Noir;388;Apple iPhone 16 Plus;;;;0;4;5;3;8
+BAT-0707;batterie;;Star-X Premium;;;44;Apple iPhone 16 Plus;;;;5;8;5;0;6
+CHG-0708;charge;;Standard;;;26;Apple iPhone 16 Plus;;;;9;0;5;0;4
+CAM-0709;camera;;Original;;;88;Apple iPhone 16 Plus;;;;0;8;1;2;4
+VIT-0710;vitre;;Standard;;Blanc;31;Apple iPhone 16 Plus;;;;6;0;1;0;0
+BTN-0711;bouton;;Standard;;;14;Apple iPhone 16 Plus;;;;0;2;9;0;4
+LCD-0712;ecran;;Incell;non;Noir;169;Apple iPhone 16 Pro;;;;0;0;1;0;0
+LCD-0713;ecran;;Star-X Premium;non;Noir;214;Apple iPhone 16 Pro;;;;11;5;2;2;8
+LCD-0714;ecran;;OLED;non;Noir;392;Apple iPhone 16 Pro;;;;0;8;0;3;11
+BAT-0715;batterie;;Star-X Premium;;;44;Apple iPhone 16 Pro;;;;0;4;0;0;1
+BAT-0716;batterie;;Original;;;82;Apple iPhone 16 Pro;;;;4;0;2;0;3
+CHG-0717;charge;;Standard;;;26;Apple iPhone 16 Pro;;;;9;12;11;3;6
+SON-0718;son;;Standard;;;15;Apple iPhone 16 Pro;;;;0;4;2;7;6
+VIT-0719;vitre;;Standard;;Noir;31;Apple iPhone 16 Pro;;;;0;0;0;0;1
+LCD-0720;ecran;;Incell;non;Noir;233;Apple iPhone 16 Pro Max;;;;2;8;8;0;5
+LCD-0721;ecran;;Star-X Premium;non;Noir;294;Apple iPhone 16 Pro Max;;;;1;11;12;9;8
+LCD-0722;ecran;;OLED;non;Noir;540;Apple iPhone 16 Pro Max;;;;0;0;0;0;0
+BAT-0723;batterie;;Star-X Premium;;;52;Apple iPhone 16 Pro Max;;;;7;10;2;1;0
+CHG-0724;charge;;Standard;;;33;Apple iPhone 16 Pro Max;;;;11;1;0;3;5
+CAM-0725;camera;;Original;;;123;Apple iPhone 16 Pro Max;;;;0;5;11;10;7
+VIT-0726;vitre;;Standard;;Bleu;40;Apple iPhone 16 Pro Max;;;;1;0;8;2;8
+LCD-0727;ecran;;Incell;non;Noir;32;Xiaomi Redmi 9;;;;0;8;6;0;0
+LCD-0728;ecran;;Star-X Premium;non;Noir;41;Xiaomi Redmi 9;;;;12;11;0;1;0
+LCD-0729;ecran;;Star-X Premium;oui;Noir;49;Xiaomi Redmi 9;;;;0;5;9;11;11
+BAT-0730;batterie;;Star-X Premium;;;19;Xiaomi Redmi 9;;;;0;11;9;0;0
+BAT-0731;batterie;;Original;;;36;Xiaomi Redmi 9;;;;1;8;0;9;12
+CHG-0732;charge;;Standard;;;11;Xiaomi Redmi 9;;;;2;7;0;5;0
+CAM-0733;camera;;Original;;;17;Xiaomi Redmi 9;;;;10;12;6;9;0
+VIT-0734;vitre;;Standard;;Noir;13;Xiaomi Redmi 9;;;;9;0;0;11;0
+BTN-0735;bouton;;Standard;;;7;Xiaomi Redmi 9;;;;0;1;3;4;0
+LCD-0736;ecran;;Incell;non;Noir;33;Xiaomi Redmi 9A | Xiaomi Redmi 9C | Xiaomi Redmi 10A;;;;0;9;2;0;1
+LCD-0737;ecran;;Star-X Premium;non;Noir;41;Xiaomi Redmi 9A | Xiaomi Redmi 9C | Xiaomi Redmi 10A;;;;0;12;6;10;6
+LCD-0738;ecran;;Star-X Premium;oui;Noir;50;Xiaomi Redmi 9A | Xiaomi Redmi 9C | Xiaomi Redmi 10A;;;;12;0;2;3;5
+BAT-0739;batterie;;Star-X Premium;;;19;Xiaomi Redmi 9A | Xiaomi Redmi 9C | Xiaomi Redmi 10A;;;;0;7;2;0;0
+CHG-0740;charge;;Standard;;;11;Xiaomi Redmi 9A;;;;6;2;0;6;0
+SON-0741;son;;Standard;;;8;Xiaomi Redmi 9A;;;;0;3;12;0;2
+VIT-0742;vitre;;Standard;;Bleu;13;Xiaomi Redmi 9A;;;;5;0;1;10;11
+CHG-0743;charge;;Standard;;;12;Xiaomi Redmi 9C;;;;3;0;0;10;10
+CAM-0744;camera;;Original;;;18;Xiaomi Redmi 9C;;;;2;0;0;6;2
+VIT-0745;vitre;;Standard;;Blanc;13;Xiaomi Redmi 9C;;;;5;1;0;8;11
+LCD-0746;ecran;;Incell;non;Noir;34;Xiaomi Redmi 10;;;;1;0;6;0;2
+LCD-0747;ecran;;Star-X Premium;non;Noir;43;Xiaomi Redmi 10;;;;0;11;5;12;4
+LCD-0748;ecran;;Star-X Premium;oui;Noir;52;Xiaomi Redmi 10;;;;1;0;6;0;5
+BAT-0749;batterie;;Star-X Premium;;;20;Xiaomi Redmi 10;;;;11;2;0;4;9
+BAT-0750;batterie;;Original;;;37;Xiaomi Redmi 10;;;;0;0;11;0;0
+CHG-0751;charge;;Standard;;;12;Xiaomi Redmi 10;;;;7;3;0;11;0
+SON-0752;son;;Standard;;;8;Xiaomi Redmi 10;;;;0;8;10;1;0
+VIT-0753;vitre;;Standard;;Noir;13;Xiaomi Redmi 10;;;;5;3;4;0;5
+CHG-0754;charge;;Standard;;;12;Xiaomi Redmi 10A;;;;2;4;8;0;5
+CAM-0755;camera;;Original;;;18;Xiaomi Redmi 10A;;;;0;4;12;8;8
+VIT-0756;vitre;;Standard;;Bleu;14;Xiaomi Redmi 10A;;;;4;7;8;9;1
+BTN-0757;bouton;;Standard;;;7;Xiaomi Redmi 10A;;;;8;5;1;12;2
+LCD-0758;ecran;;Incell;non;Noir;35;Xiaomi Redmi 10C;;;;10;2;7;4;11
+LCD-0759;ecran;;Star-X Premium;non;Noir;44;Xiaomi Redmi 10C;;;;0;12;0;1;8
+LCD-0760;ecran;;Star-X Premium;oui;Noir;53;Xiaomi Redmi 10C;;;;0;7;0;7;0
+BAT-0761;batterie;;Star-X Premium;;;20;Xiaomi Redmi 10C;;;;12;0;11;9;5
+CHG-0762;charge;;Standard;;;12;Xiaomi Redmi 10C;;;;6;0;6;0;4
+SON-0763;son;;Standard;;;8;Xiaomi Redmi 10C;;;;8;0;6;0;10
+VIT-0764;vitre;;Standard;;Blanc;14;Xiaomi Redmi 10C;;;;0;3;0;4;0
+LCD-0765;ecran;;Incell;non;Noir;35;Xiaomi Redmi 12;;;;5;0;12;1;6
+LCD-0766;ecran;;Star-X Premium;non;Noir;45;Xiaomi Redmi 12;;;;0;12;0;6;9
+LCD-0767;ecran;;Star-X Premium;oui;Noir;54;Xiaomi Redmi 12;;;;1;7;10;0;7
+BAT-0768;batterie;;Star-X Premium;;;20;Xiaomi Redmi 12;;;;10;0;5;11;0
+BAT-0769;batterie;;Original;;;38;Xiaomi Redmi 12;;;;1;7;11;2;2
+CHG-0770;charge;;Standard;;;12;Xiaomi Redmi 12;;;;0;0;10;4;12
+CAM-0771;camera;;Original;;;19;Xiaomi Redmi 12;;;;0;6;2;8;0
+VIT-0772;vitre;;Standard;;Noir;14;Xiaomi Redmi 12;;;;0;12;5;7;3
+LCD-0773;ecran;;Incell;non;Noir;36;Xiaomi Redmi 12C | Xiaomi Redmi 13C;;;;5;0;0;6;12
+LCD-0774;ecran;;Star-X Premium;non;Noir;45;Xiaomi Redmi 12C | Xiaomi Redmi 13C;;;;10;0;10;0;6
+LCD-0775;ecran;;Star-X Premium;oui;Noir;55;Xiaomi Redmi 12C | Xiaomi Redmi 13C;;;;8;4;1;0;0
+BAT-0776;batterie;;Star-X Premium;;;20;Xiaomi Redmi 12C | Xiaomi Redmi 13C;;;;10;11;6;3;0
+CHG-0777;charge;;Standard;;;12;Xiaomi Redmi 12C;;;;0;3;0;1;1
+SON-0778;son;;Standard;;;8;Xiaomi Redmi 12C;;;;12;6;11;12;2
+VIT-0779;vitre;;Standard;;Bleu;14;Xiaomi Redmi 12C;;;;0;4;7;4;10
+LCD-0780;ecran;;Incell;non;Noir;36;Xiaomi Redmi 13;;;;3;3;3;4;0
+LCD-0781;ecran;;Star-X Premium;non;Noir;46;Xiaomi Redmi 13;;;;0;0;1;0;0
+LCD-0782;ecran;;Star-X Premium;oui;Noir;55;Xiaomi Redmi 13;;;;12;7;11;5;0
+BAT-0783;batterie;;Star-X Premium;;;20;Xiaomi Redmi 13;;;;8;6;0;7;0
+CHG-0784;charge;;Standard;;;12;Xiaomi Redmi 13;;;;5;0;3;4;7
+CAM-0785;camera;;Original;;;19;Xiaomi Redmi 13;;;;0;2;6;2;0
+VIT-0786;vitre;;Standard;;Blanc;14;Xiaomi Redmi 13;;;;10;7;0;3;0
+BTN-0787;bouton;;Standard;;;7;Xiaomi Redmi 13;;;;3;11;0;7;0
+CHG-0788;charge;;Standard;;;12;Xiaomi Redmi 13C;;;;5;0;0;0;0
+SON-0789;son;;Standard;;;8;Xiaomi Redmi 13C;;;;0;11;7;5;12
+VIT-0790;vitre;;Standard;;Noir;14;Xiaomi Redmi 13C;;;;11;3;0;1;7
+LCD-0791;ecran;;Incell;non;Noir;37;Xiaomi Redmi 14C;;;;7;3;12;4;3
+LCD-0792;ecran;;Star-X Premium;non;Noir;47;Xiaomi Redmi 14C;;;;10;0;0;8;7
+LCD-0793;ecran;;Star-X Premium;oui;Noir;57;Xiaomi Redmi 14C;;;;0;1;4;1;10
+BAT-0794;batterie;;Star-X Premium;;;21;Xiaomi Redmi 14C;;;;0;9;4;11;7
+CHG-0795;charge;;Standard;;;12;Xiaomi Redmi 14C;;;;3;7;0;10;4
+CAM-0796;camera;;Original;;;20;Xiaomi Redmi 14C;;;;0;0;7;11;3
+VIT-0797;vitre;;Standard;;Bleu;14;Xiaomi Redmi 14C;;;;10;10;0;6;4
+LCD-0798;ecran;;Incell;non;Noir;38;Xiaomi Redmi A1;;;;2;3;12;3;0
+LCD-0799;ecran;;Star-X Premium;non;Noir;48;Xiaomi Redmi A1;;;;0;12;0;5;3
+LCD-0800;ecran;;Star-X Premium;oui;Noir;58;Xiaomi Redmi A1;;;;4;0;11;0;2
+BAT-0801;batterie;;Star-X Premium;;;21;Xiaomi Redmi A1;;;;8;10;5;12;5
+CHG-0802;charge;;Standard;;;12;Xiaomi Redmi A1;;;;5;1;9;8;0
+SON-0803;son;;Standard;;;8;Xiaomi Redmi A1;;;;2;6;6;0;1
+VIT-0804;vitre;;Standard;;Blanc;14;Xiaomi Redmi A1;;;;11;9;10;0;0
+LCD-0805;ecran;;Incell;non;Noir;38;Xiaomi Redmi A2;;;;5;8;5;12;0
+LCD-0806;ecran;;Star-X Premium;non;Noir;48;Xiaomi Redmi A2;;;;0;8;10;10;9
+LCD-0807;ecran;;Star-X Premium;oui;Noir;58;Xiaomi Redmi A2;;;;2;2;5;0;7
+BAT-0808;batterie;;Star-X Premium;;;21;Xiaomi Redmi A2;;;;8;9;8;12;7
+BAT-0809;batterie;;Original;;;39;Xiaomi Redmi A2;;;;1;6;6;7;0
+CHG-0810;charge;;Standard;;;12;Xiaomi Redmi A2;;;;0;10;0;0;8
+CAM-0811;camera;;Original;;;20;Xiaomi Redmi A2;;;;3;6;7;0;5
+VIT-0812;vitre;;Standard;;Noir;14;Xiaomi Redmi A2;;;;8;1;0;9;7
+BTN-0813;bouton;;Standard;;;7;Xiaomi Redmi A2;;;;3;7;0;0;9
+LCD-0814;ecran;;Incell;non;Noir;39;Xiaomi Redmi A3;;;;6;0;5;7;5
+LCD-0815;ecran;;Star-X Premium;non;Noir;49;Xiaomi Redmi A3;;;;6;11;12;7;12
+LCD-0816;ecran;;Star-X Premium;oui;Noir;59;Xiaomi Redmi A3;;;;8;0;7;0;8
+BAT-0817;batterie;;Star-X Premium;;;21;Xiaomi Redmi A3;;;;0;2;8;4;12
+CHG-0818;charge;;Standard;;;12;Xiaomi Redmi A3;;;;5;7;10;10;12
+SON-0819;son;;Standard;;;8;Xiaomi Redmi A3;;;;2;9;12;0;6
+VIT-0820;vitre;;Standard;;Bleu;14;Xiaomi Redmi A3;;;;0;0;11;7;0
+LCD-0821;ecran;;Incell;non;Noir;39;Xiaomi Redmi Note 8;;;;12;9;1;0;0
+LCD-0822;ecran;;Star-X Premium;non;Noir;50;Xiaomi Redmi Note 8;;;;2;6;12;0;4
+LCD-0823;ecran;;Star-X Premium;oui;Noir;60;Xiaomi Redmi Note 8;;;;6;0;0;10;7
+BAT-0824;batterie;;Star-X Premium;;;21;Xiaomi Redmi Note 8;;;;4;10;9;0;7
+CHG-0825;charge;;Standard;;;12;Xiaomi Redmi Note 8;;;;0;3;0;2;3
+CAM-0826;camera;;Original;;;21;Xiaomi Redmi Note 8;;;;11;3;0;9;0
+VIT-0827;vitre;;Standard;;Blanc;14;Xiaomi Redmi Note 8;;;;0;0;1;12;3
+LCD-0828;ecran;;Incell;non;Noir;90;Xiaomi Redmi Note 8 Pro;;;;8;4;11;9;7
+LCD-0829;ecran;;Star-X Premium;non;Noir;113;Xiaomi Redmi Note 8 Pro;;;;1;9;1;1;10
+LCD-0830;ecran;;Star-X Premium;oui;Noir;137;Xiaomi Redmi Note 8 Pro;;;;2;5;10;8;6
+LCD-0831;ecran;;OLED;oui;Noir;207;Xiaomi Redmi Note 8 Pro;;;;0;2;0;6;7
+BAT-0832;batterie;;Star-X Premium;;;32;Xiaomi Redmi Note 8 Pro;;;;3;11;4;6;3
+BAT-0833;batterie;;Original;;;60;Xiaomi Redmi Note 8 Pro;;;;9;10;3;9;9
+CHG-0834;charge;;Standard;;;17;Xiaomi Redmi Note 8 Pro;;;;6;3;7;8;0
+SON-0835;son;;Standard;;;11;Xiaomi Redmi Note 8 Pro;;;;2;10;0;5;4
+VIT-0836;vitre;;Standard;;Noir;21;Xiaomi Redmi Note 8 Pro;;;;4;12;0;0;0
+LCD-0837;ecran;;Incell;non;Noir;40;Xiaomi Redmi Note 9;;;;10;3;0;0;6
+LCD-0838;ecran;;Star-X Premium;non;Noir;51;Xiaomi Redmi Note 9;;;;0;0;6;10;0
+LCD-0839;ecran;;Star-X Premium;oui;Noir;62;Xiaomi Redmi Note 9;;;;1;0;12;11;0
+BAT-0840;batterie;;Star-X Premium;;;21;Xiaomi Redmi Note 9;;;;11;5;11;5;9
+CHG-0841;charge;;Standard;;;12;Xiaomi Redmi Note 9;;;;6;0;0;11;4
+CAM-0842;camera;;Original;;;21;Xiaomi Redmi Note 9;;;;8;0;4;10;0
+VIT-0843;vitre;;Standard;;Bleu;14;Xiaomi Redmi Note 9;;;;3;0;4;0;4
+BTN-0844;bouton;;Standard;;;7;Xiaomi Redmi Note 9;;;;7;12;0;7;1
+LCD-0845;ecran;;Incell;non;Noir;41;Xiaomi Redmi Note 9S | Xiaomi Redmi Note 9 Pro;;;;4;4;2;8;12
+LCD-0846;ecran;;Star-X Premium;non;Noir;52;Xiaomi Redmi Note 9S | Xiaomi Redmi Note 9 Pro;;;;0;0;12;10;9
+LCD-0847;ecran;;Star-X Premium;oui;Noir;62;Xiaomi Redmi Note 9S | Xiaomi Redmi Note 9 Pro;;;;0;11;12;0;11
+BAT-0848;batterie;;Star-X Premium;;;22;Xiaomi Redmi Note 9S | Xiaomi Redmi Note 9 Pro;;;;5;0;0;10;5
+CHG-0849;charge;;Standard;;;12;Xiaomi Redmi Note 9S;;;;10;1;3;5;0
+SON-0850;son;;Standard;;;8;Xiaomi Redmi Note 9S;;;;12;10;6;12;0
+VIT-0851;vitre;;Standard;;Blanc;14;Xiaomi Redmi Note 9S;;;;4;3;4;10;9
+CHG-0852;charge;;Standard;;;18;Xiaomi Redmi Note 9 Pro;;;;0;3;0;0;12
+CAM-0853;camera;;Original;;;49;Xiaomi Redmi Note 9 Pro;;;;4;6;0;0;0
+VIT-0854;vitre;;Standard;;Noir;21;Xiaomi Redmi Note 9 Pro;;;;0;0;10;4;8
+LCD-0855;ecran;;Incell;non;Noir;42;Xiaomi Redmi Note 10 | Xiaomi Redmi Note 10S;;;;5;5;6;0;11
+LCD-0856;ecran;;Star-X Premium;non;Noir;53;Xiaomi Redmi Note 10 | Xiaomi Redmi Note 10S;;;;0;12;12;1;0
+LCD-0857;ecran;;Star-X Premium;oui;Noir;64;Xiaomi Redmi Note 10 | Xiaomi Redmi Note 10S;;;;10;9;0;7;0
+BAT-0858;batterie;;Star-X Premium;;;22;Xiaomi Redmi Note 10 | Xiaomi Redmi Note 10S;;;;0;0;0;1;10
+CHG-0859;charge;;Standard;;;12;Xiaomi Redmi Note 10;;;;6;0;9;0;0
+SON-0860;son;;Standard;;;8;Xiaomi Redmi Note 10;;;;3;3;12;5;3
+VIT-0861;vitre;;Standard;;Bleu;15;Xiaomi Redmi Note 10;;;;12;1;0;9;6
+CHG-0862;charge;;Standard;;;12;Xiaomi Redmi Note 10S;;;;3;4;0;1;5
+CAM-0863;camera;;Original;;;22;Xiaomi Redmi Note 10S;;;;0;0;0;1;0
+VIT-0864;vitre;;Standard;;Blanc;15;Xiaomi Redmi Note 10S;;;;7;2;10;3;0
+BTN-0865;bouton;;Standard;;;7;Xiaomi Redmi Note 10S;;;;10;0;0;3;3
+LCD-0866;ecran;;Incell;non;Noir;96;Xiaomi Redmi Note 10 Pro;;;;0;9;11;11;0
+LCD-0867;ecran;;Star-X Premium;non;Noir;122;Xiaomi Redmi Note 10 Pro;;;;6;1;11;0;0
+LCD-0868;ecran;;Star-X Premium;oui;Noir;147;Xiaomi Redmi Note 10 Pro;;;;12;0;0;7;3
+LCD-0869;ecran;;OLED;oui;Noir;223;Xiaomi Redmi Note 10 Pro;;;;8;0;5;11;12
+BAT-0870;batterie;;Star-X Premium;;;33;Xiaomi Redmi Note 10 Pro;;;;12;2;0;7;0
+BAT-0871;batterie;;Original;;;62;Xiaomi Redmi Note 10 Pro;;;;2;0;0;1;12
+CHG-0872;charge;;Standard;;;18;Xiaomi Redmi Note 10 Pro;;;;2;1;8;0;9
+SON-0873;son;;Standard;;;11;Xiaomi Redmi Note 10 Pro;;;;10;12;10;0;9
+VIT-0874;vitre;;Standard;;Noir;22;Xiaomi Redmi Note 10 Pro;;;;6;5;0;10;11
+LCD-0875;ecran;;Incell;non;Noir;43;Xiaomi Redmi Note 11;;;;0;7;0;0;1
+LCD-0876;ecran;;Star-X Premium;non;Noir;55;Xiaomi Redmi Note 11;;;;7;10;2;0;0
+LCD-0877;ecran;;Star-X Premium;oui;Noir;66;Xiaomi Redmi Note 11;;;;4;3;6;6;2
+BAT-0878;batterie;;Star-X Premium;;;22;Xiaomi Redmi Note 11;;;;0;0;10;5;8
+CHG-0879;charge;;Standard;;;13;Xiaomi Redmi Note 11;;;;11;1;8;1;6
+CAM-0880;camera;;Original;;;23;Xiaomi Redmi Note 11;;;;8;5;8;10;3
+VIT-0881;vitre;;Standard;;Bleu;15;Xiaomi Redmi Note 11;;;;9;3;7;0;9
+LCD-0882;ecran;;Incell;non;Noir;99;Xiaomi Redmi Note 11 Pro;;;;8;6;2;7;8
+LCD-0883;ecran;;Star-X Premium;non;Noir;124;Xiaomi Redmi Note 11 Pro;;;;4;6;11;0;1
+LCD-0884;ecran;;Star-X Premium;oui;Noir;150;Xiaomi Redmi Note 11 Pro;;;;5;10;2;6;3
+LCD-0885;ecran;;OLED;oui;Noir;228;Xiaomi Redmi Note 11 Pro;;;;12;8;7;0;12
+BAT-0886;batterie;;Star-X Premium;;;33;Xiaomi Redmi Note 11 Pro;;;;5;6;10;12;7
+CHG-0887;charge;;Standard;;;18;Xiaomi Redmi Note 11 Pro;;;;5;0;0;0;1
+SON-0888;son;;Standard;;;11;Xiaomi Redmi Note 11 Pro;;;;4;6;6;7;9
+VIT-0889;vitre;;Standard;;Blanc;22;Xiaomi Redmi Note 11 Pro;;;;0;12;11;0;1
+LCD-0890;ecran;;Incell;non;Noir;44;Xiaomi Redmi Note 12;;;;6;0;10;4;6
+LCD-0891;ecran;;Star-X Premium;non;Noir;56;Xiaomi Redmi Note 12;;;;3;6;3;4;1
+LCD-0892;ecran;;Star-X Premium;oui;Noir;68;Xiaomi Redmi Note 12;;;;0;2;3;0;11
+BAT-0893;batterie;;Star-X Premium;;;22;Xiaomi Redmi Note 12;;;;12;8;9;7;4
+BAT-0894;batterie;;Original;;;42;Xiaomi Redmi Note 12;;;;3;2;0;2;0
+CHG-0895;charge;;Standard;;;13;Xiaomi Redmi Note 12;;;;4;12;0;5;6
+CAM-0896;camera;;Original;;;23;Xiaomi Redmi Note 12;;;;0;12;3;11;0
+VIT-0897;vitre;;Standard;;Noir;15;Xiaomi Redmi Note 12;;;;8;8;0;7;5
+BTN-0898;bouton;;Standard;;;7;Xiaomi Redmi Note 12;;;;10;0;10;3;0
+LCD-0899;ecran;;Incell;non;Noir;101;Xiaomi Redmi Note 12 Pro;;;;6;5;0;12;9
+LCD-0900;ecran;;Star-X Premium;non;Noir;127;Xiaomi Redmi Note 12 Pro;;;;3;11;5;0;0
+LCD-0901;ecran;;Star-X Premium;oui;Noir;154;Xiaomi Redmi Note 12 Pro;;;;3;12;1;0;11
+LCD-0902;ecran;;OLED;oui;Noir;233;Xiaomi Redmi Note 12 Pro;;;;9;8;2;9;2
+BAT-0903;batterie;;Star-X Premium;;;34;Xiaomi Redmi Note 12 Pro;;;;0;0;10;0;3
+CHG-0904;charge;;Standard;;;19;Xiaomi Redmi Note 12 Pro;;;;1;8;9;8;0
+SON-0905;son;;Standard;;;11;Xiaomi Redmi Note 12 Pro;;;;1;0;11;2;0
+VIT-0906;vitre;;Standard;;Bleu;22;Xiaomi Redmi Note 12 Pro;;;;11;5;10;2;11
+LCD-0907;ecran;;Incell;non;Noir;45;Xiaomi Redmi Note 13;;;;0;4;10;5;2
+LCD-0908;ecran;;Star-X Premium;non;Noir;57;Xiaomi Redmi Note 13;;;;12;12;8;3;0
+LCD-0909;ecran;;Star-X Premium;oui;Noir;69;Xiaomi Redmi Note 13;;;;6;12;9;8;0
+BAT-0910;batterie;;Star-X Premium;;;23;Xiaomi Redmi Note 13;;;;0;9;0;12;0
+CHG-0911;charge;;Standard;;;13;Xiaomi Redmi Note 13;;;;12;8;4;7;1
+CAM-0912;camera;;Original;;;24;Xiaomi Redmi Note 13;;;;0;9;11;9;0
+VIT-0913;vitre;;Standard;;Blanc;15;Xiaomi Redmi Note 13;;;;3;0;8;0;11
+LCD-0914;ecran;;Incell;non;Noir;103;Xiaomi Redmi Note 13 Pro;;;;1;0;0;0;0
+LCD-0915;ecran;;Star-X Premium;non;Noir;130;Xiaomi Redmi Note 13 Pro;;;;4;1;0;12;0
+LCD-0916;ecran;;Star-X Premium;oui;Noir;157;Xiaomi Redmi Note 13 Pro;;;;10;9;0;4;3
+LCD-0917;ecran;;OLED;oui;Noir;239;Xiaomi Redmi Note 13 Pro;;;;0;2;6;1;9
+BAT-0918;batterie;;Star-X Premium;;;34;Xiaomi Redmi Note 13 Pro;;;;5;0;1;0;0
+BAT-0919;batterie;;Original;;;64;Xiaomi Redmi Note 13 Pro;;;;10;0;0;2;6
+CHG-0920;charge;;Standard;;;19;Xiaomi Redmi Note 13 Pro;;;;5;6;6;4;4
+SON-0921;son;;Standard;;;11;Xiaomi Redmi Note 13 Pro;;;;11;3;0;12;0
+VIT-0922;vitre;;Standard;;Noir;23;Xiaomi Redmi Note 13 Pro;;;;10;3;0;0;12
+LCD-0923;ecran;;Incell;non;Noir;46;Xiaomi Redmi Note 14;;;;8;7;4;9;11
+LCD-0924;ecran;;Star-X Premium;non;Noir;58;Xiaomi Redmi Note 14;;;;8;7;12;12;0
+LCD-0925;ecran;;Star-X Premium;oui;Noir;71;Xiaomi Redmi Note 14;;;;2;0;0;5;0
+BAT-0926;batterie;;Star-X Premium;;;23;Xiaomi Redmi Note 14;;;;12;6;0;0;1
+CHG-0927;charge;;Standard;;;13;Xiaomi Redmi Note 14;;;;0;5;0;0;3
+CAM-0928;camera;;Original;;;24;Xiaomi Redmi Note 14;;;;3;12;6;3;1
+VIT-0929;vitre;;Standard;;Bleu;15;Xiaomi Redmi Note 14;;;;1;11;7;10;6
+BTN-0930;bouton;;Standard;;;7;Xiaomi Redmi Note 14;;;;0;0;0;5;3
+LCD-0931;ecran;;Incell;non;Noir;105;Xiaomi Redmi Note 14 Pro;;;;0;0;0;4;6
+LCD-0932;ecran;;Star-X Premium;non;Noir;133;Xiaomi Redmi Note 14 Pro;;;;12;12;7;2;0
+LCD-0933;ecran;;Star-X Premium;oui;Noir;161;Xiaomi Redmi Note 14 Pro;;;;1;1;6;0;9
+LCD-0934;ecran;;OLED;oui;Noir;244;Xiaomi Redmi Note 14 Pro;;;;10;0;1;1;3
+BAT-0935;batterie;;Star-X Premium;;;35;Xiaomi Redmi Note 14 Pro;;;;0;0;4;0;10
+CHG-0936;charge;;Standard;;;19;Xiaomi Redmi Note 14 Pro;;;;1;0;0;9;0
+SON-0937;son;;Standard;;;12;Xiaomi Redmi Note 14 Pro;;;;3;8;0;10;4
+VIT-0938;vitre;;Standard;;Blanc;23;Xiaomi Redmi Note 14 Pro;;;;9;8;0;7;0
+LCD-0939;ecran;;Incell;non;Noir;47;Xiaomi Poco X3;;;;0;1;1;1;10
+LCD-0940;ecran;;Star-X Premium;non;Noir;60;Xiaomi Poco X3;;;;0;6;0;1;11
+LCD-0941;ecran;;Star-X Premium;oui;Noir;72;Xiaomi Poco X3;;;;1;0;8;0;1
+BAT-0942;batterie;;Star-X Premium;;;23;Xiaomi Poco X3;;;;12;0;9;9;11
+BAT-0943;batterie;;Original;;;44;Xiaomi Poco X3;;;;10;0;1;0;4
+CHG-0944;charge;;Standard;;;13;Xiaomi Poco X3;;;;0;1;5;7;0
+CAM-0945;camera;;Original;;;25;Xiaomi Poco X3;;;;2;0;7;0;0
+VIT-0946;vitre;;Standard;;Noir;15;Xiaomi Poco X3;;;;3;0;8;6;12
+LCD-0947;ecran;;Incell;non;Noir;108;Xiaomi Poco X3 Pro;;;;11;8;11;2;0
+LCD-0948;ecran;;Star-X Premium;non;Noir;136;Xiaomi Poco X3 Pro;;;;12;5;0;0;5
+LCD-0949;ecran;;Star-X Premium;oui;Noir;164;Xiaomi Poco X3 Pro;;;;5;10;5;0;1
+LCD-0950;ecran;;OLED;oui;Noir;249;Xiaomi Poco X3 Pro;;;;0;0;8;0;0
+BAT-0951;batterie;;Star-X Premium;;;35;Xiaomi Poco X3 Pro;;;;9;12;7;9;0
+CHG-0952;charge;;Standard;;;19;Xiaomi Poco X3 Pro;;;;4;12;12;12;0
+SON-0953;son;;Standard;;;12;Xiaomi Poco X3 Pro;;;;12;9;2;0;0
+VIT-0954;vitre;;Standard;;Bleu;23;Xiaomi Poco X3 Pro;;;;10;0;12;0;6
+LCD-0955;ecran;;Incell;non;Noir;109;Xiaomi Poco X4 Pro;;;;0;9;0;2;9
+LCD-0956;ecran;;Star-X Premium;non;Noir;137;Xiaomi Poco X4 Pro;;;;11;3;0;6;4
+LCD-0957;ecran;;Star-X Premium;oui;Noir;166;Xiaomi Poco X4 Pro;;;;6;0;0;0;3
+LCD-0958;ecran;;OLED;oui;Noir;252;Xiaomi Poco X4 Pro;;;;11;3;0;7;0
+BAT-0959;batterie;;Star-X Premium;;;35;Xiaomi Poco X4 Pro;;;;10;8;3;12;0
+CHG-0960;charge;;Standard;;;19;Xiaomi Poco X4 Pro;;;;10;0;7;0;8
+CAM-0961;camera;;Original;;;57;Xiaomi Poco X4 Pro;;;;0;11;8;11;0
+VIT-0962;vitre;;Standard;;Blanc;23;Xiaomi Poco X4 Pro;;;;0;10;0;0;9
+BTN-0963;bouton;;Standard;;;11;Xiaomi Poco X4 Pro;;;;11;5;2;5;4
+LCD-0964;ecran;;Incell;non;Noir;49;Xiaomi Poco X5;;;;2;1;3;6;6
+LCD-0965;ecran;;Star-X Premium;non;Noir;62;Xiaomi Poco X5;;;;0;6;6;6;0
+LCD-0966;ecran;;Star-X Premium;oui;Noir;74;Xiaomi Poco X5;;;;3;10;2;12;6
+BAT-0967;batterie;;Star-X Premium;;;24;Xiaomi Poco X5;;;;3;0;1;7;9
+BAT-0968;batterie;;Original;;;44;Xiaomi Poco X5;;;;3;7;5;1;2
+CHG-0969;charge;;Standard;;;13;Xiaomi Poco X5;;;;0;10;0;0;11
+SON-0970;son;;Standard;;;9;Xiaomi Poco X5;;;;10;4;1;12;4
+VIT-0971;vitre;;Standard;;Noir;15;Xiaomi Poco X5;;;;12;1;3;4;12
+LCD-0972;ecran;;Incell;non;Noir;111;Xiaomi Poco X5 Pro;;;;0;0;12;0;3
+LCD-0973;ecran;;Star-X Premium;non;Noir;140;Xiaomi Poco X5 Pro;;;;6;1;2;3;8
+LCD-0974;ecran;;Star-X Premium;oui;Noir;169;Xiaomi Poco X5 Pro;;;;3;0;0;7;7
+LCD-0975;ecran;;OLED;oui;Noir;257;Xiaomi Poco X5 Pro;;;;0;0;10;1;3
+BAT-0976;batterie;;Star-X Premium;;;36;Xiaomi Poco X5 Pro;;;;0;10;0;0;0
+CHG-0977;charge;;Standard;;;20;Xiaomi Poco X5 Pro;;;;6;11;11;3;4
+CAM-0978;camera;;Original;;;58;Xiaomi Poco X5 Pro;;;;0;11;3;12;1
+VIT-0979;vitre;;Standard;;Bleu;24;Xiaomi Poco X5 Pro;;;;8;4;12;0;1
+LCD-0980;ecran;;Incell;non;Noir;50;Xiaomi Poco X6;;;;0;4;10;11;0
+LCD-0981;ecran;;Star-X Premium;non;Noir;63;Xiaomi Poco X6;;;;10;12;0;11;0
+LCD-0982;ecran;;Star-X Premium;oui;Noir;76;Xiaomi Poco X6;;;;0;3;1;12;0
+BAT-0983;batterie;;Star-X Premium;;;24;Xiaomi Poco X6;;;;2;6;3;0;9
+CHG-0984;charge;;Standard;;;13;Xiaomi Poco X6;;;;8;0;0;2;0
+SON-0985;son;;Standard;;;9;Xiaomi Poco X6;;;;6;3;8;4;12
+VIT-0986;vitre;;Standard;;Blanc;16;Xiaomi Poco X6;;;;12;2;7;10;0
+LCD-0987;ecran;;Incell;non;Noir;113;Xiaomi Poco M4 Pro;;;;7;1;0;0;8
+LCD-0988;ecran;;Star-X Premium;non;Noir;143;Xiaomi Poco M4 Pro;;;;1;8;7;4;11
+LCD-0989;ecran;;Star-X Premium;oui;Noir;173;Xiaomi Poco M4 Pro;;;;9;0;11;0;9
+LCD-0990;ecran;;OLED;oui;Noir;262;Xiaomi Poco M4 Pro;;;;3;6;7;10;12
+BAT-0991;batterie;;Star-X Premium;;;36;Xiaomi Poco M4 Pro;;;;0;4;7;0;12
+BAT-0992;batterie;;Original;;;67;Xiaomi Poco M4 Pro;;;;7;11;0;10;1
+CHG-0993;charge;;Standard;;;20;Xiaomi Poco M4 Pro;;;;7;0;10;1;1
+CAM-0994;camera;;Original;;;60;Xiaomi Poco M4 Pro;;;;12;0;5;0;2
+VIT-0995;vitre;;Standard;;Noir;24;Xiaomi Poco M4 Pro;;;;12;0;3;10;5
+BTN-0996;bouton;;Standard;;;11;Xiaomi Poco M4 Pro;;;;10;12;1;0;11
+LCD-0997;ecran;;Incell;non;Noir;91;Xiaomi Poco F3;;;;0;0;7;0;8
+LCD-0998;ecran;;Star-X Premium;non;Noir;116;Xiaomi Poco F3;;;;0;11;0;5;0
+LCD-0999;ecran;;Star-X Premium;oui;Noir;140;Xiaomi Poco F3;;;;0;12;8;4;3
+LCD-1000;ecran;;OLED;oui;Noir;212;Xiaomi Poco F3;;;;0;8;6;0;3
+BAT-1001;batterie;;Star-X Premium;;;32;Xiaomi Poco F3;;;;5;0;3;9;5
+CHG-1002;charge;;Standard;;;18;Xiaomi Poco F3;;;;7;0;0;8;9
+SON-1003;son;;Standard;;;11;Xiaomi Poco F3;;;;0;0;4;12;11
+VIT-1004;vitre;;Standard;;Bleu;21;Xiaomi Poco F3;;;;7;7;7;2;12
+LCD-1005;ecran;;Incell;non;Noir;32;Oppo A5s;;;;10;8;1;5;0
+LCD-1006;ecran;;Star-X Premium;non;Noir;41;Oppo A5s;;;;6;0;8;11;0
+LCD-1007;ecran;;Star-X Premium;oui;Noir;49;Oppo A5s;;;;0;0;10;0;3
+BAT-1008;batterie;;Star-X Premium;;;19;Oppo A5s;;;;8;3;8;4;10
+BAT-1009;batterie;;Original;;;36;Oppo A5s;;;;9;11;0;0;0
+CHG-1010;charge;;Standard;;;11;Oppo A5s;;;;11;3;1;0;0
+CAM-1011;camera;;Original;;;17;Oppo A5s;;;;1;0;0;0;11
+VIT-1012;vitre;;Standard;;Noir;13;Oppo A5s;;;;0;5;0;11;5
+BTN-1013;bouton;;Standard;;;7;Oppo A5s;;;;2;7;3;0;0
+LCD-1014;ecran;;Incell;non;Noir;33;Oppo A9;;;;10;10;0;9;9
+LCD-1015;ecran;;Star-X Premium;non;Noir;42;Oppo A9;;;;6;4;4;8;2
+LCD-1016;ecran;;Star-X Premium;oui;Noir;50;Oppo A9;;;;8;0;0;1;0
+BAT-1017;batterie;;Star-X Premium;;;19;Oppo A9;;;;10;10;2;0;1
+CHG-1018;charge;;Standard;;;11;Oppo A9;;;;10;11;0;0;0
+SON-1019;son;;Standard;;;8;Oppo A9;;;;6;1;6;0;0
+VIT-1020;vitre;;Standard;;Bleu;13;Oppo A9;;;;0;2;0;8;1
+LCD-1021;ecran;;Incell;non;Noir;34;Oppo A12;;;;10;0;6;7;9
+LCD-1022;ecran;;Star-X Premium;non;Noir;43;Oppo A12;;;;0;0;0;0;2
+LCD-1023;ecran;;Star-X Premium;oui;Noir;51;Oppo A12;;;;9;7;7;6;3
+BAT-1024;batterie;;Star-X Premium;;;20;Oppo A12;;;;8;0;0;0;3
+CHG-1025;charge;;Standard;;;12;Oppo A12;;;;1;3;2;1;12
+CAM-1026;camera;;Original;;;18;Oppo A12;;;;7;0;12;5;0
+VIT-1027;vitre;;Standard;;Blanc;13;Oppo A12;;;;12;0;12;3;10
+LCD-1028;ecran;;Incell;non;Noir;34;Oppo A15 | Oppo A15s;;;;1;0;9;1;7
+LCD-1029;ecran;;Star-X Premium;non;Noir;43;Oppo A15 | Oppo A15s;;;;0;9;0;10;11
+LCD-1030;ecran;;Star-X Premium;oui;Noir;53;Oppo A15 | Oppo A15s;;;;0;0;10;8;10
+BAT-1031;batterie;;Star-X Premium;;;20;Oppo A15 | Oppo A15s;;;;6;9;2;0;11
+BAT-1032;batterie;;Original;;;37;Oppo A15 | Oppo A15s;;;;8;0;3;6;10
+CHG-1033;charge;;Standard;;;12;Oppo A15;;;;6;3;11;7;0
+SON-1034;son;;Standard;;;8;Oppo A15;;;;5;3;11;0;1
+VIT-1035;vitre;;Standard;;Noir;14;Oppo A15;;;;5;9;9;4;5
+CHG-1036;charge;;Standard;;;12;Oppo A15s;;;;0;12;0;3;12
+CAM-1037;camera;;Original;;;18;Oppo A15s;;;;11;7;0;8;0
+VIT-1038;vitre;;Standard;;Bleu;14;Oppo A15s;;;;2;0;2;1;8
+BTN-1039;bouton;;Standard;;;7;Oppo A15s;;;;10;4;11;6;9
+LCD-1040;ecran;;Incell;non;Noir;36;Oppo A16 | Oppo A54;;;;12;9;6;0;5
+LCD-1041;ecran;;Star-X Premium;non;Noir;45;Oppo A16 | Oppo A54;;;;5;9;0;10;0
+LCD-1042;ecran;;Star-X Premium;oui;Noir;55;Oppo A16 | Oppo A54;;;;0;0;4;3;8
+BAT-1043;batterie;;Star-X Premium;;;20;Oppo A16 | Oppo A54;;;;1;8;1;4;11
+CHG-1044;charge;;Standard;;;12;Oppo A16;;;;11;8;11;6;0
+SON-1045;son;;Standard;;;8;Oppo A16;;;;3;0;5;0;12
+VIT-1046;vitre;;Standard;;Blanc;14;Oppo A16;;;;4;12;0;0;12
+LCD-1047;ecran;;Incell;non;Noir;37;Oppo A17 | Oppo A18;;;;0;0;3;11;7
+LCD-1048;ecran;;Star-X Premium;non;Noir;46;Oppo A17 | Oppo A18;;;;8;7;1;2;0
+LCD-1049;ecran;;Star-X Premium;oui;Noir;56;Oppo A17 | Oppo A18;;;;7;2;2;0;2
+BAT-1050;batterie;;Star-X Premium;;;20;Oppo A17 | Oppo A18;;;;8;8;7;9;0
+BAT-1051;batterie;;Original;;;38;Oppo A17 | Oppo A18;;;;8;0;3;0;0
+CHG-1052;charge;;Standard;;;12;Oppo A17;;;;6;0;11;6;11
+CAM-1053;camera;;Original;;;19;Oppo A17;;;;0;0;0;6;6
+VIT-1054;vitre;;Standard;;Noir;14;Oppo A17;;;;0;1;0;12;0
+CHG-1055;charge;;Standard;;;12;Oppo A18;;;;10;5;10;0;0
+SON-1056;son;;Standard;;;8;Oppo A18;;;;0;11;1;11;5
+VIT-1057;vitre;;Standard;;Bleu;14;Oppo A18;;;;0;3;11;10;8
+LCD-1058;ecran;;Incell;non;Noir;38;Oppo A31;;;;9;11;0;0;0
+LCD-1059;ecran;;Star-X Premium;non;Noir;48;Oppo A31;;;;6;4;12;11;12
+LCD-1060;ecran;;Star-X Premium;oui;Noir;58;Oppo A31;;;;11;0;7;0;0
+BAT-1061;batterie;;Star-X Premium;;;21;Oppo A31;;;;0;10;0;10;1
+CHG-1062;charge;;Standard;;;12;Oppo A31;;;;5;6;0;5;9
+CAM-1063;camera;;Original;;;20;Oppo A31;;;;0;8;6;4;11
+VIT-1064;vitre;;Standard;;Blanc;14;Oppo A31;;;;2;0;12;0;8
+BTN-1065;bouton;;Standard;;;7;Oppo A31;;;;4;5;0;0;8
+LCD-1066;ecran;;Incell;non;Noir;39;Oppo A38;;;;0;8;9;2;2
+LCD-1067;ecran;;Star-X Premium;non;Noir;49;Oppo A38;;;;4;0;0;0;6
+LCD-1068;ecran;;Star-X Premium;oui;Noir;59;Oppo A38;;;;8;0;0;8;2
+BAT-1069;batterie;;Star-X Premium;;;21;Oppo A38;;;;7;1;2;7;0
+BAT-1070;batterie;;Original;;;39;Oppo A38;;;;4;5;3;0;0
+CHG-1071;charge;;Standard;;;12;Oppo A38;;;;3;8;0;2;10
+SON-1072;son;;Standard;;;8;Oppo A38;;;;0;0;11;5;0
+VIT-1073;vitre;;Standard;;Noir;14;Oppo A38;;;;1;9;2;1;12
+LCD-1074;ecran;;Incell;non;Noir;39;Oppo A53;;;;0;0;6;11;0
+LCD-1075;ecran;;Star-X Premium;non;Noir;50;Oppo A53;;;;0;10;2;0;6
+LCD-1076;ecran;;Star-X Premium;oui;Noir;60;Oppo A53;;;;0;12;10;8;1
+BAT-1077;batterie;;Star-X Premium;;;21;Oppo A53;;;;4;10;6;10;3
+CHG-1078;charge;;Standard;;;12;Oppo A53;;;;10;8;2;0;11
+CAM-1079;camera;;Original;;;21;Oppo A53;;;;4;0;3;10;5
+VIT-1080;vitre;;Standard;;Bleu;14;Oppo A53;;;;3;3;6;2;2
+CHG-1081;charge;;Standard;;;12;Oppo A54;;;;1;3;2;6;5
+SON-1082;son;;Standard;;;8;Oppo A54;;;;7;6;0;10;7
+VIT-1083;vitre;;Standard;;Blanc;14;Oppo A54;;;;8;10;9;5;2
+LCD-1084;ecran;;Incell;non;Noir;41;Oppo A57 | Oppo A58;;;;2;0;3;0;0
+LCD-1085;ecran;;Star-X Premium;non;Noir;51;Oppo A57 | Oppo A58;;;;10;2;0;0;0
+LCD-1086;ecran;;Star-X Premium;oui;Noir;62;Oppo A57 | Oppo A58;;;;0;12;8;9;0
+BAT-1087;batterie;;Star-X Premium;;;22;Oppo A57 | Oppo A58;;;;6;9;0;7;6
+BAT-1088;batterie;;Original;;;40;Oppo A57 | Oppo A58;;;;12;7;12;7;0
+CHG-1089;charge;;Standard;;;12;Oppo A57;;;;0;8;0;11;0
+CAM-1090;camera;;Original;;;21;Oppo A57;;;;3;0;5;9;0
+VIT-1091;vitre;;Standard;;Noir;14;Oppo A57;;;;1;6;12;0;10
+BTN-1092;bouton;;Standard;;;7;Oppo A57;;;;0;3;0;9;6
+CHG-1093;charge;;Standard;;;12;Oppo A58;;;;4;9;7;8;6
+SON-1094;son;;Standard;;;8;Oppo A58;;;;7;0;3;6;9
+VIT-1095;vitre;;Standard;;Bleu;14;Oppo A58;;;;10;4;0;6;3
+LCD-1096;ecran;;Incell;non;Noir;42;Oppo A60;;;;0;10;8;12;9
+LCD-1097;ecran;;Star-X Premium;non;Noir;53;Oppo A60;;;;3;5;0;0;10
+LCD-1098;ecran;;Star-X Premium;oui;Noir;64;Oppo A60;;;;3;5;0;7;12
+BAT-1099;batterie;;Star-X Premium;;;22;Oppo A60;;;;2;0;1;6;8
+CHG-1100;charge;;Standard;;;12;Oppo A60;;;;11;1;12;6;3
+CAM-1101;camera;;Original;;;22;Oppo A60;;;;7;6;9;6;0
+VIT-1102;vitre;;Standard;;Blanc;15;Oppo A60;;;;10;3;2;3;0
+LCD-1103;ecran;;Incell;non;Noir;43;Oppo A74;;;;3;0;9;0;5
+LCD-1104;ecran;;Star-X Premium;non;Noir;54;Oppo A74;;;;0;0;5;4;0
+LCD-1105;ecran;;Star-X Premium;oui;Noir;65;Oppo A74;;;;0;2;3;4;5
+BAT-1106;batterie;;Star-X Premium;;;22;Oppo A74;;;;2;5;11;6;4
+BAT-1107;batterie;;Original;;;41;Oppo A74;;;;2;4;8;12;11
+CHG-1108;charge;;Standard;;;13;Oppo A74;;;;2;2;10;12;0
+SON-1109;son;;Standard;;;8;Oppo A74;;;;2;6;0;5;5
+VIT-1110;vitre;;Standard;;Noir;15;Oppo A74;;;;7;12;10;8;4
+LCD-1111;ecran;;Incell;non;Noir;44;Oppo A78;;;;2;3;0;0;2
+LCD-1112;ecran;;Star-X Premium;non;Noir;55;Oppo A78;;;;3;1;0;5;8
+LCD-1113;ecran;;Star-X Premium;oui;Noir;66;Oppo A78;;;;12;1;10;0;0
+BAT-1114;batterie;;Star-X Premium;;;22;Oppo A78;;;;0;7;6;1;0
+CHG-1115;charge;;Standard;;;13;Oppo A78;;;;0;10;0;0;11
+CAM-1116;camera;;Original;;;23;Oppo A78;;;;0;3;5;0;10
+VIT-1117;vitre;;Standard;;Bleu;15;Oppo A78;;;;3;0;2;6;10
+BTN-1118;bouton;;Standard;;;7;Oppo A78;;;;10;0;3;7;2
+LCD-1119;ecran;;Incell;non;Noir;44;Oppo A98;;;;6;0;0;0;9
+LCD-1120;ecran;;Star-X Premium;non;Noir;56;Oppo A98;;;;0;0;6;10;0
+LCD-1121;ecran;;Star-X Premium;oui;Noir;68;Oppo A98;;;;11;11;4;0;0
+BAT-1122;batterie;;Star-X Premium;;;22;Oppo A98;;;;0;0;8;0;5
+CHG-1123;charge;;Standard;;;13;Oppo A98;;;;1;1;8;4;10
+SON-1124;son;;Standard;;;8;Oppo A98;;;;4;1;3;2;4
+VIT-1125;vitre;;Standard;;Blanc;15;Oppo A98;;;;1;2;9;11;3
+LCD-1126;ecran;;Incell;non;Noir;81;Oppo Reno 4;;;;2;0;5;0;4
+LCD-1127;ecran;;Star-X Premium;non;Noir;102;Oppo Reno 4;;;;0;9;5;0;8
+LCD-1128;ecran;;Star-X Premium;oui;Noir;124;Oppo Reno 4;;;;4;0;0;7;0
+LCD-1129;ecran;;OLED;oui;Noir;187;Oppo Reno 4;;;;12;0;10;7;0
+BAT-1130;batterie;;Star-X Premium;;;30;Oppo Reno 4;;;;0;5;0;8;8
+BAT-1131;batterie;;Original;;;57;Oppo Reno 4;;;;10;7;10;0;0
+CHG-1132;charge;;Standard;;;17;Oppo Reno 4;;;;9;6;1;3;5
+CAM-1133;camera;;Original;;;43;Oppo Reno 4;;;;0;0;0;4;5
+VIT-1134;vitre;;Standard;;Noir;20;Oppo Reno 4;;;;0;8;0;10;10
+LCD-1135;ecran;;Incell;non;Noir;82;Oppo Reno 5;;;;8;0;9;5;9
+LCD-1136;ecran;;Star-X Premium;non;Noir;104;Oppo Reno 5;;;;0;6;4;11;1
+LCD-1137;ecran;;Star-X Premium;oui;Noir;125;Oppo Reno 5;;;;0;0;0;5;5
+LCD-1138;ecran;;OLED;oui;Noir;190;Oppo Reno 5;;;;1;0;1;10;0
+BAT-1139;batterie;;Star-X Premium;;;31;Oppo Reno 5;;;;3;0;0;10;1
+CHG-1140;charge;;Standard;;;17;Oppo Reno 5;;;;10;0;1;0;0
+SON-1141;son;;Standard;;;10;Oppo Reno 5;;;;6;0;3;0;11
+VIT-1142;vitre;;Standard;;Bleu;20;Oppo Reno 5;;;;0;8;8;6;4
+LCD-1143;ecran;;Incell;non;Noir;83;Oppo Reno 6;;;;3;8;11;1;0
+LCD-1144;ecran;;Star-X Premium;non;Noir;105;Oppo Reno 6;;;;9;6;1;4;0
+LCD-1145;ecran;;Star-X Premium;oui;Noir;127;Oppo Reno 6;;;;0;5;0;7;9
+LCD-1146;ecran;;OLED;oui;Noir;193;Oppo Reno 6;;;;7;5;11;2;9
+BAT-1147;batterie;;Star-X Premium;;;31;Oppo Reno 6;;;;11;10;3;1;1
+CHG-1148;charge;;Standard;;;17;Oppo Reno 6;;;;8;5;5;12;0
+CAM-1149;camera;;Original;;;44;Oppo Reno 6;;;;8;4;4;0;5
+VIT-1150;vitre;;Standard;;Blanc;20;Oppo Reno 6;;;;9;12;5;12;5
+BTN-1151;bouton;;Standard;;;9;Oppo Reno 6;;;;0;11;3;12;5
+LCD-1152;ecran;;Incell;non;Noir;85;Oppo Reno 7;;;;6;0;0;11;12
+LCD-1153;ecran;;Star-X Premium;non;Noir;107;Oppo Reno 7;;;;3;3;12;5;0
+LCD-1154;ecran;;Star-X Premium;oui;Noir;129;Oppo Reno 7;;;;7;7;3;1;5
+LCD-1155;ecran;;OLED;oui;Noir;196;Oppo Reno 7;;;;3;0;3;11;0
+BAT-1156;batterie;;Star-X Premium;;;31;Oppo Reno 7;;;;4;1;0;12;2
+BAT-1157;batterie;;Original;;;58;Oppo Reno 7;;;;8;9;1;1;2
+CHG-1158;charge;;Standard;;;17;Oppo Reno 7;;;;8;11;12;0;2
+SON-1159;son;;Standard;;;10;Oppo Reno 7;;;;12;11;4;0;9
+VIT-1160;vitre;;Standard;;Noir;20;Oppo Reno 7;;;;2;12;12;6;9
+LCD-1161;ecran;;Incell;non;Noir;86;Oppo Reno 8;;;;7;2;0;12;11
+LCD-1162;ecran;;Star-X Premium;non;Noir;109;Oppo Reno 8;;;;2;1;12;4;0
+LCD-1163;ecran;;Star-X Premium;oui;Noir;131;Oppo Reno 8;;;;1;1;2;10;0
+LCD-1164;ecran;;OLED;oui;Noir;199;Oppo Reno 8;;;;3;0;6;0;0
+BAT-1165;batterie;;Star-X Premium;;;31;Oppo Reno 8;;;;2;12;3;7;6
+CHG-1166;charge;;Standard;;;17;Oppo Reno 8;;;;0;5;6;10;10
+CAM-1167;camera;;Original;;;45;Oppo Reno 8;;;;0;5;6;3;0
+VIT-1168;vitre;;Standard;;Bleu;20;Oppo Reno 8;;;;3;0;6;3;5
+LCD-1169;ecran;;Incell;non;Noir;87;Oppo Reno 8T;;;;3;0;4;7;4
+LCD-1170;ecran;;Star-X Premium;non;Noir;110;Oppo Reno 8T;;;;11;0;3;7;11
+LCD-1171;ecran;;Star-X Premium;oui;Noir;133;Oppo Reno 8T;;;;9;3;3;12;0
+LCD-1172;ecran;;OLED;oui;Noir;202;Oppo Reno 8T;;;;4;4;11;6;0
+BAT-1173;batterie;;Star-X Premium;;;32;Oppo Reno 8T;;;;6;8;0;1;10
+CHG-1174;charge;;Standard;;;17;Oppo Reno 8T;;;;12;5;4;0;2
+SON-1175;son;;Standard;;;11;Oppo Reno 8T;;;;7;4;10;7;1
+VIT-1176;vitre;;Standard;;Blanc;20;Oppo Reno 8T;;;;0;8;10;4;0
+LCD-1177;ecran;;Incell;non;Noir;89;Oppo Reno 10;;;;2;3;10;12;8
+LCD-1178;ecran;;Star-X Premium;non;Noir;112;Oppo Reno 10;;;;12;0;0;9;3
+LCD-1179;ecran;;Star-X Premium;oui;Noir;135;Oppo Reno 10;;;;4;0;8;2;1
+LCD-1180;ecran;;OLED;oui;Noir;205;Oppo Reno 10;;;;10;3;4;11;7
+BAT-1181;batterie;;Star-X Premium;;;32;Oppo Reno 10;;;;12;6;2;8;3
+BAT-1182;batterie;;Original;;;60;Oppo Reno 10;;;;2;0;0;0;0
+CHG-1183;charge;;Standard;;;17;Oppo Reno 10;;;;8;1;2;6;8
+CAM-1184;camera;;Original;;;47;Oppo Reno 10;;;;11;2;0;8;0
+VIT-1185;vitre;;Standard;;Noir;21;Oppo Reno 10;;;;3;9;2;3;5
+BTN-1186;bouton;;Standard;;;10;Oppo Reno 10;;;;0;2;0;0;0
+LCD-1187;ecran;;Incell;non;Noir;90;Oppo Reno 11;;;;3;7;5;4;10
+LCD-1188;ecran;;Star-X Premium;non;Noir;113;Oppo Reno 11;;;;0;1;5;0;3
+LCD-1189;ecran;;Star-X Premium;oui;Noir;137;Oppo Reno 11;;;;0;4;0;0;9
+LCD-1190;ecran;;OLED;oui;Noir;208;Oppo Reno 11;;;;0;11;9;0;7
+BAT-1191;batterie;;Star-X Premium;;;32;Oppo Reno 11;;;;6;7;0;4;8
+CHG-1192;charge;;Standard;;;17;Oppo Reno 11;;;;3;0;4;6;0
+SON-1193;son;;Standard;;;11;Oppo Reno 11;;;;0;0;0;5;0
+VIT-1194;vitre;;Standard;;Bleu;21;Oppo Reno 11;;;;0;2;0;0;1
+LCD-1195;ecran;;Incell;non;Noir;91;Oppo Reno 12;;;;12;1;3;0;0
+LCD-1196;ecran;;Star-X Premium;non;Noir;115;Oppo Reno 12;;;;0;2;1;0;8
+LCD-1197;ecran;;Star-X Premium;oui;Noir;139;Oppo Reno 12;;;;9;7;7;0;5
+LCD-1198;ecran;;OLED;oui;Noir;211;Oppo Reno 12;;;;7;11;6;10;4
+BAT-1199;batterie;;Star-X Premium;;;32;Oppo Reno 12;;;;5;12;3;10;6
+CHG-1200;charge;;Standard;;;18;Oppo Reno 12;;;;5;7;0;0;4
+CAM-1201;camera;;Original;;;48;Oppo Reno 12;;;;2;12;0;11;0
+VIT-1202;vitre;;Standard;;Blanc;21;Oppo Reno 12;;;;2;4;9;0;0
+LCD-1203;ecran;;Incell;non;Noir;32;Realme C3;;;;11;3;1;8;0
+LCD-1204;ecran;;Star-X Premium;non;Noir;41;Realme C3;;;;7;0;0;5;12
+LCD-1205;ecran;;Star-X Premium;oui;Noir;49;Realme C3;;;;12;2;4;9;0
+BAT-1206;batterie;;Star-X Premium;;;19;Realme C3;;;;2;5;12;10;0
+BAT-1207;batterie;;Original;;;36;Realme C3;;;;4;1;9;10;0
+CHG-1208;charge;;Standard;;;11;Realme C3;;;;10;0;2;0;3
+CAM-1209;camera;;Original;;;17;Realme C3;;;;0;7;10;2;0
+VIT-1210;vitre;;Standard;;Noir;13;Realme C3;;;;0;6;11;0;5
+BTN-1211;bouton;;Standard;;;7;Realme C3;;;;5;3;7;6;0
+LCD-1212;ecran;;Incell;non;Noir;33;Realme C11 | Realme C21;;;;11;2;0;3;0
+LCD-1213;ecran;;Star-X Premium;non;Noir;42;Realme C11 | Realme C21;;;;11;0;7;0;6
+LCD-1214;ecran;;Star-X Premium;oui;Noir;51;Realme C11 | Realme C21;;;;12;3;7;12;6
+BAT-1215;batterie;;Star-X Premium;;;19;Realme C11 | Realme C21;;;;7;0;0;0;4
+CHG-1216;charge;;Standard;;;11;Realme C11;;;;0;2;12;0;3
+SON-1217;son;;Standard;;;8;Realme C11;;;;1;1;6;11;0
+VIT-1218;vitre;;Standard;;Bleu;13;Realme C11;;;;1;3;0;11;0
+CHG-1219;charge;;Standard;;;12;Realme C21;;;;5;11;0;7;9
+CAM-1220;camera;;Original;;;18;Realme C21;;;;7;0;6;3;6
+VIT-1221;vitre;;Standard;;Blanc;13;Realme C21;;;;1;3;0;7;0
+LCD-1222;ecran;;Incell;non;Noir;35;Realme C21Y;;;;9;6;6;0;12
+LCD-1223;ecran;;Star-X Premium;non;Noir;44;Realme C21Y;;;;0;9;0;0;0
+LCD-1224;ecran;;Star-X Premium;oui;Noir;53;Realme C21Y;;;;3;6;4;12;0
+BAT-1225;batterie;;Star-X Premium;;;20;Realme C21Y;;;;10;10;3;0;9
+BAT-1226;batterie;;Original;;;37;Realme C21Y;;;;3;12;0;0;6
+CHG-1227;charge;;Standard;;;12;Realme C21Y;;;;4;9;5;7;2
+SON-1228;son;;Standard;;;8;Realme C21Y;;;;0;1;6;7;0
+VIT-1229;vitre;;Standard;;Noir;14;Realme C21Y;;;;0;10;1;1;0
+LCD-1230;ecran;;Incell;non;Noir;36;Realme C25 | Realme C25s;;;;9;8;0;7;9
+LCD-1231;ecran;;Star-X Premium;non;Noir;45;Realme C25 | Realme C25s;;;;11;8;0;2;5
+LCD-1232;ecran;;Star-X Premium;oui;Noir;55;Realme C25 | Realme C25s;;;;3;0;10;12;10
+BAT-1233;batterie;;Star-X Premium;;;20;Realme C25 | Realme C25s;;;;1;0;11;0;7
+CHG-1234;charge;;Standard;;;12;Realme C25;;;;1;10;8;0;0
+CAM-1235;camera;;Original;;;19;Realme C25;;;;12;0;12;0;2
+VIT-1236;vitre;;Standard;;Bleu;14;Realme C25;;;;11;4;7;8;0
+BTN-1237;bouton;;Standard;;;7;Realme C25;;;;10;3;11;0;11
+CHG-1238;charge;;Standard;;;12;Realme C25s;;;;1;3;2;3;5
+SON-1239;son;;Standard;;;8;Realme C25s;;;;0;4;0;0;6
+VIT-1240;vitre;;Standard;;Blanc;14;Realme C25s;;;;4;5;8;7;0
+LCD-1241;ecran;;Incell;non;Noir;38;Realme C30 | Realme C33;;;;6;5;2;3;6
+LCD-1242;ecran;;Star-X Premium;non;Noir;48;Realme C30 | Realme C33;;;;0;7;0;9;9
+LCD-1243;ecran;;Star-X Premium;oui;Noir;58;Realme C30 | Realme C33;;;;0;0;2;7;0
+BAT-1244;batterie;;Star-X Premium;;;21;Realme C30 | Realme C33;;;;6;11;10;6;11
+BAT-1245;batterie;;Original;;;39;Realme C30 | Realme C33;;;;6;0;3;5;4
+CHG-1246;charge;;Standard;;;12;Realme C30;;;;10;0;8;0;0
+CAM-1247;camera;;Original;;;20;Realme C30;;;;0;6;0;4;7
+VIT-1248;vitre;;Standard;;Noir;14;Realme C30;;;;1;5;12;10;0
+LCD-1249;ecran;;Incell;non;Noir;39;Realme C31;;;;0;1;11;9;5
+LCD-1250;ecran;;Star-X Premium;non;Noir;49;Realme C31;;;;8;0;5;0;8
+LCD-1251;ecran;;Star-X Premium;oui;Noir;59;Realme C31;;;;0;12;8;0;6
+BAT-1252;batterie;;Star-X Premium;;;21;Realme C31;;;;1;9;0;8;0
+CHG-1253;charge;;Standard;;;12;Realme C31;;;;7;4;0;0;2
+SON-1254;son;;Standard;;;8;Realme C31;;;;10;8;0;3;0
+VIT-1255;vitre;;Standard;;Bleu;14;Realme C31;;;;3;3;5;5;0
+CHG-1256;charge;;Standard;;;12;Realme C33;;;;6;2;0;0;7
+CAM-1257;camera;;Original;;;21;Realme C33;;;;12;0;8;0;5
+VIT-1258;vitre;;Standard;;Blanc;14;Realme C33;;;;4;9;12;1;0
+BTN-1259;bouton;;Standard;;;7;Realme C33;;;;1;3;9;4;0
+LCD-1260;ecran;;Incell;non;Noir;40;Realme C35;;;;0;9;7;1;5
+LCD-1261;ecran;;Star-X Premium;non;Noir;51;Realme C35;;;;11;3;8;0;11
+LCD-1262;ecran;;Star-X Premium;oui;Noir;62;Realme C35;;;;10;0;10;1;8
+BAT-1263;batterie;;Star-X Premium;;;21;Realme C35;;;;11;0;10;0;6
+BAT-1264;batterie;;Original;;;40;Realme C35;;;;6;10;0;10;0
+CHG-1265;charge;;Standard;;;12;Realme C35;;;;0;4;0;9;0
+SON-1266;son;;Standard;;;8;Realme C35;;;;0;0;0;1;0
+VIT-1267;vitre;;Standard;;Noir;14;Realme C35;;;;9;10;9;0;6
+LCD-1268;ecran;;Incell;non;Noir;41;Realme C51;;;;0;0;11;0;11
+LCD-1269;ecran;;Star-X Premium;non;Noir;52;Realme C51;;;;11;8;3;0;12
+LCD-1270;ecran;;Star-X Premium;oui;Noir;63;Realme C51;;;;0;4;7;5;4
+BAT-1271;batterie;;Star-X Premium;;;22;Realme C51;;;;0;11;0;0;0
+CHG-1272;charge;;Standard;;;12;Realme C51;;;;6;0;0;5;10
+CAM-1273;camera;;Original;;;22;Realme C51;;;;0;0;3;0;9
+VIT-1274;vitre;;Standard;;Bleu;14;Realme C51;;;;4;7;1;5;0
+LCD-1275;ecran;;Incell;non;Noir;42;Realme C53;;;;0;5;0;0;8
+LCD-1276;ecran;;Star-X Premium;non;Noir;53;Realme C53;;;;0;0;11;2;2
+LCD-1277;ecran;;Star-X Premium;oui;Noir;64;Realme C53;;;;4;4;0;12;6
+BAT-1278;batterie;;Star-X Premium;;;22;Realme C53;;;;0;0;9;12;1
+CHG-1279;charge;;Standard;;;12;Realme C53;;;;0;5;11;8;0
+SON-1280;son;;Standard;;;8;Realme C53;;;;7;11;0;0;2
+VIT-1281;vitre;;Standard;;Blanc;15;Realme C53;;;;1;0;5;2;0
+LCD-1282;ecran;;Incell;non;Noir;43;Realme C55;;;;9;6;5;0;9
+LCD-1283;ecran;;Star-X Premium;non;Noir;55;Realme C55;;;;9;0;0;4;0
+LCD-1284;ecran;;Star-X Premium;oui;Noir;66;Realme C55;;;;11;5;9;0;6
+BAT-1285;batterie;;Star-X Premium;;;22;Realme C55;;;;2;10;10;11;0
+BAT-1286;batterie;;Original;;;42;Realme C55;;;;0;6;6;0;0
+CHG-1287;charge;;Standard;;;13;Realme C55;;;;6;0;9;4;1
+CAM-1288;camera;;Original;;;23;Realme C55;;;;7;4;0;0;1
+VIT-1289;vitre;;Standard;;Noir;15;Realme C55;;;;7;0;7;12;7
+BTN-1290;bouton;;Standard;;;7;Realme C55;;;;4;8;12;0;1
+LCD-1291;ecran;;Incell;non;Noir;44;Realme C61;;;;0;9;0;9;0
+LCD-1292;ecran;;Star-X Premium;non;Noir;56;Realme C61;;;;2;2;4;7;0
+LCD-1293;ecran;;Star-X Premium;oui;Noir;67;Realme C61;;;;8;3;5;4;9
+BAT-1294;batterie;;Star-X Premium;;;22;Realme C61;;;;9;0;9;0;10
+CHG-1295;charge;;Standard;;;13;Realme C61;;;;1;0;0;8;0
+SON-1296;son;;Standard;;;8;Realme C61;;;;0;9;0;3;5
+VIT-1297;vitre;;Standard;;Bleu;15;Realme C61;;;;6;0;2;0;3
+LCD-1298;ecran;;Incell;non;Noir;45;Realme C67;;;;1;5;7;0;11
+LCD-1299;ecran;;Star-X Premium;non;Noir;57;Realme C67;;;;8;0;0;0;5
+LCD-1300;ecran;;Star-X Premium;oui;Noir;69;Realme C67;;;;8;0;11;12;1
+BAT-1301;batterie;;Star-X Premium;;;23;Realme C67;;;;11;4;1;7;0
+CHG-1302;charge;;Standard;;;13;Realme C67;;;;0;7;0;0;11
+CAM-1303;camera;;Original;;;24;Realme C67;;;;10;0;9;11;12
+VIT-1304;vitre;;Standard;;Blanc;15;Realme C67;;;;0;2;11;9;9
+LCD-1305;ecran;;Incell;non;Noir;46;Realme 7;;;;12;4;11;0;6
+LCD-1306;ecran;;Star-X Premium;non;Noir;58;Realme 7;;;;1;0;8;1;0
+LCD-1307;ecran;;Star-X Premium;oui;Noir;70;Realme 7;;;;8;0;8;0;10
+BAT-1308;batterie;;Star-X Premium;;;23;Realme 7;;;;2;8;0;9;2
+BAT-1309;batterie;;Original;;;43;Realme 7;;;;2;10;12;6;0
+CHG-1310;charge;;Standard;;;13;Realme 7;;;;0;7;5;8;0
+SON-1311;son;;Standard;;;8;Realme 7;;;;10;6;0;0;7
+VIT-1312;vitre;;Standard;;Noir;15;Realme 7;;;;0;3;5;0;8
+LCD-1313;ecran;;Incell;non;Noir;47;Realme 8;;;;5;8;0;0;9
+LCD-1314;ecran;;Star-X Premium;non;Noir;59;Realme 8;;;;9;0;9;8;1
+LCD-1315;ecran;;Star-X Premium;oui;Noir;71;Realme 8;;;;10;4;0;0;5
+BAT-1316;batterie;;Star-X Premium;;;23;Realme 8;;;;0;11;1;0;2
+CHG-1317;charge;;Standard;;;13;Realme 8;;;;7;1;0;0;3
+CAM-1318;camera;;Original;;;25;Realme 8;;;;3;11;8;5;12
+VIT-1319;vitre;;Standard;;Bleu;15;Realme 8;;;;9;1;8;0;11
+BTN-1320;bouton;;Standard;;;7;Realme 8;;;;0;7;2;0;0
+LCD-1321;ecran;;Incell;non;Noir;48;Realme 9;;;;0;8;10;7;8
+LCD-1322;ecran;;Star-X Premium;non;Noir;60;Realme 9;;;;0;11;3;0;4
+LCD-1323;ecran;;Star-X Premium;oui;Noir;73;Realme 9;;;;5;10;6;11;9
+BAT-1324;batterie;;Star-X Premium;;;23;Realme 9;;;;4;0;11;0;7
+CHG-1325;charge;;Standard;;;13;Realme 9;;;;3;3;6;7;12
+SON-1326;son;;Standard;;;9;Realme 9;;;;1;12;6;3;0
+VIT-1327;vitre;;Standard;;Blanc;15;Realme 9;;;;1;0;0;4;6
+LCD-1328;ecran;;Incell;non;Noir;49;Realme 10;;;;0;0;9;6;6
+LCD-1329;ecran;;Star-X Premium;non;Noir;61;Realme 10;;;;2;6;12;5;11
+LCD-1330;ecran;;Star-X Premium;oui;Noir;74;Realme 10;;;;4;7;6;12;4
+BAT-1331;batterie;;Star-X Premium;;;24;Realme 10;;;;0;4;7;7;9
+BAT-1332;batterie;;Original;;;44;Realme 10;;;;0;0;0;1;0
+CHG-1333;charge;;Standard;;;13;Realme 10;;;;6;0;11;11;3
+CAM-1334;camera;;Original;;;26;Realme 10;;;;7;7;11;1;1
+VIT-1335;vitre;;Standard;;Noir;15;Realme 10;;;;2;11;0;6;0
+LCD-1336;ecran;;Incell;non;Noir;49;Realme 11;;;;0;9;0;2;6
+LCD-1337;ecran;;Star-X Premium;non;Noir;63;Realme 11;;;;0;6;0;6;12
+LCD-1338;ecran;;Star-X Premium;oui;Noir;76;Realme 11;;;;4;0;4;0;3
+BAT-1339;batterie;;Star-X Premium;;;24;Realme 11;;;;4;4;1;0;4
+CHG-1340;charge;;Standard;;;13;Realme 11;;;;12;0;0;11;8
+SON-1341;son;;Standard;;;9;Realme 11;;;;0;8;12;0;0
+VIT-1342;vitre;;Standard;;Bleu;16;Realme 11;;;;3;0;12;9;9
+LCD-1343;ecran;;Incell;non;Noir;50;Realme 12;;;;2;0;8;2;9
+LCD-1344;ecran;;Star-X Premium;non;Noir;64;Realme 12;;;;11;0;3;10;8
+LCD-1345;ecran;;Star-X Premium;oui;Noir;77;Realme 12;;;;0;5;5;9;4
+BAT-1346;batterie;;Star-X Premium;;;24;Realme 12;;;;1;0;6;0;0
+CHG-1347;charge;;Standard;;;13;Realme 12;;;;7;3;4;12;0
+CAM-1348;camera;;Original;;;27;Realme 12;;;;2;3;4;6;0
+VIT-1349;vitre;;Standard;;Blanc;16;Realme 12;;;;7;1;11;8;0
+BTN-1350;bouton;;Standard;;;8;Realme 12;;;;8;3;4;9;0
+LCD-1351;ecran;;Incell;non;Noir;32;Infinix Hot 8;;;;6;0;7;8;0
+LCD-1352;ecran;;Star-X Premium;non;Noir;41;Infinix Hot 8;;;;6;12;4;11;6
+LCD-1353;ecran;;Star-X Premium;oui;Noir;49;Infinix Hot 8;;;;4;12;4;7;10
+BAT-1354;batterie;;Star-X Premium;;;19;Infinix Hot 8;;;;4;12;5;5;8
+BAT-1355;batterie;;Original;;;36;Infinix Hot 8;;;;7;8;6;2;0
+CHG-1356;charge;;Standard;;;11;Infinix Hot 8;;;;5;4;2;9;12
+CAM-1357;camera;;Original;;;17;Infinix Hot 8;;;;0;3;4;8;11
+VIT-1358;vitre;;Standard;;Noir;13;Infinix Hot 8;;;;7;12;0;8;2
+BTN-1359;bouton;;Standard;;;7;Infinix Hot 8;;;;3;3;7;12;0
+LCD-1360;ecran;;Incell;non;Noir;33;Infinix Hot 9;;;;0;2;4;1;0
+LCD-1361;ecran;;Star-X Premium;non;Noir;42;Infinix Hot 9;;;;12;0;4;0;1
+LCD-1362;ecran;;Star-X Premium;oui;Noir;51;Infinix Hot 9;;;;10;3;0;0;5
+BAT-1363;batterie;;Star-X Premium;;;19;Infinix Hot 9;;;;0;0;0;0;2
+CHG-1364;charge;;Standard;;;11;Infinix Hot 9;;;;9;0;3;3;9
+SON-1365;son;;Standard;;;8;Infinix Hot 9;;;;0;11;11;1;0
+VIT-1366;vitre;;Standard;;Bleu;13;Infinix Hot 9;;;;11;7;12;6;0
+LCD-1367;ecran;;Incell;non;Noir;34;Infinix Hot 10 | Infinix Hot 11;;;;0;4;2;3;0
+LCD-1368;ecran;;Star-X Premium;non;Noir;43;Infinix Hot 10 | Infinix Hot 11;;;;6;2;0;8;2
+LCD-1369;ecran;;Star-X Premium;oui;Noir;52;Infinix Hot 10 | Infinix Hot 11;;;;10;9;0;12;2
+BAT-1370;batterie;;Star-X Premium;;;20;Infinix Hot 10 | Infinix Hot 11;;;;12;9;1;0;0
+CHG-1371;charge;;Standard;;;12;Infinix Hot 10;;;;7;0;0;12;0
+CAM-1372;camera;;Original;;;18;Infinix Hot 10;;;;0;0;3;3;12
+VIT-1373;vitre;;Standard;;Blanc;13;Infinix Hot 10;;;;4;10;6;7;7
+CHG-1374;charge;;Standard;;;12;Infinix Hot 11;;;;7;0;1;3;3
+SON-1375;son;;Standard;;;8;Infinix Hot 11;;;;2;5;3;0;12
+VIT-1376;vitre;;Standard;;Noir;14;Infinix Hot 11;;;;0;0;8;12;3
+LCD-1377;ecran;;Incell;non;Noir;36;Infinix Hot 12;;;;5;7;8;0;12
+LCD-1378;ecran;;Star-X Premium;non;Noir;45;Infinix Hot 12;;;;10;10;12;0;0
+LCD-1379;ecran;;Star-X Premium;oui;Noir;55;Infinix Hot 12;;;;7;0;11;5;0
+BAT-1380;batterie;;Star-X Premium;;;20;Infinix Hot 12;;;;0;7;5;3;8
+CHG-1381;charge;;Standard;;;12;Infinix Hot 12;;;;7;12;0;0;0
+CAM-1382;camera;;Original;;;19;Infinix Hot 12;;;;0;12;9;0;1
+VIT-1383;vitre;;Standard;;Bleu;14;Infinix Hot 12;;;;3;0;0;6;2
+BTN-1384;bouton;;Standard;;;7;Infinix Hot 12;;;;7;12;9;8;0
+LCD-1385;ecran;;Incell;non;Noir;37;Infinix Hot 20;;;;0;6;9;0;8
+LCD-1386;ecran;;Star-X Premium;non;Noir;47;Infinix Hot 20;;;;2;0;0;0;0
+LCD-1387;ecran;;Star-X Premium;oui;Noir;56;Infinix Hot 20;;;;12;0;12;12;5
+BAT-1388;batterie;;Star-X Premium;;;20;Infinix Hot 20;;;;11;10;0;0;12
+CHG-1389;charge;;Standard;;;12;Infinix Hot 20;;;;0;0;0;0;0
+SON-1390;son;;Standard;;;8;Infinix Hot 20;;;;0;2;0;0;7
+VIT-1391;vitre;;Standard;;Blanc;14;Infinix Hot 20;;;;12;10;8;10;3
+LCD-1392;ecran;;Incell;non;Noir;38;Infinix Hot 30;;;;7;0;0;10;12
+LCD-1393;ecran;;Star-X Premium;non;Noir;48;Infinix Hot 30;;;;6;0;4;0;7
+LCD-1394;ecran;;Star-X Premium;oui;Noir;58;Infinix Hot 30;;;;12;11;0;10;7
+BAT-1395;batterie;;Star-X Premium;;;21;Infinix Hot 30;;;;1;0;10;12;0
+BAT-1396;batterie;;Original;;;39;Infinix Hot 30;;;;8;4;9;9;3
+CHG-1397;charge;;Standard;;;12;Infinix Hot 30;;;;3;8;8;11;5
+CAM-1398;camera;;Original;;;20;Infinix Hot 30;;;;0;2;3;4;5
+VIT-1399;vitre;;Standard;;Noir;14;Infinix Hot 30;;;;1;0;8;3;12
+LCD-1400;ecran;;Incell;non;Noir;39;Infinix Hot 30i;;;;0;0;4;4;4
+LCD-1401;ecran;;Star-X Premium;non;Noir;49;Infinix Hot 30i;;;;1;9;1;11;11
+LCD-1402;ecran;;Star-X Premium;oui;Noir;59;Infinix Hot 30i;;;;9;10;6;0;2
+BAT-1403;batterie;;Star-X Premium;;;21;Infinix Hot 30i;;;;3;4;6;0;11
+CHG-1404;charge;;Standard;;;12;Infinix Hot 30i;;;;6;0;5;3;0
+SON-1405;son;;Standard;;;8;Infinix Hot 30i;;;;3;3;0;5;9
+VIT-1406;vitre;;Standard;;Bleu;14;Infinix Hot 30i;;;;5;0;0;9;0
+LCD-1407;ecran;;Incell;non;Noir;40;Infinix Hot 40;;;;0;0;0;9;0
+LCD-1408;ecran;;Star-X Premium;non;Noir;50;Infinix Hot 40;;;;7;10;8;7;6
+LCD-1409;ecran;;Star-X Premium;oui;Noir;60;Infinix Hot 40;;;;0;0;4;0;3
+BAT-1410;batterie;;Star-X Premium;;;21;Infinix Hot 40;;;;0;10;0;11;12
+CHG-1411;charge;;Standard;;;12;Infinix Hot 40;;;;9;0;0;1;5
+CAM-1412;camera;;Original;;;21;Infinix Hot 40;;;;6;2;0;10;11
+VIT-1413;vitre;;Standard;;Blanc;14;Infinix Hot 40;;;;9;0;2;0;2
+BTN-1414;bouton;;Standard;;;7;Infinix Hot 40;;;;0;8;6;3;5
+LCD-1415;ecran;;Incell;non;Noir;40;Infinix Hot 40i;;;;11;0;6;10;11
+LCD-1416;ecran;;Star-X Premium;non;Noir;51;Infinix Hot 40i;;;;6;0;10;7;0
+LCD-1417;ecran;;Star-X Premium;oui;Noir;62;Infinix Hot 40i;;;;2;3;9;5;0
+BAT-1418;batterie;;Star-X Premium;;;21;Infinix Hot 40i;;;;7;2;8;1;3
+BAT-1419;batterie;;Original;;;40;Infinix Hot 40i;;;;9;9;0;2;2
+CHG-1420;charge;;Standard;;;12;Infinix Hot 40i;;;;0;0;11;10;5
+SON-1421;son;;Standard;;;8;Infinix Hot 40i;;;;6;11;7;3;0
+VIT-1422;vitre;;Standard;;Noir;14;Infinix Hot 40i;;;;11;0;8;1;4
+LCD-1423;ecran;;Incell;non;Noir;41;Infinix Hot 50;;;;0;1;7;7;0
+LCD-1424;ecran;;Star-X Premium;non;Noir;52;Infinix Hot 50;;;;7;0;0;2;1
+LCD-1425;ecran;;Star-X Premium;oui;Noir;63;Infinix Hot 50;;;;12;5;9;0;10
+BAT-1426;batterie;;Star-X Premium;;;22;Infinix Hot 50;;;;10;11;0;10;4
+CHG-1427;charge;;Standard;;;12;Infinix Hot 50;;;;8;1;0;0;1
+CAM-1428;camera;;Original;;;22;Infinix Hot 50;;;;7;5;1;0;8
+VIT-1429;vitre;;Standard;;Bleu;14;Infinix Hot 50;;;;3;0;12;1;0
+LCD-1430;ecran;;Incell;non;Noir;42;Infinix Smart 5 | Infinix Smart 6;;;;4;12;7;0;6
+LCD-1431;ecran;;Star-X Premium;non;Noir;53;Infinix Smart 5 | Infinix Smart 6;;;;8;9;0;9;5
+LCD-1432;ecran;;Star-X Premium;oui;Noir;64;Infinix Smart 5 | Infinix Smart 6;;;;7;11;0;5;8
+BAT-1433;batterie;;Star-X Premium;;;22;Infinix Smart 5 | Infinix Smart 6;;;;6;0;0;1;10
+CHG-1434;charge;;Standard;;;12;Infinix Smart 5;;;;11;4;0;4;4
+SON-1435;son;;Standard;;;8;Infinix Smart 5;;;;0;1;4;6;0
+VIT-1436;vitre;;Standard;;Blanc;15;Infinix Smart 5;;;;10;8;12;8;7
+CHG-1437;charge;;Standard;;;13;Infinix Smart 6;;;;8;9;0;11;0
+CAM-1438;camera;;Original;;;23;Infinix Smart 6;;;;0;6;4;12;6
+VIT-1439;vitre;;Standard;;Noir;15;Infinix Smart 6;;;;0;8;6;0;9
+BTN-1440;bouton;;Standard;;;7;Infinix Smart 6;;;;0;0;8;10;12
+LCD-1441;ecran;;Incell;non;Noir;44;Infinix Smart 7;;;;12;2;1;10;0
+LCD-1442;ecran;;Star-X Premium;non;Noir;56;Infinix Smart 7;;;;4;9;7;7;12
+LCD-1443;ecran;;Star-X Premium;oui;Noir;67;Infinix Smart 7;;;;10;8;3;0;1
+BAT-1444;batterie;;Star-X Premium;;;22;Infinix Smart 7;;;;5;0;1;0;6
+CHG-1445;charge;;Standard;;;13;Infinix Smart 7;;;;8;7;11;1;1
+SON-1446;son;;Standard;;;8;Infinix Smart 7;;;;10;5;2;8;11
+VIT-1447;vitre;;Standard;;Bleu;15;Infinix Smart 7;;;;3;0;9;0;0
+LCD-1448;ecran;;Incell;non;Noir;45;Infinix Smart 8;;;;1;0;11;8;2
+LCD-1449;ecran;;Star-X Premium;non;Noir;57;Infinix Smart 8;;;;0;4;9;4;0
+LCD-1450;ecran;;Star-X Premium;oui;Noir;69;Infinix Smart 8;;;;0;0;4;0;1
+BAT-1451;batterie;;Star-X Premium;;;23;Infinix Smart 8;;;;0;0;9;11;11
+CHG-1452;charge;;Standard;;;13;Infinix Smart 8;;;;5;10;0;10;4
+CAM-1453;camera;;Original;;;24;Infinix Smart 8;;;;10;0;0;1;0
+VIT-1454;vitre;;Standard;;Blanc;15;Infinix Smart 8;;;;6;5;0;12;0
+LCD-1455;ecran;;Incell;non;Noir;46;Infinix Smart 9;;;;8;0;3;2;5
+LCD-1456;ecran;;Star-X Premium;non;Noir;58;Infinix Smart 9;;;;11;0;9;1;9
+LCD-1457;ecran;;Star-X Premium;oui;Noir;70;Infinix Smart 9;;;;0;4;8;0;9
+BAT-1458;batterie;;Star-X Premium;;;23;Infinix Smart 9;;;;8;7;1;8;11
+BAT-1459;batterie;;Original;;;43;Infinix Smart 9;;;;11;11;0;3;3
+CHG-1460;charge;;Standard;;;13;Infinix Smart 9;;;;8;5;0;9;6
+SON-1461;son;;Standard;;;8;Infinix Smart 9;;;;8;5;7;3;12
+VIT-1462;vitre;;Standard;;Noir;15;Infinix Smart 9;;;;0;1;0;9;0
+LCD-1463;ecran;;Incell;non;Noir;47;Infinix Note 10;;;;0;0;4;6;0
+LCD-1464;ecran;;Star-X Premium;non;Noir;59;Infinix Note 10;;;;12;0;6;5;0
+LCD-1465;ecran;;Star-X Premium;oui;Noir;71;Infinix Note 10;;;;1;8;1;0;0
+BAT-1466;batterie;;Star-X Premium;;;23;Infinix Note 10;;;;2;11;10;11;0
+CHG-1467;charge;;Standard;;;13;Infinix Note 10;;;;7;0;5;0;2
+CAM-1468;camera;;Original;;;25;Infinix Note 10;;;;0;12;0;7;10
+VIT-1469;vitre;;Standard;;Bleu;15;Infinix Note 10;;;;12;11;1;12;9
+BTN-1470;bouton;;Standard;;;7;Infinix Note 10;;;;0;7;8;6;9
+LCD-1471;ecran;;Incell;non;Noir;48;Infinix Note 11;;;;12;6;0;12;0
+LCD-1472;ecran;;Star-X Premium;non;Noir;60;Infinix Note 11;;;;0;0;0;6;8
+LCD-1473;ecran;;Star-X Premium;oui;Noir;73;Infinix Note 11;;;;4;0;0;3;7
+BAT-1474;batterie;;Star-X Premium;;;23;Infinix Note 11;;;;7;0;5;0;1
+CHG-1475;charge;;Standard;;;13;Infinix Note 11;;;;0;0;1;3;7
+SON-1476;son;;Standard;;;9;Infinix Note 11;;;;12;1;0;2;0
+VIT-1477;vitre;;Standard;;Blanc;15;Infinix Note 11;;;;5;0;9;10;8
+LCD-1478;ecran;;Incell;non;Noir;49;Infinix Note 12;;;;7;0;12;0;3
+LCD-1479;ecran;;Star-X Premium;non;Noir;61;Infinix Note 12;;;;3;10;0;1;6
+LCD-1480;ecran;;Star-X Premium;oui;Noir;74;Infinix Note 12;;;;0;2;1;0;0
+BAT-1481;batterie;;Star-X Premium;;;24;Infinix Note 12;;;;7;11;11;11;4
+BAT-1482;batterie;;Original;;;44;Infinix Note 12;;;;0;0;11;7;5
+CHG-1483;charge;;Standard;;;13;Infinix Note 12;;;;0;1;0;0;9
+CAM-1484;camera;;Original;;;26;Infinix Note 12;;;;7;2;2;0;12
+VIT-1485;vitre;;Standard;;Noir;15;Infinix Note 12;;;;6;6;10;5;11
+LCD-1486;ecran;;Incell;non;Noir;49;Infinix Note 30;;;;0;8;0;0;0
+LCD-1487;ecran;;Star-X Premium;non;Noir;63;Infinix Note 30;;;;11;5;0;9;0
+LCD-1488;ecran;;Star-X Premium;oui;Noir;76;Infinix Note 30;;;;5;10;11;2;1
+BAT-1489;batterie;;Star-X Premium;;;24;Infinix Note 30;;;;1;0;8;4;5
+CHG-1490;charge;;Standard;;;13;Infinix Note 30;;;;0;10;7;0;3
+SON-1491;son;;Standard;;;9;Infinix Note 30;;;;0;12;11;0;7
+VIT-1492;vitre;;Standard;;Bleu;16;Infinix Note 30;;;;5;6;6;4;4
+LCD-1493;ecran;;Incell;non;Noir;50;Infinix Note 40;;;;1;1;6;9;11
+LCD-1494;ecran;;Star-X Premium;non;Noir;64;Infinix Note 40;;;;6;7;5;1;1
+LCD-1495;ecran;;Star-X Premium;oui;Noir;77;Infinix Note 40;;;;8;10;6;6;0
+BAT-1496;batterie;;Star-X Premium;;;24;Infinix Note 40;;;;0;5;4;0;1
+CHG-1497;charge;;Standard;;;13;Infinix Note 40;;;;6;12;0;10;6
+CAM-1498;camera;;Original;;;27;Infinix Note 40;;;;7;1;0;8;0
+VIT-1499;vitre;;Standard;;Blanc;16;Infinix Note 40;;;;0;0;0;2;0
+BTN-1500;bouton;;Standard;;;8;Infinix Note 40;;;;0;0;0;3;8
+LCD-1501;ecran;;Incell;non;Noir;32;Tecno Spark 7 | Tecno Spark 8;;;;0;0;6;4;0
+LCD-1502;ecran;;Star-X Premium;non;Noir;41;Tecno Spark 7 | Tecno Spark 8;;;;10;6;8;5;12
+LCD-1503;ecran;;Star-X Premium;oui;Noir;49;Tecno Spark 7 | Tecno Spark 8;;;;0;10;1;10;0
+BAT-1504;batterie;;Star-X Premium;;;19;Tecno Spark 7 | Tecno Spark 8;;;;11;0;12;8;5
+BAT-1505;batterie;;Original;;;36;Tecno Spark 7 | Tecno Spark 8;;;;1;3;9;9;0
+CHG-1506;charge;;Standard;;;11;Tecno Spark 7;;;;6;10;2;12;6
+CAM-1507;camera;;Original;;;17;Tecno Spark 7;;;;3;6;0;0;0
+VIT-1508;vitre;;Standard;;Noir;13;Tecno Spark 7;;;;4;9;0;0;7
+BTN-1509;bouton;;Standard;;;7;Tecno Spark 7;;;;12;2;0;8;8
+CHG-1510;charge;;Standard;;;12;Tecno Spark 8;;;;12;7;7;4;9
+SON-1511;son;;Standard;;;8;Tecno Spark 8;;;;11;2;1;1;0
+VIT-1512;vitre;;Standard;;Bleu;13;Tecno Spark 8;;;;5;1;5;9;9
+LCD-1513;ecran;;Incell;non;Noir;35;Tecno Spark 10;;;;0;6;0;6;2
+LCD-1514;ecran;;Star-X Premium;non;Noir;44;Tecno Spark 10;;;;8;2;0;1;1
+LCD-1515;ecran;;Star-X Premium;oui;Noir;53;Tecno Spark 10;;;;12;8;0;1;1
+BAT-1516;batterie;;Star-X Premium;;;20;Tecno Spark 10;;;;0;4;0;0;9
+CHG-1517;charge;;Standard;;;12;Tecno Spark 10;;;;11;9;0;0;11
+CAM-1518;camera;;Original;;;18;Tecno Spark 10;;;;3;6;12;0;0
+VIT-1519;vitre;;Standard;;Blanc;14;Tecno Spark 10;;;;2;7;10;8;10
+LCD-1520;ecran;;Incell;non;Noir;36;Tecno Spark 20;;;;9;11;2;0;1
+LCD-1521;ecran;;Star-X Premium;non;Noir;46;Tecno Spark 20;;;;0;0;10;12;5
+LCD-1522;ecran;;Star-X Premium;oui;Noir;56;Tecno Spark 20;;;;1;0;4;0;7
+BAT-1523;batterie;;Star-X Premium;;;20;Tecno Spark 20;;;;1;4;6;4;0
+BAT-1524;batterie;;Original;;;38;Tecno Spark 20;;;;6;2;2;4;9
+CHG-1525;charge;;Standard;;;12;Tecno Spark 20;;;;1;0;0;8;12
+SON-1526;son;;Standard;;;8;Tecno Spark 20;;;;9;2;0;1;9
+VIT-1527;vitre;;Standard;;Noir;14;Tecno Spark 20;;;;7;0;10;11;0
+LCD-1528;ecran;;Incell;non;Noir;38;Tecno Spark 30;;;;7;3;4;7;4
+LCD-1529;ecran;;Star-X Premium;non;Noir;48;Tecno Spark 30;;;;2;0;9;7;8
+LCD-1530;ecran;;Star-X Premium;oui;Noir;58;Tecno Spark 30;;;;0;7;8;11;0
+BAT-1531;batterie;;Star-X Premium;;;21;Tecno Spark 30;;;;11;2;2;4;11
+CHG-1532;charge;;Standard;;;12;Tecno Spark 30;;;;0;2;3;5;10
+CAM-1533;camera;;Original;;;20;Tecno Spark 30;;;;4;0;0;1;12
+VIT-1534;vitre;;Standard;;Bleu;14;Tecno Spark 30;;;;12;0;6;2;1
+BTN-1535;bouton;;Standard;;;7;Tecno Spark 30;;;;0;3;12;5;11
+LCD-1536;ecran;;Incell;non;Noir;39;Tecno Camon 17;;;;4;7;10;0;12
+LCD-1537;ecran;;Star-X Premium;non;Noir;49;Tecno Camon 17;;;;0;10;6;3;3
+LCD-1538;ecran;;Star-X Premium;oui;Noir;60;Tecno Camon 17;;;;10;3;0;6;9
+BAT-1539;batterie;;Star-X Premium;;;21;Tecno Camon 17;;;;0;0;0;3;0
+CHG-1540;charge;;Standard;;;12;Tecno Camon 17;;;;2;0;6;5;0
+SON-1541;son;;Standard;;;8;Tecno Camon 17;;;;0;8;2;0;10
+VIT-1542;vitre;;Standard;;Blanc;14;Tecno Camon 17;;;;3;11;2;4;5
+LCD-1543;ecran;;Incell;non;Noir;40;Tecno Camon 18;;;;11;0;7;0;8
+LCD-1544;ecran;;Star-X Premium;non;Noir;51;Tecno Camon 18;;;;0;0;7;0;3
+LCD-1545;ecran;;Star-X Premium;oui;Noir;62;Tecno Camon 18;;;;10;0;0;3;1
+BAT-1546;batterie;;Star-X Premium;;;21;Tecno Camon 18;;;;0;4;11;0;6
+BAT-1547;batterie;;Original;;;40;Tecno Camon 18;;;;0;5;9;6;0
+CHG-1548;charge;;Standard;;;12;Tecno Camon 18;;;;1;0;2;7;0
+CAM-1549;camera;;Original;;;21;Tecno Camon 18;;;;9;1;0;0;11
+VIT-1550;vitre;;Standard;;Noir;14;Tecno Camon 18;;;;1;6;0;0;6
+LCD-1551;ecran;;Incell;non;Noir;42;Tecno Camon 19;;;;4;8;6;9;12
+LCD-1552;ecran;;Star-X Premium;non;Noir;53;Tecno Camon 19;;;;0;10;11;1;9
+LCD-1553;ecran;;Star-X Premium;oui;Noir;64;Tecno Camon 19;;;;0;0;12;0;0
+BAT-1554;batterie;;Star-X Premium;;;22;Tecno Camon 19;;;;12;0;6;0;10
+CHG-1555;charge;;Standard;;;12;Tecno Camon 19;;;;0;5;0;8;1
+SON-1556;son;;Standard;;;8;Tecno Camon 19;;;;8;6;11;0;0
+VIT-1557;vitre;;Standard;;Bleu;15;Tecno Camon 19;;;;0;0;0;8;2
+LCD-1558;ecran;;Incell;non;Noir;43;Tecno Camon 20;;;;0;1;7;4;0
+LCD-1559;ecran;;Star-X Premium;non;Noir;55;Tecno Camon 20;;;;0;6;0;4;0
+LCD-1560;ecran;;Star-X Premium;oui;Noir;66;Tecno Camon 20;;;;11;0;0;5;4
+BAT-1561;batterie;;Star-X Premium;;;22;Tecno Camon 20;;;;0;11;3;1;12
+CHG-1562;charge;;Standard;;;13;Tecno Camon 20;;;;5;11;0;2;0
+CAM-1563;camera;;Original;;;23;Tecno Camon 20;;;;1;0;0;5;0
+VIT-1564;vitre;;Standard;;Blanc;15;Tecno Camon 20;;;;1;2;9;6;2
+BTN-1565;bouton;;Standard;;;7;Tecno Camon 20;;;;9;0;0;2;0
+LCD-1566;ecran;;Incell;non;Noir;45;Tecno Camon 30;;;;8;5;6;0;3
+LCD-1567;ecran;;Star-X Premium;non;Noir;56;Tecno Camon 30;;;;12;11;9;5;3
+LCD-1568;ecran;;Star-X Premium;oui;Noir;68;Tecno Camon 30;;;;10;10;10;10;6
+BAT-1569;batterie;;Star-X Premium;;;23;Tecno Camon 30;;;;0;0;3;0;3
+BAT-1570;batterie;;Original;;;42;Tecno Camon 30;;;;9;0;4;2;0
+CHG-1571;charge;;Standard;;;13;Tecno Camon 30;;;;12;11;11;0;1
+SON-1572;son;;Standard;;;8;Tecno Camon 30;;;;6;0;7;3;3
+VIT-1573;vitre;;Standard;;Noir;15;Tecno Camon 30;;;;0;11;4;2;0
+LCD-1574;ecran;;Incell;non;Noir;46;Tecno Pop 5 | Tecno Pop 6;;;;0;0;11;11;4
+LCD-1575;ecran;;Star-X Premium;non;Noir;58;Tecno Pop 5 | Tecno Pop 6;;;;1;5;0;1;9
+LCD-1576;ecran;;Star-X Premium;oui;Noir;70;Tecno Pop 5 | Tecno Pop 6;;;;10;0;5;1;1
+BAT-1577;batterie;;Star-X Premium;;;23;Tecno Pop 5 | Tecno Pop 6;;;;6;11;12;2;9
+CHG-1578;charge;;Standard;;;13;Tecno Pop 5;;;;0;0;0;1;11
+CAM-1579;camera;;Original;;;24;Tecno Pop 5;;;;4;0;8;0;0
+VIT-1580;vitre;;Standard;;Bleu;15;Tecno Pop 5;;;;7;1;10;11;11
+CHG-1581;charge;;Standard;;;13;Tecno Pop 6;;;;12;0;8;11;4
+SON-1582;son;;Standard;;;8;Tecno Pop 6;;;;12;11;6;5;12
+VIT-1583;vitre;;Standard;;Blanc;15;Tecno Pop 6;;;;0;0;6;0;4
+LCD-1584;ecran;;Incell;non;Noir;49;Tecno Pop 7;;;;12;1;6;3;0
+LCD-1585;ecran;;Star-X Premium;non;Noir;61;Tecno Pop 7;;;;2;10;0;4;1
+LCD-1586;ecran;;Star-X Premium;oui;Noir;74;Tecno Pop 7;;;;0;12;12;0;10
+BAT-1587;batterie;;Star-X Premium;;;24;Tecno Pop 7;;;;4;7;0;9;0
+BAT-1588;batterie;;Original;;;44;Tecno Pop 7;;;;10;11;0;0;3
+CHG-1589;charge;;Standard;;;13;Tecno Pop 7;;;;1;9;3;5;11
+CAM-1590;camera;;Original;;;26;Tecno Pop 7;;;;4;12;2;6;2
+VIT-1591;vitre;;Standard;;Noir;15;Tecno Pop 7;;;;7;2;9;2;10
+BTN-1592;bouton;;Standard;;;8;Tecno Pop 7;;;;10;0;12;0;6
+LCD-1593;ecran;;Incell;non;Noir;50;Tecno Pop 8;;;;0;2;7;0;10
+LCD-1594;ecran;;Star-X Premium;non;Noir;63;Tecno Pop 8;;;;4;0;0;11;7
+LCD-1595;ecran;;Star-X Premium;oui;Noir;76;Tecno Pop 8;;;;9;2;0;3;7
+BAT-1596;batterie;;Star-X Premium;;;24;Tecno Pop 8;;;;0;12;0;2;6
+CHG-1597;charge;;Standard;;;13;Tecno Pop 8;;;;9;11;0;7;2
+SON-1598;son;;Standard;;;9;Tecno Pop 8;;;;3;8;2;0;0
+VIT-1599;vitre;;Standard;;Bleu;16;Tecno Pop 8;;;;2;11;10;0;2
+LCD-1600;ecran;;Incell;non;Noir;32;Huawei Nova 5T;;;;7;0;5;8;0
+LCD-1601;ecran;;Star-X Premium;non;Noir;41;Huawei Nova 5T;;;;6;4;11;0;0
+LCD-1602;ecran;;Star-X Premium;oui;Noir;49;Huawei Nova 5T;;;;1;3;0;0;10
+BAT-1603;batterie;;Star-X Premium;;;19;Huawei Nova 5T;;;;0;0;0;11;5
+BAT-1604;batterie;;Original;;;36;Huawei Nova 5T;;;;1;0;0;0;7
+CHG-1605;charge;;Standard;;;11;Huawei Nova 5T;;;;7;6;1;0;1
+CAM-1606;camera;;Original;;;17;Huawei Nova 5T;;;;12;0;11;2;12
+VIT-1607;vitre;;Standard;;Noir;13;Huawei Nova 5T;;;;4;7;5;0;1
+BTN-1608;bouton;;Standard;;;7;Huawei Nova 5T;;;;7;0;0;11;6
+LCD-1609;ecran;;Incell;non;Noir;33;Huawei Nova 7i;;;;7;5;1;6;0
+LCD-1610;ecran;;Star-X Premium;non;Noir;42;Huawei Nova 7i;;;;0;2;5;4;0
+LCD-1611;ecran;;Star-X Premium;oui;Noir;51;Huawei Nova 7i;;;;12;1;12;0;10
+BAT-1612;batterie;;Star-X Premium;;;19;Huawei Nova 7i;;;;2;6;6;5;12
+CHG-1613;charge;;Standard;;;11;Huawei Nova 7i;;;;10;6;0;3;5
+SON-1614;son;;Standard;;;8;Huawei Nova 7i;;;;0;11;6;0;0
+VIT-1615;vitre;;Standard;;Bleu;13;Huawei Nova 7i;;;;0;0;0;0;0
+LCD-1616;ecran;;Incell;non;Noir;34;Huawei Nova 8i;;;;8;7;6;8;10
+LCD-1617;ecran;;Star-X Premium;non;Noir;43;Huawei Nova 8i;;;;7;3;12;0;1
+LCD-1618;ecran;;Star-X Premium;oui;Noir;52;Huawei Nova 8i;;;;7;0;0;2;6
+BAT-1619;batterie;;Star-X Premium;;;20;Huawei Nova 8i;;;;1;6;1;0;3
+CHG-1620;charge;;Standard;;;12;Huawei Nova 8i;;;;0;7;11;12;0
+CAM-1621;camera;;Original;;;18;Huawei Nova 8i;;;;7;10;11;2;12
+VIT-1622;vitre;;Standard;;Blanc;13;Huawei Nova 8i;;;;0;8;0;0;0
+LCD-1623;ecran;;Incell;non;Noir;35;Huawei Nova 9;;;;0;0;8;0;0
+LCD-1624;ecran;;Star-X Premium;non;Noir;44;Huawei Nova 9;;;;0;6;0;9;0
+LCD-1625;ecran;;Star-X Premium;oui;Noir;53;Huawei Nova 9;;;;5;0;0;0;0
+BAT-1626;batterie;;Star-X Premium;;;20;Huawei Nova 9;;;;3;2;5;0;0
+BAT-1627;batterie;;Original;;;37;Huawei Nova 9;;;;3;0;4;12;1
+CHG-1628;charge;;Standard;;;12;Huawei Nova 9;;;;4;0;5;9;0
+SON-1629;son;;Standard;;;8;Huawei Nova 9;;;;0;5;11;6;0
+VIT-1630;vitre;;Standard;;Noir;14;Huawei Nova 9;;;;1;7;6;7;2
+LCD-1631;ecran;;Incell;non;Noir;36;Huawei Nova 10;;;;8;0;0;1;0
+LCD-1632;ecran;;Star-X Premium;non;Noir;45;Huawei Nova 10;;;;10;0;1;3;11
+LCD-1633;ecran;;Star-X Premium;oui;Noir;55;Huawei Nova 10;;;;12;9;0;11;12
+BAT-1634;batterie;;Star-X Premium;;;20;Huawei Nova 10;;;;4;10;8;2;0
+CHG-1635;charge;;Standard;;;12;Huawei Nova 10;;;;10;8;3;6;0
+CAM-1636;camera;;Original;;;19;Huawei Nova 10;;;;3;9;6;3;0
+VIT-1637;vitre;;Standard;;Bleu;14;Huawei Nova 10;;;;10;0;10;0;2
+BTN-1638;bouton;;Standard;;;7;Huawei Nova 10;;;;0;4;0;11;0
+LCD-1639;ecran;;Incell;non;Noir;37;Huawei Nova Y60;;;;1;1;11;8;0
+LCD-1640;ecran;;Star-X Premium;non;Noir;46;Huawei Nova Y60;;;;6;11;0;4;8
+LCD-1641;ecran;;Star-X Premium;oui;Noir;56;Huawei Nova Y60;;;;0;8;0;7;8
+BAT-1642;batterie;;Star-X Premium;;;20;Huawei Nova Y60;;;;8;0;1;6;6
+CHG-1643;charge;;Standard;;;12;Huawei Nova Y60;;;;0;10;0;10;8
+SON-1644;son;;Standard;;;8;Huawei Nova Y60;;;;8;12;2;5;12
+VIT-1645;vitre;;Standard;;Blanc;14;Huawei Nova Y60;;;;3;0;2;2;6
+LCD-1646;ecran;;Incell;non;Noir;37;Huawei Nova Y70;;;;9;1;6;6;0
+LCD-1647;ecran;;Star-X Premium;non;Noir;47;Huawei Nova Y70;;;;0;11;4;11;3
+LCD-1648;ecran;;Star-X Premium;oui;Noir;57;Huawei Nova Y70;;;;0;0;8;4;0
+BAT-1649;batterie;;Star-X Premium;;;21;Huawei Nova Y70;;;;4;8;4;0;6
+BAT-1650;batterie;;Original;;;39;Huawei Nova Y70;;;;11;6;0;9;8
+CHG-1651;charge;;Standard;;;12;Huawei Nova Y70;;;;1;0;0;0;5
+CAM-1652;camera;;Original;;;20;Huawei Nova Y70;;;;12;3;0;4;0
+VIT-1653;vitre;;Standard;;Noir;14;Huawei Nova Y70;;;;6;0;0;11;10
+LCD-1654;ecran;;Incell;non;Noir;38;Huawei Nova Y90;;;;5;0;9;0;8
+LCD-1655;ecran;;Star-X Premium;non;Noir;48;Huawei Nova Y90;;;;0;9;4;0;3
+LCD-1656;ecran;;Star-X Premium;oui;Noir;59;Huawei Nova Y90;;;;3;0;10;1;0
+BAT-1657;batterie;;Star-X Premium;;;21;Huawei Nova Y90;;;;6;10;0;1;2
+CHG-1658;charge;;Standard;;;12;Huawei Nova Y90;;;;0;7;9;7;7
+SON-1659;son;;Standard;;;8;Huawei Nova Y90;;;;3;0;6;6;0
+VIT-1660;vitre;;Standard;;Bleu;14;Huawei Nova Y90;;;;9;6;5;12;0
+LCD-1661;ecran;;Incell;non;Noir;39;Huawei Y5 2019;;;;7;10;6;6;0
+LCD-1662;ecran;;Star-X Premium;non;Noir;50;Huawei Y5 2019;;;;0;9;11;0;10
+LCD-1663;ecran;;Star-X Premium;oui;Noir;60;Huawei Y5 2019;;;;2;0;10;9;4
+BAT-1664;batterie;;Star-X Premium;;;21;Huawei Y5 2019;;;;5;0;6;0;0
+CHG-1665;charge;;Standard;;;12;Huawei Y5 2019;;;;5;8;8;4;0
+CAM-1666;camera;;Original;;;21;Huawei Y5 2019;;;;5;1;2;4;1
+VIT-1667;vitre;;Standard;;Blanc;14;Huawei Y5 2019;;;;8;0;0;0;5
+BTN-1668;bouton;;Standard;;;7;Huawei Y5 2019;;;;0;4;1;5;5
+LCD-1669;ecran;;Incell;non;Noir;40;Huawei Y6 2019;;;;8;7;8;0;8
+LCD-1670;ecran;;Star-X Premium;non;Noir;51;Huawei Y6 2019;;;;7;9;0;4;0
+LCD-1671;ecran;;Star-X Premium;oui;Noir;61;Huawei Y6 2019;;;;0;4;0;8;3
+BAT-1672;batterie;;Star-X Premium;;;21;Huawei Y6 2019;;;;0;7;0;7;5
+BAT-1673;batterie;;Original;;;40;Huawei Y6 2019;;;;11;12;5;6;12
+CHG-1674;charge;;Standard;;;12;Huawei Y6 2019;;;;11;4;0;3;0
+SON-1675;son;;Standard;;;8;Huawei Y6 2019;;;;5;0;3;1;9
+VIT-1676;vitre;;Standard;;Noir;14;Huawei Y6 2019;;;;7;2;10;6;3
+LCD-1677;ecran;;Incell;non;Noir;41;Huawei Y7 2019;;;;1;12;3;11;6
+LCD-1678;ecran;;Star-X Premium;non;Noir;52;Huawei Y7 2019;;;;4;0;0;9;4
+LCD-1679;ecran;;Star-X Premium;oui;Noir;62;Huawei Y7 2019;;;;0;1;0;10;11
+BAT-1680;batterie;;Star-X Premium;;;22;Huawei Y7 2019;;;;8;8;4;12;8
+CHG-1681;charge;;Standard;;;12;Huawei Y7 2019;;;;9;0;11;4;12
+CAM-1682;camera;;Original;;;22;Huawei Y7 2019;;;;5;8;3;3;3
+VIT-1683;vitre;;Standard;;Bleu;14;Huawei Y7 2019;;;;7;4;9;3;5
+LCD-1684;ecran;;Incell;non;Noir;42;Huawei Y9 2019;;;;0;10;0;6;1
+LCD-1685;ecran;;Star-X Premium;non;Noir;53;Huawei Y9 2019;;;;0;1;3;0;0
+LCD-1686;ecran;;Star-X Premium;oui;Noir;64;Huawei Y9 2019;;;;2;10;12;0;11
+BAT-1687;batterie;;Star-X Premium;;;22;Huawei Y9 2019;;;;2;2;11;0;0
+CHG-1688;charge;;Standard;;;12;Huawei Y9 2019;;;;4;5;2;8;1
+SON-1689;son;;Standard;;;8;Huawei Y9 2019;;;;0;3;12;6;8
+VIT-1690;vitre;;Standard;;Blanc;15;Huawei Y9 2019;;;;6;1;0;1;7
+LCD-1691;ecran;;Incell;non;Noir;43;Huawei Y6p | Huawei Y7p;;;;6;0;0;0;2
+LCD-1692;ecran;;Star-X Premium;non;Noir;54;Huawei Y6p | Huawei Y7p;;;;0;9;2;12;0
+LCD-1693;ecran;;Star-X Premium;oui;Noir;65;Huawei Y6p | Huawei Y7p;;;;0;5;4;4;3
+BAT-1694;batterie;;Star-X Premium;;;22;Huawei Y6p | Huawei Y7p;;;;5;4;12;0;7
+BAT-1695;batterie;;Original;;;41;Huawei Y6p | Huawei Y7p;;;;8;4;0;4;6
+CHG-1696;charge;;Standard;;;12;Huawei Y6p;;;;11;0;5;5;9
+CAM-1697;camera;;Original;;;22;Huawei Y6p;;;;7;11;10;0;1
+VIT-1698;vitre;;Standard;;Noir;15;Huawei Y6p;;;;0;6;10;7;8
+BTN-1699;bouton;;Standard;;;7;Huawei Y6p;;;;5;8;3;2;0
+CHG-1700;charge;;Standard;;;13;Huawei Y7p;;;;9;1;7;0;11
+SON-1701;son;;Standard;;;8;Huawei Y7p;;;;0;0;12;1;10
+VIT-1702;vitre;;Standard;;Bleu;15;Huawei Y7p;;;;6;0;5;10;5
+LCD-1703;ecran;;Incell;non;Noir;44;Huawei Y9 Prime;;;;6;7;10;0;0
+LCD-1704;ecran;;Star-X Premium;non;Noir;56;Huawei Y9 Prime;;;;0;5;2;3;0
+LCD-1705;ecran;;Star-X Premium;oui;Noir;68;Huawei Y9 Prime;;;;3;5;0;5;0
+BAT-1706;batterie;;Star-X Premium;;;22;Huawei Y9 Prime;;;;0;0;9;0;5
+CHG-1707;charge;;Standard;;;13;Huawei Y9 Prime;;;;0;11;5;7;0
+CAM-1708;camera;;Original;;;23;Huawei Y9 Prime;;;;1;0;0;0;10
+VIT-1709;vitre;;Standard;;Blanc;15;Huawei Y9 Prime;;;;12;6;0;10;0
+LCD-1710;ecran;;Incell;non;Noir;45;Huawei Y9s;;;;8;4;5;1;10
+LCD-1711;ecran;;Star-X Premium;non;Noir;57;Huawei Y9s;;;;10;8;8;11;8
+LCD-1712;ecran;;Star-X Premium;oui;Noir;69;Huawei Y9s;;;;0;0;10;0;11
+BAT-1713;batterie;;Star-X Premium;;;23;Huawei Y9s;;;;0;0;0;10;7
+BAT-1714;batterie;;Original;;;43;Huawei Y9s;;;;0;9;0;0;0
+CHG-1715;charge;;Standard;;;13;Huawei Y9s;;;;8;0;0;7;5
+SON-1716;son;;Standard;;;8;Huawei Y9s;;;;1;1;11;12;10
+VIT-1717;vitre;;Standard;;Noir;15;Huawei Y9s;;;;0;5;7;4;8
+LCD-1718;ecran;;Incell;non;Noir;46;Huawei P20 Lite;;;;0;9;9;7;2
+LCD-1719;ecran;;Star-X Premium;non;Noir;58;Huawei P20 Lite;;;;0;3;4;6;0
+LCD-1720;ecran;;Star-X Premium;oui;Noir;70;Huawei P20 Lite;;;;0;4;0;0;0
+BAT-1721;batterie;;Star-X Premium;;;23;Huawei P20 Lite;;;;10;0;1;0;5
+CHG-1722;charge;;Standard;;;13;Huawei P20 Lite;;;;5;0;11;0;2
+CAM-1723;camera;;Original;;;24;Huawei P20 Lite;;;;7;0;8;0;0
+VIT-1724;vitre;;Standard;;Bleu;15;Huawei P20 Lite;;;;0;6;6;4;4
+BTN-1725;bouton;;Standard;;;7;Huawei P20 Lite;;;;5;0;12;3;5
+LCD-1726;ecran;;Incell;non;Noir;85;Huawei P30;;;;1;0;11;12;3
+LCD-1727;ecran;;Star-X Premium;non;Noir;107;Huawei P30;;;;6;2;2;12;7
+LCD-1728;ecran;;Star-X Premium;oui;Noir;129;Huawei P30;;;;0;0;7;0;7
+LCD-1729;ecran;;OLED;oui;Noir;196;Huawei P30;;;;4;3;4;0;9
+BAT-1730;batterie;;Star-X Premium;;;31;Huawei P30;;;;9;0;7;11;10
+CHG-1731;charge;;Standard;;;17;Huawei P30;;;;5;5;5;10;0
+SON-1732;son;;Standard;;;10;Huawei P30;;;;8;0;9;10;0
+VIT-1733;vitre;;Standard;;Blanc;20;Huawei P30;;;;12;1;0;0;5
+LCD-1734;ecran;;Incell;non;Noir;86;Huawei P30 Lite;;;;6;9;2;4;1
+LCD-1735;ecran;;Star-X Premium;non;Noir;109;Huawei P30 Lite;;;;0;3;5;6;12
+LCD-1736;ecran;;Star-X Premium;oui;Noir;131;Huawei P30 Lite;;;;8;1;9;2;6
+LCD-1737;ecran;;OLED;oui;Noir;199;Huawei P30 Lite;;;;0;0;11;0;5
+BAT-1738;batterie;;Star-X Premium;;;31;Huawei P30 Lite;;;;1;0;0;8;0
+BAT-1739;batterie;;Original;;;59;Huawei P30 Lite;;;;9;3;7;4;11
+CHG-1740;charge;;Standard;;;17;Huawei P30 Lite;;;;10;11;5;9;8
+CAM-1741;camera;;Original;;;45;Huawei P30 Lite;;;;0;0;12;0;9
+VIT-1742;vitre;;Standard;;Noir;20;Huawei P30 Lite;;;;0;10;6;10;0
+LCD-1743;ecran;;Incell;non;Noir;110;Huawei P30 Pro;;;;4;9;0;12;4
+LCD-1744;ecran;;Star-X Premium;non;Noir;138;Huawei P30 Pro;;;;7;7;8;5;5
+LCD-1745;ecran;;Star-X Premium;oui;Noir;167;Huawei P30 Pro;;;;0;0;6;5;10
+LCD-1746;ecran;;OLED;oui;Noir;254;Huawei P30 Pro;;;;0;5;12;0;4
+BAT-1747;batterie;;Star-X Premium;;;35;Huawei P30 Pro;;;;0;2;5;0;0
+CHG-1748;charge;;Standard;;;20;Huawei P30 Pro;;;;5;0;0;9;0
+SON-1749;son;;Standard;;;12;Huawei P30 Pro;;;;10;1;9;0;0
+VIT-1750;vitre;;Standard;;Bleu;23;Huawei P30 Pro;;;;4;0;3;10;0
+LCD-1751;ecran;;Incell;non;Noir;50;Huawei P40 Lite;;;;4;0;0;0;4
+LCD-1752;ecran;;Star-X Premium;non;Noir;63;Huawei P40 Lite;;;;11;0;8;0;6
+LCD-1753;ecran;;Star-X Premium;oui;Noir;76;Huawei P40 Lite;;;;1;0;0;7;6
+BAT-1754;batterie;;Star-X Premium;;;24;Huawei P40 Lite;;;;2;7;12;6;12
+CHG-1755;charge;;Standard;;;13;Huawei P40 Lite;;;;4;0;2;5;4
+CAM-1756;camera;;Original;;;26;Huawei P40 Lite;;;;12;12;0;8;0
+VIT-1757;vitre;;Standard;;Blanc;16;Huawei P40 Lite;;;;0;11;9;0;0
+BTN-1758;bouton;;Standard;;;8;Huawei P40 Lite;;;;9;5;9;11;7
+LCD-1759;ecran;;Incell;non;Noir;50;Huawei P Smart 2019;;;;12;2;0;11;0
+LCD-1760;ecran;;Star-X Premium;non;Noir;64;Huawei P Smart 2019;;;;6;2;5;1;5
+LCD-1761;ecran;;Star-X Premium;oui;Noir;77;Huawei P Smart 2019;;;;0;0;7;12;5
+BAT-1762;batterie;;Star-X Premium;;;24;Huawei P Smart 2019;;;;9;0;12;2;9
+BAT-1763;batterie;;Original;;;45;Huawei P Smart 2019;;;;12;2;12;2;0
+CHG-1764;charge;;Standard;;;13;Huawei P Smart 2019;;;;7;10;10;6;8
+SON-1765;son;;Standard;;;9;Huawei P Smart 2019;;;;2;8;5;10;4
+VIT-1766;vitre;;Standard;;Noir;16;Huawei P Smart 2019;;;;12;7;0;9;0
+LCD-1767;ecran;;Incell;non;Noir;32;Honor X5;;;;1;11;0;10;6
+LCD-1768;ecran;;Star-X Premium;non;Noir;41;Honor X5;;;;0;5;0;0;0
+LCD-1769;ecran;;Star-X Premium;oui;Noir;49;Honor X5;;;;0;5;8;0;0
+BAT-1770;batterie;;Star-X Premium;;;19;Honor X5;;;;12;7;6;6;10
+BAT-1771;batterie;;Original;;;36;Honor X5;;;;4;2;0;5;9
+CHG-1772;charge;;Standard;;;11;Honor X5;;;;2;8;12;0;0
+CAM-1773;camera;;Original;;;17;Honor X5;;;;0;3;2;0;0
+VIT-1774;vitre;;Standard;;Noir;13;Honor X5;;;;11;0;9;4;10
+BTN-1775;bouton;;Standard;;;7;Honor X5;;;;8;5;0;9;2
+LCD-1776;ecran;;Incell;non;Noir;33;Honor X6 | Honor X6a;;;;5;0;2;6;3
+LCD-1777;ecran;;Star-X Premium;non;Noir;42;Honor X6 | Honor X6a;;;;10;7;4;11;11
+LCD-1778;ecran;;Star-X Premium;oui;Noir;51;Honor X6 | Honor X6a;;;;2;10;0;11;7
+BAT-1779;batterie;;Star-X Premium;;;19;Honor X6 | Honor X6a;;;;12;11;5;3;4
+CHG-1780;charge;;Standard;;;12;Honor X6;;;;7;4;0;4;12
+SON-1781;son;;Standard;;;8;Honor X6;;;;0;0;7;12;0
+VIT-1782;vitre;;Standard;;Bleu;13;Honor X6;;;;0;4;2;0;0
+CHG-1783;charge;;Standard;;;12;Honor X6a;;;;1;8;5;0;0
+CAM-1784;camera;;Original;;;18;Honor X6a;;;;2;0;0;8;0
+VIT-1785;vitre;;Standard;;Blanc;14;Honor X6a;;;;0;5;2;0;0
+LCD-1786;ecran;;Incell;non;Noir;35;Honor X7 | Honor X8;;;;0;0;7;0;8
+LCD-1787;ecran;;Star-X Premium;non;Noir;45;Honor X7 | Honor X8;;;;1;0;0;4;7
+LCD-1788;ecran;;Star-X Premium;oui;Noir;54;Honor X7 | Honor X8;;;;9;11;12;7;0
+BAT-1789;batterie;;Star-X Premium;;;20;Honor X7 | Honor X8;;;;3;0;0;4;12
+BAT-1790;batterie;;Original;;;38;Honor X7 | Honor X8;;;;0;3;6;0;12
+CHG-1791;charge;;Standard;;;12;Honor X7;;;;7;0;0;0;12
+SON-1792;son;;Standard;;;8;Honor X7;;;;12;2;0;0;11
+VIT-1793;vitre;;Standard;;Noir;14;Honor X7;;;;9;9;12;0;4
+LCD-1794;ecran;;Incell;non;Noir;37;Honor X7a;;;;9;3;0;0;5
+LCD-1795;ecran;;Star-X Premium;non;Noir;46;Honor X7a;;;;9;0;10;12;0
+LCD-1796;ecran;;Star-X Premium;oui;Noir;56;Honor X7a;;;;2;1;10;9;0
+BAT-1797;batterie;;Star-X Premium;;;20;Honor X7a;;;;4;4;0;1;5
+CHG-1798;charge;;Standard;;;12;Honor X7a;;;;2;2;3;4;4
+CAM-1799;camera;;Original;;;19;Honor X7a;;;;1;0;0;9;12
+VIT-1800;vitre;;Standard;;Bleu;14;Honor X7a;;;;11;0;6;11;0
+BTN-1801;bouton;;Standard;;;7;Honor X7a;;;;0;11;3;0;0
+LCD-1802;ecran;;Incell;non;Noir;38;Honor X7b;;;;9;4;0;3;1
+LCD-1803;ecran;;Star-X Premium;non;Noir;47;Honor X7b;;;;8;6;7;12;4
+LCD-1804;ecran;;Star-X Premium;oui;Noir;57;Honor X7b;;;;2;6;0;3;8
+BAT-1805;batterie;;Star-X Premium;;;21;Honor X7b;;;;0;0;12;1;4
+CHG-1806;charge;;Standard;;;12;Honor X7b;;;;1;8;6;8;2
+SON-1807;son;;Standard;;;8;Honor X7b;;;;8;0;1;8;0
+VIT-1808;vitre;;Standard;;Blanc;14;Honor X7b;;;;0;4;0;0;7
+CHG-1809;charge;;Standard;;;12;Honor X8;;;;9;7;0;7;9
+CAM-1810;camera;;Original;;;20;Honor X8;;;;0;0;0;10;2
+VIT-1811;vitre;;Standard;;Noir;14;Honor X8;;;;12;9;10;0;1
+LCD-1812;ecran;;Incell;non;Noir;40;Honor X8a;;;;2;1;10;4;2
+LCD-1813;ecran;;Star-X Premium;non;Noir;50;Honor X8a;;;;1;0;12;0;5
+LCD-1814;ecran;;Star-X Premium;oui;Noir;61;Honor X8a;;;;0;0;12;0;0
+BAT-1815;batterie;;Star-X Premium;;;21;Honor X8a;;;;11;6;0;11;0
+CHG-1816;charge;;Standard;;;12;Honor X8a;;;;6;8;3;0;1
+SON-1817;son;;Standard;;;8;Honor X8a;;;;0;3;8;5;11
+VIT-1818;vitre;;Standard;;Bleu;14;Honor X8a;;;;0;12;8;1;6
+LCD-1819;ecran;;Incell;non;Noir;41;Honor X8b;;;;0;0;1;8;0
+LCD-1820;ecran;;Star-X Premium;non;Noir;51;Honor X8b;;;;0;5;2;0;6
+LCD-1821;ecran;;Star-X Premium;oui;Noir;62;Honor X8b;;;;1;1;10;0;9
+BAT-1822;batterie;;Star-X Premium;;;22;Honor X8b;;;;9;1;9;11;1
+CHG-1823;charge;;Standard;;;12;Honor X8b;;;;2;2;0;12;12
+CAM-1824;camera;;Original;;;21;Honor X8b;;;;4;10;0;2;6
+VIT-1825;vitre;;Standard;;Blanc;14;Honor X8b;;;;5;0;0;3;9
+BTN-1826;bouton;;Standard;;;7;Honor X8b;;;;9;0;7;2;12
+LCD-1827;ecran;;Incell;non;Noir;42;Honor X9;;;;0;0;0;5;0
+LCD-1828;ecran;;Star-X Premium;non;Noir;53;Honor X9;;;;8;11;0;12;0
+LCD-1829;ecran;;Star-X Premium;oui;Noir;64;Honor X9;;;;0;11;0;10;3
+BAT-1830;batterie;;Star-X Premium;;;22;Honor X9;;;;0;11;6;2;12
+BAT-1831;batterie;;Original;;;41;Honor X9;;;;4;9;0;12;0
+CHG-1832;charge;;Standard;;;12;Honor X9;;;;0;12;0;10;8
+SON-1833;son;;Standard;;;8;Honor X9;;;;0;0;0;6;0
+VIT-1834;vitre;;Standard;;Noir;15;Honor X9;;;;3;0;0;5;7
+LCD-1835;ecran;;Incell;non;Noir;43;Honor X9a;;;;2;0;5;0;4
+LCD-1836;ecran;;Star-X Premium;non;Noir;54;Honor X9a;;;;10;8;0;0;0
+LCD-1837;ecran;;Star-X Premium;oui;Noir;65;Honor X9a;;;;9;0;10;6;4
+BAT-1838;batterie;;Star-X Premium;;;22;Honor X9a;;;;0;5;0;0;0
+CHG-1839;charge;;Standard;;;13;Honor X9a;;;;12;0;3;0;4
+CAM-1840;camera;;Original;;;23;Honor X9a;;;;2;2;5;3;5
+VIT-1841;vitre;;Standard;;Bleu;15;Honor X9a;;;;3;6;9;12;0
+LCD-1842;ecran;;Incell;non;Noir;44;Honor X9b;;;;8;0;0;8;1
+LCD-1843;ecran;;Star-X Premium;non;Noir;55;Honor X9b;;;;0;3;12;4;5
+LCD-1844;ecran;;Star-X Premium;oui;Noir;67;Honor X9b;;;;0;6;0;0;12
+BAT-1845;batterie;;Star-X Premium;;;22;Honor X9b;;;;0;0;6;11;6
+CHG-1846;charge;;Standard;;;13;Honor X9b;;;;0;5;0;6;7
+SON-1847;son;;Standard;;;8;Honor X9b;;;;6;11;1;10;3
+VIT-1848;vitre;;Standard;;Blanc;15;Honor X9b;;;;2;3;7;9;7
+LCD-1849;ecran;;Incell;non;Noir;45;Honor 8X;;;;0;2;6;10;1
+LCD-1850;ecran;;Star-X Premium;non;Noir;57;Honor 8X;;;;1;0;1;10;10
+LCD-1851;ecran;;Star-X Premium;oui;Noir;69;Honor 8X;;;;8;2;10;7;7
+BAT-1852;batterie;;Star-X Premium;;;23;Honor 8X;;;;0;2;10;5;3
+BAT-1853;batterie;;Original;;;42;Honor 8X;;;;0;0;6;0;11
+CHG-1854;charge;;Standard;;;13;Honor 8X;;;;3;7;0;9;0
+CAM-1855;camera;;Original;;;24;Honor 8X;;;;12;10;0;3;5
+VIT-1856;vitre;;Standard;;Noir;15;Honor 8X;;;;6;0;0;8;1
+BTN-1857;bouton;;Standard;;;7;Honor 8X;;;;0;0;11;2;8
+LCD-1858;ecran;;Incell;non;Noir;46;Honor 10 Lite;;;;10;0;0;0;12
+LCD-1859;ecran;;Star-X Premium;non;Noir;58;Honor 10 Lite;;;;0;9;5;0;0
+LCD-1860;ecran;;Star-X Premium;oui;Noir;70;Honor 10 Lite;;;;12;2;11;0;6
+BAT-1861;batterie;;Star-X Premium;;;23;Honor 10 Lite;;;;0;0;0;0;4
+CHG-1862;charge;;Standard;;;13;Honor 10 Lite;;;;4;0;12;3;9
+SON-1863;son;;Standard;;;8;Honor 10 Lite;;;;0;7;8;0;5
+VIT-1864;vitre;;Standard;;Bleu;15;Honor 10 Lite;;;;3;2;10;0;0
+LCD-1865;ecran;;Incell;non;Noir;47;Honor 70;;;;7;0;7;1;0
+LCD-1866;ecran;;Star-X Premium;non;Noir;59;Honor 70;;;;8;2;12;7;9
+LCD-1867;ecran;;Star-X Premium;oui;Noir;72;Honor 70;;;;0;8;6;2;8
+BAT-1868;batterie;;Star-X Premium;;;23;Honor 70;;;;0;5;12;11;4
+CHG-1869;charge;;Standard;;;13;Honor 70;;;;0;4;9;10;8
+CAM-1870;camera;;Original;;;25;Honor 70;;;;0;0;1;8;12
+VIT-1871;vitre;;Standard;;Blanc;15;Honor 70;;;;0;0;0;8;0
+LCD-1872;ecran;;Incell;non;Noir;48;Honor 90;;;;8;0;7;10;0
+LCD-1873;ecran;;Star-X Premium;non;Noir;61;Honor 90;;;;12;2;6;11;2
+LCD-1874;ecran;;Star-X Premium;oui;Noir;73;Honor 90;;;;4;10;0;11;11
+BAT-1875;batterie;;Star-X Premium;;;23;Honor 90;;;;9;1;3;4;0
+BAT-1876;batterie;;Original;;;44;Honor 90;;;;10;8;0;12;0
+CHG-1877;charge;;Standard;;;13;Honor 90;;;;1;0;12;12;2
+SON-1878;son;;Standard;;;9;Honor 90;;;;0;0;0;0;0
+VIT-1879;vitre;;Standard;;Noir;15;Honor 90;;;;0;0;9;0;12
+LCD-1880;ecran;;Incell;non;Noir;49;Honor 90 Lite;;;;0;0;0;0;12
+LCD-1881;ecran;;Star-X Premium;non;Noir;62;Honor 90 Lite;;;;0;11;0;0;2
+LCD-1882;ecran;;Star-X Premium;oui;Noir;75;Honor 90 Lite;;;;9;0;0;11;0
+BAT-1883;batterie;;Star-X Premium;;;24;Honor 90 Lite;;;;6;0;0;0;8
+CHG-1884;charge;;Standard;;;13;Honor 90 Lite;;;;0;0;1;3;3
+CAM-1885;camera;;Original;;;26;Honor 90 Lite;;;;8;0;12;10;1
+VIT-1886;vitre;;Standard;;Bleu;15;Honor 90 Lite;;;;2;7;3;5;3
+BTN-1887;bouton;;Standard;;;8;Honor 90 Lite;;;;2;3;5;0;0
+LCD-1888;ecran;;Incell;non;Noir;50;Honor 200;;;;12;5;0;9;1
+LCD-1889;ecran;;Star-X Premium;non;Noir;63;Honor 200;;;;6;0;4;10;2
+LCD-1890;ecran;;Star-X Premium;oui;Noir;77;Honor 200;;;;0;0;1;7;11
+BAT-1891;batterie;;Star-X Premium;;;24;Honor 200;;;;0;0;9;0;0
+CHG-1892;charge;;Standard;;;13;Honor 200;;;;10;5;0;4;3
+SON-1893;son;;Standard;;;9;Honor 200;;;;9;0;3;1;0
+VIT-1894;vitre;;Standard;;Blanc;16;Honor 200;;;;2;9;2;4;12
+LCD-1895;ecran;;Incell;non;Noir;32;Vivo Y02;;;;3;1;0;8;0
+LCD-1896;ecran;;Star-X Premium;non;Noir;41;Vivo Y02;;;;2;0;12;0;4
+LCD-1897;ecran;;Star-X Premium;oui;Noir;49;Vivo Y02;;;;0;9;0;5;8
+BAT-1898;batterie;;Star-X Premium;;;19;Vivo Y02;;;;4;7;11;2;0
+BAT-1899;batterie;;Original;;;36;Vivo Y02;;;;4;10;0;10;11
+CHG-1900;charge;;Standard;;;11;Vivo Y02;;;;0;0;11;5;0
+CAM-1901;camera;;Original;;;17;Vivo Y02;;;;9;12;6;8;9
+VIT-1902;vitre;;Standard;;Noir;13;Vivo Y02;;;;9;1;1;9;2
+BTN-1903;bouton;;Standard;;;7;Vivo Y02;;;;12;1;4;10;0
+LCD-1904;ecran;;Incell;non;Noir;33;Vivo Y03;;;;8;1;11;10;0
+LCD-1905;ecran;;Star-X Premium;non;Noir;42;Vivo Y03;;;;1;2;9;12;2
+LCD-1906;ecran;;Star-X Premium;oui;Noir;51;Vivo Y03;;;;0;6;5;8;2
+BAT-1907;batterie;;Star-X Premium;;;19;Vivo Y03;;;;5;8;6;10;3
+CHG-1908;charge;;Standard;;;12;Vivo Y03;;;;6;11;1;7;0
+SON-1909;son;;Standard;;;8;Vivo Y03;;;;0;2;7;0;0
+VIT-1910;vitre;;Standard;;Bleu;13;Vivo Y03;;;;2;9;9;0;0
+LCD-1911;ecran;;Incell;non;Noir;34;Vivo Y11 | Vivo Y12 | Vivo Y15;;;;6;0;12;3;1
+LCD-1912;ecran;;Star-X Premium;non;Noir;43;Vivo Y11 | Vivo Y12 | Vivo Y15;;;;0;9;5;2;0
+LCD-1913;ecran;;Star-X Premium;oui;Noir;53;Vivo Y11 | Vivo Y12 | Vivo Y15;;;;0;10;0;4;10
+BAT-1914;batterie;;Star-X Premium;;;20;Vivo Y11 | Vivo Y12 | Vivo Y15;;;;11;5;2;0;3
+CHG-1915;charge;;Standard;;;12;Vivo Y11;;;;11;0;0;0;0
+CAM-1916;camera;;Original;;;18;Vivo Y11;;;;0;0;6;0;5
+VIT-1917;vitre;;Standard;;Blanc;14;Vivo Y11;;;;2;4;1;0;3
+CHG-1918;charge;;Standard;;;12;Vivo Y12;;;;5;0;5;0;0
+SON-1919;son;;Standard;;;8;Vivo Y12;;;;7;11;10;2;0
+VIT-1920;vitre;;Standard;;Noir;14;Vivo Y12;;;;7;5;7;5;0
+CHG-1921;charge;;Standard;;;12;Vivo Y15;;;;6;8;12;6;3
+CAM-1922;camera;;Original;;;19;Vivo Y15;;;;12;0;4;6;12
+VIT-1923;vitre;;Standard;;Bleu;14;Vivo Y15;;;;11;0;3;0;7
+BTN-1924;bouton;;Standard;;;7;Vivo Y15;;;;0;1;1;1;10
+LCD-1925;ecran;;Incell;non;Noir;38;Vivo Y16;;;;9;10;5;0;11
+LCD-1926;ecran;;Star-X Premium;non;Noir;47;Vivo Y16;;;;0;0;0;10;0
+LCD-1927;ecran;;Star-X Premium;oui;Noir;57;Vivo Y16;;;;0;0;2;8;9
+BAT-1928;batterie;;Star-X Premium;;;21;Vivo Y16;;;;11;7;8;5;7
+CHG-1929;charge;;Standard;;;12;Vivo Y16;;;;6;3;5;7;4
+SON-1930;son;;Standard;;;8;Vivo Y16;;;;11;11;2;3;0
+VIT-1931;vitre;;Standard;;Blanc;14;Vivo Y16;;;;11;1;11;0;0
+LCD-1932;ecran;;Incell;non;Noir;39;Vivo Y17;;;;3;7;10;0;8
+LCD-1933;ecran;;Star-X Premium;non;Noir;49;Vivo Y17;;;;7;9;3;12;5
+LCD-1934;ecran;;Star-X Premium;oui;Noir;59;Vivo Y17;;;;2;2;8;1;11
+BAT-1935;batterie;;Star-X Premium;;;21;Vivo Y17;;;;0;9;5;9;0
+BAT-1936;batterie;;Original;;;39;Vivo Y17;;;;1;0;0;0;0
+CHG-1937;charge;;Standard;;;12;Vivo Y17;;;;1;7;5;11;0
+CAM-1938;camera;;Original;;;20;Vivo Y17;;;;2;11;7;10;3
+VIT-1939;vitre;;Standard;;Noir;14;Vivo Y17;;;;5;12;8;0;1
+LCD-1940;ecran;;Incell;non;Noir;40;Vivo Y20 | Vivo Y21;;;;0;2;4;2;9
+LCD-1941;ecran;;Star-X Premium;non;Noir;50;Vivo Y20 | Vivo Y21;;;;0;7;10;12;0
+LCD-1942;ecran;;Star-X Premium;oui;Noir;61;Vivo Y20 | Vivo Y21;;;;0;4;0;1;0
+BAT-1943;batterie;;Star-X Premium;;;21;Vivo Y20 | Vivo Y21;;;;4;5;3;8;5
+CHG-1944;charge;;Standard;;;12;Vivo Y20;;;;8;5;0;6;9
+SON-1945;son;;Standard;;;8;Vivo Y20;;;;0;5;0;4;0
+VIT-1946;vitre;;Standard;;Bleu;14;Vivo Y20;;;;8;1;2;4;6
+CHG-1947;charge;;Standard;;;12;Vivo Y21;;;;0;1;0;0;0
+CAM-1948;camera;;Original;;;21;Vivo Y21;;;;2;9;0;4;0
+VIT-1949;vitre;;Standard;;Blanc;14;Vivo Y21;;;;0;1;0;0;11
+BTN-1950;bouton;;Standard;;;7;Vivo Y21;;;;5;2;2;8;0
+LCD-1951;ecran;;Incell;non;Noir;42;Vivo Y22;;;;8;0;3;11;0
+LCD-1952;ecran;;Star-X Premium;non;Noir;53;Vivo Y22;;;;4;0;0;1;4
+LCD-1953;ecran;;Star-X Premium;oui;Noir;64;Vivo Y22;;;;0;2;0;3;9
+BAT-1954;batterie;;Star-X Premium;;;22;Vivo Y22;;;;12;11;3;6;0
+BAT-1955;batterie;;Original;;;41;Vivo Y22;;;;4;2;7;6;0
+CHG-1956;charge;;Standard;;;12;Vivo Y22;;;;0;0;0;1;2
+SON-1957;son;;Standard;;;8;Vivo Y22;;;;8;8;0;5;1
+VIT-1958;vitre;;Standard;;Noir;15;Vivo Y22;;;;11;12;9;8;0
+LCD-1959;ecran;;Incell;non;Noir;43;Vivo Y27;;;;0;0;0;0;7
+LCD-1960;ecran;;Star-X Premium;non;Noir;54;Vivo Y27;;;;10;2;1;0;11
+LCD-1961;ecran;;Star-X Premium;oui;Noir;65;Vivo Y27;;;;1;0;3;5;0
+BAT-1962;batterie;;Star-X Premium;;;22;Vivo Y27;;;;5;11;10;7;1
+CHG-1963;charge;;Standard;;;13;Vivo Y27;;;;0;8;2;8;0
+CAM-1964;camera;;Original;;;23;Vivo Y27;;;;8;6;0;0;12
+VIT-1965;vitre;;Standard;;Bleu;15;Vivo Y27;;;;11;0;1;0;0
+LCD-1966;ecran;;Incell;non;Noir;44;Vivo Y33s;;;;5;9;11;11;0
+LCD-1967;ecran;;Star-X Premium;non;Noir;55;Vivo Y33s;;;;11;9;0;0;1
+LCD-1968;ecran;;Star-X Premium;oui;Noir;67;Vivo Y33s;;;;8;0;9;12;2
+BAT-1969;batterie;;Star-X Premium;;;22;Vivo Y33s;;;;7;0;5;0;10
+CHG-1970;charge;;Standard;;;13;Vivo Y33s;;;;12;6;9;0;9
+SON-1971;son;;Standard;;;8;Vivo Y33s;;;;0;0;11;0;0
+VIT-1972;vitre;;Standard;;Blanc;15;Vivo Y33s;;;;1;3;4;0;0
+LCD-1973;ecran;;Incell;non;Noir;45;Vivo Y35;;;;9;2;0;1;0
+LCD-1974;ecran;;Star-X Premium;non;Noir;57;Vivo Y35;;;;12;6;10;6;12
+LCD-1975;ecran;;Star-X Premium;oui;Noir;69;Vivo Y35;;;;0;2;3;5;0
+BAT-1976;batterie;;Star-X Premium;;;23;Vivo Y35;;;;7;2;0;0;6
+BAT-1977;batterie;;Original;;;42;Vivo Y35;;;;2;0;6;0;0
+CHG-1978;charge;;Standard;;;13;Vivo Y35;;;;3;12;0;2;5
+CAM-1979;camera;;Original;;;24;Vivo Y35;;;;0;1;10;11;3
+VIT-1980;vitre;;Standard;;Noir;15;Vivo Y35;;;;0;0;10;10;2
+BTN-1981;bouton;;Standard;;;7;Vivo Y35;;;;0;0;6;2;5
+LCD-1982;ecran;;Incell;non;Noir;46;Vivo Y36;;;;1;0;8;11;1
+LCD-1983;ecran;;Star-X Premium;non;Noir;58;Vivo Y36;;;;0;6;0;2;0
+LCD-1984;ecran;;Star-X Premium;oui;Noir;70;Vivo Y36;;;;11;5;12;4;1
+BAT-1985;batterie;;Star-X Premium;;;23;Vivo Y36;;;;0;6;0;5;11
+CHG-1986;charge;;Standard;;;13;Vivo Y36;;;;2;0;4;9;0
+SON-1987;son;;Standard;;;8;Vivo Y36;;;;0;11;0;0;7
+VIT-1988;vitre;;Standard;;Bleu;15;Vivo Y36;;;;3;0;11;0;0
+LCD-1989;ecran;;Incell;non;Noir;85;Vivo V21;;;;8;10;1;0;5
+LCD-1990;ecran;;Star-X Premium;non;Noir;107;Vivo V21;;;;3;4;0;5;2
+LCD-1991;ecran;;Star-X Premium;oui;Noir;129;Vivo V21;;;;4;8;0;5;0
+LCD-1992;ecran;;OLED;oui;Noir;196;Vivo V21;;;;4;12;8;8;4
+BAT-1993;batterie;;Star-X Premium;;;31;Vivo V21;;;;7;8;9;1;8
+CHG-1994;charge;;Standard;;;17;Vivo V21;;;;5;1;12;2;10
+CAM-1995;camera;;Original;;;45;Vivo V21;;;;2;7;4;11;0
+VIT-1996;vitre;;Standard;;Blanc;20;Vivo V21;;;;12;0;1;8;0
+LCD-1997;ecran;;Incell;non;Noir;87;Vivo V23;;;;7;0;7;0;12
+LCD-1998;ecran;;Star-X Premium;non;Noir;109;Vivo V23;;;;0;11;9;5;6
+LCD-1999;ecran;;Star-X Premium;oui;Noir;132;Vivo V23;;;;0;6;0;4;8
+LCD-2000;ecran;;OLED;oui;Noir;201;Vivo V23;;;;0;6;0;10;0
+BAT-2001;batterie;;Star-X Premium;;;31;Vivo V23;;;;3;0;4;0;5
+BAT-2002;batterie;;Original;;;59;Vivo V23;;;;0;12;1;6;0
+CHG-2003;charge;;Standard;;;17;Vivo V23;;;;12;0;6;9;1
+SON-2004;son;;Standard;;;11;Vivo V23;;;;7;10;0;7;10
+VIT-2005;vitre;;Standard;;Noir;20;Vivo V23;;;;0;5;11;0;1
+LCD-2006;ecran;;Incell;non;Noir;89;Vivo V25;;;;7;11;2;2;0
+LCD-2007;ecran;;Star-X Premium;non;Noir;112;Vivo V25;;;;0;10;4;12;0
+LCD-2008;ecran;;Star-X Premium;oui;Noir;135;Vivo V25;;;;6;2;8;0;0
+LCD-2009;ecran;;OLED;oui;Noir;205;Vivo V25;;;;12;5;7;3;5
+BAT-2010;batterie;;Star-X Premium;;;32;Vivo V25;;;;0;0;6;12;10
+CHG-2011;charge;;Standard;;;17;Vivo V25;;;;0;10;0;6;8
+CAM-2012;camera;;Original;;;47;Vivo V25;;;;4;1;0;0;10
+VIT-2013;vitre;;Standard;;Bleu;21;Vivo V25;;;;11;6;3;0;0
+BTN-2014;bouton;;Standard;;;10;Vivo V25;;;;3;0;1;1;12
+LCD-2015;ecran;;Incell;non;Noir;90;Vivo V29;;;;6;11;12;2;0
+LCD-2016;ecran;;Star-X Premium;non;Noir;114;Vivo V29;;;;4;7;4;10;3
+LCD-2017;ecran;;Star-X Premium;oui;Noir;138;Vivo V29;;;;3;3;4;0;0
+LCD-2018;ecran;;OLED;oui;Noir;209;Vivo V29;;;;0;1;0;0;12
+BAT-2019;batterie;;Star-X Premium;;;32;Vivo V29;;;;7;11;5;0;8
+CHG-2020;charge;;Standard;;;18;Vivo V29;;;;6;0;7;0;5
+SON-2021;son;;Standard;;;11;Vivo V29;;;;0;3;4;7;0
+VIT-2022;vitre;;Standard;;Blanc;21;Vivo V29;;;;2;6;2;0;10
+ACC-2023;accessoire;Câble Star-X USB vers USB-C 1 m;;;Blanc;7;;Star-X;Câbles;USB-C;7;0;3;0;3
+ACC-2024;accessoire;Câble Star-X renforcé USB vers USB-C 2 m;;;Noir;11;;Star-X;Câbles;USB-C;11;0;7;0;5
+ACC-2025;accessoire;Chargeur Star-X 18 W avec câble USB-C;;;Blanc;20;;Star-X;Chargeurs;USB-C;0;0;0;0;0
+ACC-2026;accessoire;Écouteurs Star-X filaires USB-C;;;Blanc;10;;Star-X;Écouteurs;USB-C;11;7;5;12;11
+ACC-2027;accessoire;Câble Star-X USB vers Lightning 1 m;;;Blanc;8;;Star-X;Câbles;Lightning;3;0;1;7;7
+ACC-2028;accessoire;Câble Star-X renforcé USB vers Lightning 2 m;;;Noir;13;;Star-X;Câbles;Lightning;3;12;4;3;10
+ACC-2029;accessoire;Chargeur Star-X 18 W avec câble Lightning;;;Blanc;24;;Star-X;Chargeurs;Lightning;0;0;8;7;0
+ACC-2030;accessoire;Écouteurs Star-X filaires Lightning;;;Blanc;12;;Star-X;Écouteurs;Lightning;1;4;1;10;0
+ACC-2031;accessoire;Câble Star-X USB vers Micro-USB 1 m;;;Blanc;6;;Star-X;Câbles;Micro-USB;9;4;11;7;3
+ACC-2032;accessoire;Câble Star-X renforcé USB vers Micro-USB 2 m;;;Noir;9;;Star-X;Câbles;Micro-USB;7;0;10;4;0
+ACC-2033;accessoire;Chargeur Star-X 18 W avec câble Micro-USB;;;Blanc;16;;Star-X;Chargeurs;Micro-USB;0;7;11;3;10
+ACC-2034;accessoire;Écouteurs Star-X filaires Jack 3,5 mm;;;Blanc;8;;Star-X;Écouteurs;Jack 3,5 mm;10;0;6;4;2
+ACC-2035;accessoire;Adaptateur secteur Star-X 25 W;;;Blanc;28;;Star-X;Chargeurs;USB-C;3;12;3;0;0
+ACC-2036;accessoire;Chargeur voiture Star-X double port;;;Noir;15;;Star-X;Chargeurs;USB-A;12;0;5;3;4
+ACC-2037;accessoire;Écouteurs sans fil Star-X;;;Noir;45;;Star-X;Écouteurs;Bluetooth;0;11;0;2;8
+ACC-2038;accessoire;Batterie externe Star-X 10 000 mAh;;;Noir;42;;Star-X;Batteries externes;USB-C;10;5;12;5;5
+ACC-2039;accessoire;Batterie externe Star-X 20 000 mAh;;;Noir;65;;Star-X;Batteries externes;USB-C;1;9;8;0;2
+ACC-2040;accessoire;Enceinte Star-X portable;;;Noir;48;;Star-X;Enceintes;Bluetooth;6;6;0;1;11
+ACC-2041;accessoire;Support voiture Star-X magnétique;;;Noir;14;;Star-X;Supports;;9;10;0;0;5
+ACC-2042;accessoire;Carte mémoire Star-X 64 Go;;;;20;;Star-X;Cartes mémoire;;8;5;12;0;0
+ACC-2043;accessoire;Câble Baseus USB vers USB-C 1 m;;;Blanc;13;;Baseus;Câbles;USB-C;8;10;10;9;2
+ACC-2044;accessoire;Câble Baseus renforcé USB vers USB-C 2 m;;;Noir;20;;Baseus;Câbles;USB-C;2;5;0;7;8
+ACC-2045;accessoire;Chargeur Baseus 18 W avec câble USB-C;;;Blanc;36;;Baseus;Chargeurs;USB-C;9;8;12;7;1
+ACC-2046;accessoire;Écouteurs Baseus filaires USB-C;;;Blanc;18;;Baseus;Écouteurs;USB-C;6;6;7;0;0
+ACC-2047;accessoire;Câble Baseus USB vers Lightning 1 m;;;Blanc;15;;Baseus;Câbles;Lightning;10;0;0;8;3
+ACC-2048;accessoire;Câble Baseus renforcé USB vers Lightning 2 m;;;Noir;24;;Baseus;Câbles;Lightning;6;7;0;5;8
+ACC-2049;accessoire;Chargeur Baseus 18 W avec câble Lightning;;;Blanc;43;;Baseus;Chargeurs;Lightning;1;0;9;7;3
+ACC-2050;accessoire;Écouteurs Baseus filaires Lightning;;;Blanc;22;;Baseus;Écouteurs;Lightning;7;0;0;9;6
+ACC-2051;accessoire;Câble Baseus USB vers Micro-USB 1 m;;;Blanc;10;;Baseus;Câbles;Micro-USB;0;5;7;5;6
+ACC-2052;accessoire;Câble Baseus renforcé USB vers Micro-USB 2 m;;;Noir;16;;Baseus;Câbles;Micro-USB;11;12;7;12;8
+ACC-2053;accessoire;Chargeur Baseus 18 W avec câble Micro-USB;;;Blanc;29;;Baseus;Chargeurs;Micro-USB;0;7;0;8;0
+ACC-2054;accessoire;Écouteurs Baseus filaires Jack 3,5 mm;;;Blanc;14;;Baseus;Écouteurs;Jack 3,5 mm;2;8;4;12;5
+ACC-2055;accessoire;Adaptateur secteur Baseus 25 W;;;Blanc;50;;Baseus;Chargeurs;USB-C;7;10;10;12;2
+ACC-2056;accessoire;Chargeur voiture Baseus double port;;;Noir;27;;Baseus;Chargeurs;USB-A;9;12;0;6;0
+ACC-2057;accessoire;Écouteurs sans fil Baseus;;;Noir;81;;Baseus;Écouteurs;Bluetooth;0;11;7;0;12
+ACC-2058;accessoire;Batterie externe Baseus 10 000 mAh;;;Noir;76;;Baseus;Batteries externes;USB-C;9;1;0;0;2
+ACC-2059;accessoire;Batterie externe Baseus 20 000 mAh;;;Noir;117;;Baseus;Batteries externes;USB-C;6;12;0;4;6
+ACC-2060;accessoire;Enceinte Baseus portable;;;Noir;86;;Baseus;Enceintes;Bluetooth;0;0;10;7;4
+ACC-2061;accessoire;Support voiture Baseus magnétique;;;Noir;25;;Baseus;Supports;;10;9;0;7;0
+ACC-2062;accessoire;Carte mémoire Baseus 64 Go;;;;36;;Baseus;Cartes mémoire;;3;0;2;3;11
+ACC-2063;accessoire;Câble Oraimo USB vers USB-C 1 m;;;Blanc;10;;Oraimo;Câbles;USB-C;3;0;9;0;0
+ACC-2064;accessoire;Câble Oraimo renforcé USB vers USB-C 2 m;;;Noir;15;;Oraimo;Câbles;USB-C;0;1;12;3;8
+ACC-2065;accessoire;Chargeur Oraimo 18 W avec câble USB-C;;;Blanc;28;;Oraimo;Chargeurs;USB-C;4;11;9;7;1
+ACC-2066;accessoire;Écouteurs Oraimo filaires USB-C;;;Blanc;14;;Oraimo;Écouteurs;USB-C;9;1;1;10;2
+ACC-2067;accessoire;Câble Oraimo USB vers Lightning 1 m;;;Blanc;12;;Oraimo;Câbles;Lightning;5;10;8;6;0
+ACC-2068;accessoire;Câble Oraimo renforcé USB vers Lightning 2 m;;;Noir;18;;Oraimo;Câbles;Lightning;2;0;6;7;3
+ACC-2069;accessoire;Chargeur Oraimo 18 W avec câble Lightning;;;Blanc;34;;Oraimo;Chargeurs;Lightning;11;4;6;3;9
+ACC-2070;accessoire;Écouteurs Oraimo filaires Lightning;;;Blanc;17;;Oraimo;Écouteurs;Lightning;10;3;9;9;6
+ACC-2071;accessoire;Câble Oraimo USB vers Micro-USB 1 m;;;Blanc;8;;Oraimo;Câbles;Micro-USB;3;7;8;0;2
+ACC-2072;accessoire;Câble Oraimo renforcé USB vers Micro-USB 2 m;;;Noir;12;;Oraimo;Câbles;Micro-USB;10;0;5;4;4
+ACC-2073;accessoire;Chargeur Oraimo 18 W avec câble Micro-USB;;;Blanc;22;;Oraimo;Chargeurs;Micro-USB;12;0;0;0;10
+ACC-2074;accessoire;Écouteurs Oraimo filaires Jack 3,5 mm;;;Blanc;11;;Oraimo;Écouteurs;Jack 3,5 mm;3;0;0;6;0
+ACC-2075;accessoire;Adaptateur secteur Oraimo 25 W;;;Blanc;39;;Oraimo;Chargeurs;USB-C;0;6;10;0;1
+ACC-2076;accessoire;Chargeur voiture Oraimo double port;;;Noir;21;;Oraimo;Chargeurs;USB-A;0;12;11;0;11
+ACC-2077;accessoire;Écouteurs sans fil Oraimo;;;Noir;63;;Oraimo;Écouteurs;Bluetooth;5;11;5;9;6
+ACC-2078;accessoire;Batterie externe Oraimo 10 000 mAh;;;Noir;59;;Oraimo;Batteries externes;USB-C;0;0;11;4;8
+ACC-2079;accessoire;Batterie externe Oraimo 20 000 mAh;;;Noir;91;;Oraimo;Batteries externes;USB-C;0;4;10;0;3
+ACC-2080;accessoire;Enceinte Oraimo portable;;;Noir;67;;Oraimo;Enceintes;Bluetooth;0;4;0;4;7
+ACC-2081;accessoire;Support voiture Oraimo magnétique;;;Noir;20;;Oraimo;Supports;;12;0;7;1;4
+ACC-2082;accessoire;Carte mémoire Oraimo 64 Go;;;;28;;Oraimo;Cartes mémoire;;4;2;8;12;0
+ACC-2083;accessoire;Câble Hoco USB vers USB-C 1 m;;;Blanc;8;;Hoco;Câbles;USB-C;0;12;10;9;0
+ACC-2084;accessoire;Câble Hoco renforcé USB vers USB-C 2 m;;;Noir;13;;Hoco;Câbles;USB-C;11;12;0;11;5
+ACC-2085;accessoire;Chargeur Hoco 18 W avec câble USB-C;;;Blanc;24;;Hoco;Chargeurs;USB-C;0;0;10;5;10
+ACC-2086;accessoire;Écouteurs Hoco filaires USB-C;;;Blanc;12;;Hoco;Écouteurs;USB-C;1;3;5;0;12
+ACC-2087;accessoire;Câble Hoco USB vers Lightning 1 m;;;Blanc;10;;Hoco;Câbles;Lightning;10;6;12;0;4
+ACC-2088;accessoire;Câble Hoco renforcé USB vers Lightning 2 m;;;Noir;16;;Hoco;Câbles;Lightning;3;4;10;9;0
+ACC-2089;accessoire;Chargeur Hoco 18 W avec câble Lightning;;;Blanc;29;;Hoco;Chargeurs;Lightning;3;0;0;12;4
+ACC-2090;accessoire;Écouteurs Hoco filaires Lightning;;;Blanc;14;;Hoco;Écouteurs;Lightning;6;0;0;0;0
+ACC-2091;accessoire;Câble Hoco USB vers Micro-USB 1 m;;;Blanc;7;;Hoco;Câbles;Micro-USB;0;10;4;8;5
+ACC-2092;accessoire;Câble Hoco renforcé USB vers Micro-USB 2 m;;;Noir;11;;Hoco;Câbles;Micro-USB;5;6;0;11;0
+ACC-2093;accessoire;Chargeur Hoco 18 W avec câble Micro-USB;;;Blanc;19;;Hoco;Chargeurs;Micro-USB;12;12;1;0;10
+ACC-2094;accessoire;Écouteurs Hoco filaires Jack 3,5 mm;;;Blanc;10;;Hoco;Écouteurs;Jack 3,5 mm;9;0;7;0;0
+ACC-2095;accessoire;Adaptateur secteur Hoco 25 W;;;Blanc;34;;Hoco;Chargeurs;USB-C;0;0;1;10;6
+ACC-2096;accessoire;Chargeur voiture Hoco double port;;;Noir;18;;Hoco;Chargeurs;USB-A;0;9;0;0;3
+ACC-2097;accessoire;Écouteurs sans fil Hoco;;;Noir;54;;Hoco;Écouteurs;Bluetooth;3;12;5;3;12
+ACC-2098;accessoire;Batterie externe Hoco 10 000 mAh;;;Noir;50;;Hoco;Batteries externes;USB-C;1;0;9;6;3
+ACC-2099;accessoire;Batterie externe Hoco 20 000 mAh;;;Noir;78;;Hoco;Batteries externes;USB-C;4;0;1;5;0
+ACC-2100;accessoire;Enceinte Hoco portable;;;Noir;58;;Hoco;Enceintes;Bluetooth;0;0;1;0;7
+ACC-2101;accessoire;Support voiture Hoco magnétique;;;Noir;17;;Hoco;Supports;;2;10;3;0;10
+ACC-2102;accessoire;Carte mémoire Hoco 64 Go;;;;24;;Hoco;Cartes mémoire;;0;0;3;3;0
+ACC-2103;accessoire;Câble Samsung USB vers USB-C 1 m;;;Blanc;17;;Samsung;Câbles;USB-C;9;11;11;0;6
+ACC-2104;accessoire;Câble Samsung renforcé USB vers USB-C 2 m;;;Noir;26;;Samsung;Câbles;USB-C;1;11;0;0;12
+ACC-2105;accessoire;Chargeur Samsung 18 W avec câble USB-C;;;Blanc;48;;Samsung;Chargeurs;USB-C;0;0;7;3;8
+ACC-2106;accessoire;Écouteurs Samsung filaires USB-C;;;Blanc;24;;Samsung;Écouteurs;USB-C;0;5;11;12;12
+ACC-2107;accessoire;Câble Samsung USB vers Lightning 1 m;;;Blanc;20;;Samsung;Câbles;Lightning;2;0;7;0;2
+ACC-2108;accessoire;Câble Samsung renforcé USB vers Lightning 2 m;;;Noir;32;;Samsung;Câbles;Lightning;0;0;1;12;2
+ACC-2109;accessoire;Chargeur Samsung 18 W avec câble Lightning;;;Blanc;58;;Samsung;Chargeurs;Lightning;1;8;0;9;10
+ACC-2110;accessoire;Écouteurs Samsung filaires Lightning;;;Blanc;29;;Samsung;Écouteurs;Lightning;12;10;0;9;6
+ACC-2111;accessoire;Câble Samsung USB vers Micro-USB 1 m;;;Blanc;13;;Samsung;Câbles;Micro-USB;5;0;10;11;0
+ACC-2112;accessoire;Câble Samsung renforcé USB vers Micro-USB 2 m;;;Noir;21;;Samsung;Câbles;Micro-USB;7;0;0;1;7
+ACC-2113;accessoire;Chargeur Samsung 18 W avec câble Micro-USB;;;Blanc;38;;Samsung;Chargeurs;Micro-USB;10;2;0;0;4
+ACC-2114;accessoire;Écouteurs Samsung filaires Jack 3,5 mm;;;Blanc;19;;Samsung;Écouteurs;Jack 3,5 mm;3;6;6;2;0
+ACC-2115;accessoire;Adaptateur secteur Samsung 25 W;;;Blanc;67;;Samsung;Chargeurs;USB-C;0;10;5;8;11
+ACC-2116;accessoire;Chargeur voiture Samsung double port;;;Noir;36;;Samsung;Chargeurs;USB-A;1;8;1;6;8
+ACC-2117;accessoire;Écouteurs sans fil Samsung;;;Noir;108;;Samsung;Écouteurs;Bluetooth;5;8;10;3;9
+ACC-2118;accessoire;Batterie externe Samsung 10 000 mAh;;;Noir;101;;Samsung;Batteries externes;USB-C;3;7;0;9;8
+ACC-2119;accessoire;Batterie externe Samsung 20 000 mAh;;;Noir;156;;Samsung;Batteries externes;USB-C;6;2;7;8;4
+ACC-2120;accessoire;Enceinte Samsung portable;;;Noir;115;;Samsung;Enceintes;Bluetooth;6;11;0;1;5
+ACC-2121;accessoire;Support voiture Samsung magnétique;;;Noir;34;;Samsung;Supports;;10;2;6;3;12
+ACC-2122;accessoire;Carte mémoire Samsung 64 Go;;;;48;;Samsung;Cartes mémoire;;8;7;0;12;5

@@ -7,6 +7,7 @@ import { AdminModule } from './admin/admin.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { BoutiquesModule } from './boutiques/boutiques.module.js';
 import { HealthModule } from './health/health.module.js';
+import { CatalogModule } from './catalog/catalog.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
 import { RepairsModule } from './repairs/repairs.module.js';
 
@@ -22,6 +23,7 @@ import { RepairsModule } from './repairs/repairs.module.js';
     BoutiquesModule,
     AuthModule,
     AdminModule,
+    CatalogModule,
     RepairsModule,
   ],
 })

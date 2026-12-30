@@ -16,6 +16,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "admin:create": "pnpm --filter api admin:create",
+    "catalog:import": "pnpm --filter api catalog:import",
     "db:up": "docker compose up -d --wait postgres",
     "db:down": "docker compose stop postgres",
     "db:logs": "docker compose logs -f postgres",

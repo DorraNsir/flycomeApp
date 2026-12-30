@@ -73,6 +73,7 @@ Run everything from the repository root.
 | `pnpm db:generate`                                        | Regenerate the Prisma client                 |
 | `pnpm db:studio`                                          | Browse the data                              |
 | `pnpm admin:create <identifier> <first name> <last name>` | Create a super admin, or reset its password  |
+| `pnpm catalog:import <file.csv>`                          | Replace the catalogue with a CSV file        |
 
 > **Never run `docker compose down -v` in normal development.** The `-v` deletes your database.
 

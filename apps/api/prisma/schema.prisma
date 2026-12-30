@@ -15,6 +15,7 @@ model Boutique {
   id        String     @id
   name      String
   repairers Repairer[]
+  stocks    Stock[]
 }
 
 enum RepairerStatus {
@@ -53,7 +54,8 @@ model Repairer {
   updatedAt        DateTime       @updatedAt
 
   creditEntries CreditEntry[]
-  boutique      Boutique      @relation(fields: [boutiqueId], references: [id])
+  missingModels MissingModel[]
+  boutique      Boutique       @relation(fields: [boutiqueId], references: [id])
   patente       Patente?
   sessions      Session[]
   clients       Client[]
@@ -247,4 +249,92 @@ model RepairEvent {
   repair Repair @relation(fields: [repairId], references: [id], onDelete: Cascade)
 
   @@index([repairId])
+}
+
+/// A phone model that has parts in the catalogue.
+model DeviceModel {
+  id    String @id @default(uuid())
+  brand String
+  name  String
+
+  products ProductModel[]
+
+  @@unique([brand, name])
+}
+
+/// The parts have the same names as the hardware faults of the repairs.
+enum ProductCategory {
+  SCREEN
+  BATTERY
+  CHARGING
+  CAMERA
+  AUDIO
+  BACK_GLASS
+  BUTTONS
+  ACCESSORY
+}
+
+/// Filled by `pnpm catalog:import`.
+model Product {
+  id        String          @id @default(uuid())
+  /// Identifies the product from one import to the next.
+  reference String          @unique
+  category  ProductCategory
+  /// Only for accessories. A part is described by its quality, frame and color.
+  name      String?
+  quality   String?
+  hasFrame  Boolean?
+  color     String?
+  /// In millimes.
+  price     Int
+  brand     String?
+  family    String?
+  connector String?
+  /// False once the product is no longer in the imported file.
+  isActive  Boolean         @default(true)
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+
+  models ProductModel[]
+  stocks Stock[]
+
+  @@index([category, isActive])
+}
+
+/// The models that take a part.
+model ProductModel {
+  productId String
+  modelId   String
+
+  product Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  model   DeviceModel @relation(fields: [modelId], references: [id], onDelete: Cascade)
+
+  @@id([productId, modelId])
+  @@index([modelId])
+}
+
+model Stock {
+  productId  String
+  boutiqueId String
+  quantity   Int
+
+  product  Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  boutique Boutique @relation(fields: [boutiqueId], references: [id])
+
+  @@id([productId, boutiqueId])
+}
+
+/// A model searched by a repairer that Flycom does not have.
+model MissingModel {
+  repairerId String
+  /// Lower case, without spaces.
+  query      String
+  /// As typed the last time.
+  typed      String
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+
+  @@id([repairerId, query])
 }

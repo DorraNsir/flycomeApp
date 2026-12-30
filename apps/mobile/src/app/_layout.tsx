@@ -29,6 +29,7 @@ function RootNavigator() {
       <Stack.Protected guard={account?.role === 'REPAIRER'}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="reparations" />
+        <Stack.Screen name="catalogue" />
       </Stack.Protected>
       <Stack.Protected guard={account?.role === 'SUPER_ADMIN'}>
         <Stack.Screen name="admin" />
