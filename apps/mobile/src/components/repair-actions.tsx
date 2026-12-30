@@ -6,7 +6,7 @@ import { Alert, StyleSheet, Text } from 'react-native';
 import { Button } from './button';
 import { Card } from './card';
 import { FormError } from './form-error';
-import { useSession } from '@/lib/session';
+import { useRepairer, useSession } from '@/lib/session';
 import { colors } from '@/lib/theme';
 import { errorMessage } from '@/lib/use-focus-query';
 import { sendToClient } from '@/lib/whatsapp';
@@ -19,7 +19,8 @@ interface RepairActionsProps {
 /** What to do next, depending on the step of the repair. */
 export function RepairActions({ repair, onChange }: RepairActionsProps) {
   const router = useRouter();
-  const { client: api, account } = useSession();
+  const { client: api } = useSession();
+  const account = useRepairer();
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 

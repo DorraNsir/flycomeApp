@@ -11,9 +11,10 @@ interface ScreenHeaderProps {
   subtitle?: string;
   /** Shows a back arrow instead of the logo. */
   canGoBack?: boolean;
+  logoLabel?: string;
 }
 
-export function ScreenHeader({ title, subtitle, canGoBack }: ScreenHeaderProps) {
+export function ScreenHeader({ title, subtitle, canGoBack, logoLabel }: ScreenHeaderProps) {
   const router = useRouter();
   const insets = useSafeAreaInsets();
   return (
@@ -29,7 +30,7 @@ export function ScreenHeader({ title, subtitle, canGoBack }: ScreenHeaderProps) 
           <Ionicons name="arrow-back" size={22} color={colors.white} />
         </Pressable>
       ) : (
-        <Logo />
+        <Logo label={logoLabel} />
       )}
       <View>
         <Text style={styles.title} accessibilityRole="header">

@@ -1,5 +1,6 @@
 import {
   amountDue,
+  type CredentialsResponse,
   faultLabel,
   formatMoney,
   type RepairDetail,
@@ -39,10 +40,29 @@ export async function sendToClient(
   shop: RepairerAccount,
 ): Promise<void> {
   const message = kind === 'quote' ? quoteMessage(repair, shop) : readyMessage(repair, shop);
+  await openWhatsApp(repair.client.phone, message);
+}
+
+/** Login of an approved repairer (SA-03). The super admin presses send. */
+export async function sendCredentials({
+  repairer,
+  identifier,
+  password,
+}: CredentialsResponse): Promise<void> {
+  const message = [
+    `Bonjour ${repairer.firstName},`,
+    'Votre compte Flycom Pro est activé.',
+    `Identifiant : ${identifier}`,
+    `Mot de passe : ${password}`,
+    'Ne les partagez avec personne.',
+    `Flycom ${repairer.boutique.name}`,
+  ].join('\n');
+  await openWhatsApp(repairer.whatsapp, message);
+}
+
+async function openWhatsApp(phone: string, message: string): Promise<void> {
   try {
-    await Linking.openURL(
-      `https://wa.me/216${repair.client.phone}?text=${encodeURIComponent(message)}`,
-    );
+    await Linking.openURL(`https://wa.me/216${phone}?text=${encodeURIComponent(message)}`);
   } catch {
     Alert.alert('WhatsApp', "Impossible d'ouvrir WhatsApp sur ce téléphone.");
   }

@@ -26,9 +26,12 @@ function RootNavigator() {
   if (isLoading) return null;
   return (
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.black } }}>
-      <Stack.Protected guard={account !== null}>
+      <Stack.Protected guard={account?.role === 'REPAIRER'}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="reparations" />
+      </Stack.Protected>
+      <Stack.Protected guard={account?.role === 'SUPER_ADMIN'}>
+        <Stack.Screen name="admin" />
       </Stack.Protected>
       <Stack.Protected guard={account === null}>
         <Stack.Screen name="(public)" />

@@ -49,6 +49,7 @@ export interface Boutique {
 }
 
 export interface RepairerAccount {
+  role: 'REPAIRER';
   id: string;
   identifier: string;
   firstName: string;
@@ -60,9 +61,20 @@ export interface RepairerAccount {
   boutique: Boutique;
 }
 
+/** Someone who works for Flycom. */
+export interface StaffAccount {
+  role: 'SUPER_ADMIN';
+  id: string;
+  identifier: string;
+  firstName: string;
+  lastName: string;
+}
+
+export type Account = RepairerAccount | StaffAccount;
+
 export interface LoginResponse {
   token: string;
-  account: RepairerAccount;
+  account: Account;
 }
 
 export type FieldErrors = Record<string, string>;

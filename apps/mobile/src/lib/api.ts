@@ -1,4 +1,5 @@
 import {
+  type Account,
   type ApiErrorBody,
   type Boutique,
   type FieldErrors,
@@ -6,7 +7,6 @@ import {
   type LoginResponse,
   PATENTE_FIELD,
   type Registration,
-  type RepairerAccount,
 } from '@flycome/shared';
 import { File } from 'expo-file-system';
 
@@ -49,11 +49,13 @@ async function request(path: string, init: RequestInit = {}): Promise<Response> 
 
 const withToken = (token: string) => ({ Authorization: `Bearer ${token}` });
 
-/** Calls the routes that need a logged-in repairer. Get it from `useSession`. */
+/** Calls the routes that need a logged-in account. Get it from `useSession`. */
 export interface ApiClient {
   get: <T>(path: string) => Promise<T>;
   post: <T>(path: string, body?: unknown) => Promise<T>;
   put: <T>(path: string, body: unknown) => Promise<T>;
+  /** Source of an <Image> that needs the session. */
+  image: (path: string) => { uri: string; headers: Record<string, string> };
 }
 
 export function createApiClient(token: string, onUnauthorized: () => void): ApiClient {
@@ -73,6 +75,7 @@ export function createApiClient(token: string, onUnauthorized: () => void): ApiC
     get: (path) => send(path),
     post: (path, body = {}) => send(path, { method: 'POST', body: JSON.stringify(body) }),
     put: (path, body) => send(path, { method: 'PUT', body: JSON.stringify(body) }),
+    image: (path) => ({ uri: `${API_URL}${path}`, headers: withToken(token) }),
   };
 }
 
@@ -96,7 +99,7 @@ export async function login(credentials: LoginRequest): Promise<LoginResponse> {
   return response.json();
 }
 
-export async function fetchAccount(token: string): Promise<RepairerAccount> {
+export async function fetchAccount(token: string): Promise<Account> {
   return (await request('/auth/me', { headers: withToken(token) })).json();
 }
 

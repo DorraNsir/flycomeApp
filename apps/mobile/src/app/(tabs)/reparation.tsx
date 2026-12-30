@@ -6,7 +6,7 @@ import { Pressable, RefreshControl, StyleSheet, Text, View } from 'react-native'
 
 import { FormError } from '@/components/form-error';
 import { Screen } from '@/components/screen';
-import { useSession } from '@/lib/session';
+import { useRepairer, useSession } from '@/lib/session';
 import { colors, radius } from '@/lib/theme';
 import { useFocusQuery } from '@/lib/use-focus-query';
 
@@ -29,7 +29,8 @@ function tileNote(stage: RepairStage, summary: RepairSummary): string | null {
 
 export default function RepairsScreen() {
   const router = useRouter();
-  const { account, client } = useSession();
+  const { client } = useSession();
+  const account = useRepairer();
   const load = useCallback(() => client.get<RepairSummary>('/repairs/summary'), [client]);
   const { data: summary, error, isRefreshing, refresh } = useFocusQuery(load);
 

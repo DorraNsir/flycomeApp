@@ -57,24 +57,22 @@ Both files are ignored by Git. Mobile has its own because a phone cannot reach y
 
 Run everything from the repository root.
 
-| Command                                             | Purpose                                      |
-| --------------------------------------------------- | -------------------------------------------- |
-| `pnpm dev`                                          | Start all three apps                         |
-| `pnpm dev:web` / `pnpm dev:api` / `pnpm dev:mobile` | Start one app                                |
-| `pnpm build`                                        | Build everything                             |
-| `pnpm lint` / `pnpm typecheck`                      | Check code                                   |
-| `pnpm format` / `pnpm format:check`                 | Fix / check formatting                       |
-| `pnpm db:up` / `pnpm db:down`                       | Start / stop PostgreSQL (data is kept)       |
-| `pnpm db:logs`                                      | Follow PostgreSQL logs                       |
-| `pnpm db:migrate --name <name>`                     | Create and apply a migration                 |
-| `pnpm db:deploy`                                    | Apply committed migrations                   |
-| `pnpm db:status`                                    | List migrations that are not applied         |
-| `pnpm db:check`                                     | Fail if the database differs from the schema |
-| `pnpm db:generate`                                  | Regenerate the Prisma client                 |
-| `pnpm db:studio`                                    | Browse the data                              |
-| `pnpm accounts list`                                | List the repairer accounts                   |
-| `pnpm accounts approve <email>`                     | Approve an account and print its login       |
-| `pnpm accounts refuse <email>`                      | Refuse an account and log it out             |
+| Command                                                   | Purpose                                      |
+| --------------------------------------------------------- | -------------------------------------------- |
+| `pnpm dev`                                                | Start all three apps                         |
+| `pnpm dev:web` / `pnpm dev:api` / `pnpm dev:mobile`       | Start one app                                |
+| `pnpm build`                                              | Build everything                             |
+| `pnpm lint` / `pnpm typecheck`                            | Check code                                   |
+| `pnpm format` / `pnpm format:check`                       | Fix / check formatting                       |
+| `pnpm db:up` / `pnpm db:down`                             | Start / stop PostgreSQL (data is kept)       |
+| `pnpm db:logs`                                            | Follow PostgreSQL logs                       |
+| `pnpm db:migrate --name <name>`                           | Create and apply a migration                 |
+| `pnpm db:deploy`                                          | Apply committed migrations                   |
+| `pnpm db:status`                                          | List migrations that are not applied         |
+| `pnpm db:check`                                           | Fail if the database differs from the schema |
+| `pnpm db:generate`                                        | Regenerate the Prisma client                 |
+| `pnpm db:studio`                                          | Browse the data                              |
+| `pnpm admin:create <identifier> <first name> <last name>` | Create a super admin, or reset its password  |
 
 > **Never run `docker compose down -v` in normal development.** The `-v` deletes your database.
 

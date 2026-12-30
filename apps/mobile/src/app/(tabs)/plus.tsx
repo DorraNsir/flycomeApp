@@ -2,11 +2,11 @@ import { Button } from '@/components/button';
 import { Card } from '@/components/card';
 import { DataRow } from '@/components/data-row';
 import { Screen } from '@/components/screen';
-import { useSession } from '@/lib/session';
+import { useRepairer, useSession } from '@/lib/session';
 
 export default function MoreScreen() {
-  const { account, signOut } = useSession();
-  // Null for a moment while logging out.
+  const { signOut } = useSession();
+  const account = useRepairer();
   if (!account) return null;
 
   const rows: [string, string][] = [

@@ -1,7 +1,7 @@
 import { Controller, Get, Query, UseGuards } from '@nestjs/common';
 import { type Client, clientSearchSchema, type RepairerAccount } from '@flycome/shared';
 
-import { AuthGuard, CurrentAccount } from '../auth/auth.guard.js';
+import { CurrentAccount, RepairerGuard } from '../auth/auth.guard.js';
 import { ZodPipe } from '../common/zod.pipe.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { clientSelect } from './repair-mapper.js';
@@ -9,7 +9,7 @@ import { clientSelect } from './repair-mapper.js';
 const MAX_RESULTS = 8;
 
 @Controller('clients')
-@UseGuards(AuthGuard)
+@UseGuards(RepairerGuard)
 export class ClientsController {
   constructor(private readonly prisma: PrismaService) {}
 

@@ -1,9 +1,8 @@
 import { Module } from '@nestjs/common';
 import { ThrottlerModule } from '@nestjs/throttler';
 
-import { AccountsService } from './accounts.service.js';
 import { AuthController } from './auth.controller.js';
-import { AuthGuard } from './auth.guard.js';
+import { AuthGuard, RepairerGuard, SuperAdminGuard } from './auth.guard.js';
 import { AuthService } from './auth.service.js';
 
 @Module({
@@ -15,7 +14,7 @@ import { AuthService } from './auth.service.js';
     }),
   ],
   controllers: [AuthController],
-  providers: [AuthService, AccountsService, AuthGuard],
-  exports: [AuthService, AuthGuard],
+  providers: [AuthService, AuthGuard, RepairerGuard, SuperAdminGuard],
+  exports: [AuthService, AuthGuard, RepairerGuard, SuperAdminGuard],
 })
 export class AuthModule {}

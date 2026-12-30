@@ -38,7 +38,8 @@
           "cameraPermission": "Flycom utilise l'appareil photo pour photographier votre patente.",
           "microphonePermission": false
         }
-      ]
+      ],
+      "expo-image"
     ]
   }
 }

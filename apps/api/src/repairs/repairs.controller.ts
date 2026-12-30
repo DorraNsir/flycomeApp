@@ -16,13 +16,13 @@ import {
   updateQuoteSchema,
 } from '@flycome/shared';
 
-import { AuthGuard, CurrentAccount } from '../auth/auth.guard.js';
+import { CurrentAccount, RepairerGuard } from '../auth/auth.guard.js';
 import { ZodPipe } from '../common/zod.pipe.js';
 import { RepairStepsService } from './repair-steps.service.js';
 import { RepairsService } from './repairs.service.js';
 
 @Controller('repairs')
-@UseGuards(AuthGuard)
+@UseGuards(RepairerGuard)
 export class RepairsController {
   constructor(
     private readonly repairs: RepairsService,

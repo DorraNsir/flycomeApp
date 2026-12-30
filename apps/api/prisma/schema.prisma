@@ -24,6 +24,8 @@ enum RepairerStatus {
 }
 
 model Repairer {
+  /// When the super admin first opened the shop after this sign-up. Until then its tile blinks.
+  seenAt           DateTime?
   id               String         @id @default(uuid())
   /// Source of the login identifier, e.g. REP-0001.
   number           Int            @unique @default(autoincrement())
@@ -62,16 +64,38 @@ model Patente {
   repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
 }
 
+enum StaffRole {
+  SUPER_ADMIN
+}
+
+/// Someone who works for Flycom. Created with `pnpm admin:create`.
+model Staff {
+  id           String    @id @default(uuid())
+  role         StaffRole
+  /// Never starts with REP-, which is reserved for the repairers.
+  identifier   String    @unique
+  passwordHash String
+  firstName    String
+  lastName     String
+  createdAt    DateTime  @default(now())
+
+  sessions Session[]
+}
+
+/// Belongs to a repairer or to a staff member. A CHECK in the migration requires exactly one.
 model Session {
   /// SHA-256 of the token. The token itself is only known by the app.
   tokenHash  String   @id
-  repairerId String
+  repairerId String?
+  staffId    String?
   expiresAt  DateTime
   createdAt  DateTime @default(now())
 
-  repairer Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  repairer Repairer? @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  staff    Staff?    @relation(fields: [staffId], references: [id], onDelete: Cascade)
 
   @@index([repairerId])
+  @@index([staffId])
 }
 
 /// Customer of a repairer.

@@ -11,6 +11,7 @@ import {
 import { FileInterceptor } from '@nestjs/platform-express';
 import { ThrottlerGuard } from '@nestjs/throttler';
 import {
+  type Account,
   type LoginRequest,
   type LoginResponse,
   loginSchema,
@@ -18,7 +19,6 @@ import {
   PATENTE_MAX_BYTES,
   type Registration,
   registrationSchema,
-  type RepairerAccount,
 } from '@flycome/shared';
 
 // Loads the global Express.Multer types.
@@ -55,7 +55,7 @@ export class AuthController {
 
   @Get('me')
   @UseGuards(AuthGuard)
-  me(@CurrentAccount() account: RepairerAccount): RepairerAccount {
+  me(@CurrentAccount() account: Account): Account {
     return account;
   }
 

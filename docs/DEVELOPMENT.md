@@ -101,19 +101,22 @@ Find your LAN IP with `hostname -I` (Linux), `ipconfig getifaddr en0` (macOS) or
 The phone must be on the same network, and your firewall must allow ports 3001 and 8081. Restart Expo
 after changing the file.
 
-## Repairer accounts
+## Accounts
 
-A repairer signs up in the mobile app, and Flycom must approve the account before it can log in. Until the
-super admin panel exists, approve it from the terminal:
+A repairer signs up in the mobile app and cannot log in before a super admin approves the account. Create a
+super admin from the terminal:
 
 ```bash
-pnpm accounts list
-pnpm accounts approve <email>   # prints the identifier and the password, once
-pnpm accounts refuse <email>
+pnpm admin:create SA-01 <first name> <last name>   # prints the password, once
 ```
 
-These commands run the compiled API, so run `pnpm dev` or `pnpm build` first. Approving an account again
-gives it a new password. Nothing is sent by WhatsApp or e-mail yet.
+It runs the compiled API, so run `pnpm dev` or `pnpm build` first. Running it again for the same identifier
+gives a new password and logs that account out.
+
+The super admin logs in with the same form as the repairers and gets a separate space. Sign-ups are grouped by
+Flycom shop, and the app checks for new ones every 15 seconds while it is open. There are no push
+notifications yet: they need a development build, not Expo Go. Approving an account shows its identifier and
+password once, with a button that prepares the WhatsApp message.
 
 ## Adding dependencies
 

@@ -1,4 +1,4 @@
-import type { LoginRequest, LoginResponse, RepairerAccount } from '@flycome/shared';
+import type { Account, LoginRequest, LoginResponse, RepairerAccount } from '@flycome/shared';
 import * as SecureStore from 'expo-secure-store';
 import {
   createContext,
@@ -19,7 +19,7 @@ type Session = LoginResponse;
 interface SessionContextValue {
   /** True until the saved session has been read from the phone. */
   isLoading: boolean;
-  account: RepairerAccount | null;
+  account: Account | null;
   /** Authenticated calls. Logs out when the API no longer accepts the session. */
   client: api.ApiClient;
   signIn: (credentials: LoginRequest) => Promise<void>;
@@ -31,7 +31,10 @@ const SessionContext = createContext<SessionContextValue | null>(null);
 async function readSession(): Promise<Session | null> {
   try {
     const saved = await SecureStore.getItemAsync(STORAGE_KEY);
-    return saved ? (JSON.parse(saved) as Session) : null;
+    if (!saved) return null;
+    const { token, account } = JSON.parse(saved) as Session;
+    // Sessions saved before the roles existed all belong to repairers.
+    return { token, account: { ...account, role: account.role ?? 'REPAIRER' } as Account };
   } catch {
     // Unreadable, e.g. after restoring a backup on another phone: log in again.
     return null;
@@ -57,7 +60,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       try {
         await save({ token: saved.token, account: await api.fetchAccount(saved.token) });
       } catch (error) {
-        // Without network the repairer stays logged in. Only the API can end the session.
+        // Without network the user stays logged in. Only the API can end the session.
         if (error instanceof api.ApiError && error.status === 401) await save(null);
       }
     }
@@ -91,4 +94,10 @@ export function useSession(): SessionContextValue {
   const value = use(SessionContext);
   if (!value) throw new Error('useSession must be used inside SessionProvider');
   return value;
+}
+
+/** The account in the screens of the repairer. Null for a moment while logging out. */
+export function useRepairer(): RepairerAccount | null {
+  const { account } = useSession();
+  return account?.role === 'REPAIRER' ? account : null;
 }

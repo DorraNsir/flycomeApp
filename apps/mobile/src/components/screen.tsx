@@ -10,6 +10,7 @@ interface ScreenProps {
   subtitle?: string;
   /** Shows a back arrow instead of the logo. */
   canGoBack?: boolean;
+  logoLabel?: string;
   /** Set on screens without a tab bar, to keep the content above the system buttons. */
   padBottom?: boolean;
   refreshControl?: ScrollViewProps['refreshControl'];
@@ -21,6 +22,7 @@ export function Screen({
   title,
   subtitle,
   canGoBack,
+  logoLabel,
   padBottom,
   refreshControl,
   children,
@@ -28,7 +30,7 @@ export function Screen({
   const insets = useSafeAreaInsets();
   return (
     <KeyboardAvoidingView style={styles.page} behavior="padding">
-      <ScreenHeader title={title} subtitle={subtitle} canGoBack={canGoBack} />
+      <ScreenHeader title={title} subtitle={subtitle} canGoBack={canGoBack} logoLabel={logoLabel} />
       <ScrollView
         style={styles.body}
         contentContainerStyle={[

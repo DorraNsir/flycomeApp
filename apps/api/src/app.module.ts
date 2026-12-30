@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 
+import { AdminModule } from './admin/admin.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { BoutiquesModule } from './boutiques/boutiques.module.js';
 import { HealthModule } from './health/health.module.js';
@@ -20,6 +21,7 @@ import { RepairsModule } from './repairs/repairs.module.js';
     HealthModule,
     BoutiquesModule,
     AuthModule,
+    AdminModule,
     RepairsModule,
   ],
 })

@@ -6,12 +6,14 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import type {
+  Account,
   ApiErrorBody,
   FieldErrors,
   LoginRequest,
   LoginResponse,
   Registration,
   RepairerAccount,
+  StaffAccount,
 } from '@flycome/shared';
 
 import { Prisma } from '../generated/prisma/client.js';
@@ -32,6 +34,14 @@ const accountSelect = {
   address: true,
   boutique: { select: { id: true, name: true } },
 } satisfies Prisma.RepairerSelect;
+
+const staffSelect = {
+  id: true,
+  role: true,
+  identifier: true,
+  firstName: true,
+  lastName: true,
+} satisfies Prisma.StaffSelect;
 
 type AccountRow = Prisma.RepairerGetPayload<{ select: typeof accountSelect }>;
 
@@ -67,45 +77,62 @@ export class AuthService {
     }
   }
 
+  /** Same form for everyone: the identifier tells a repairer from a staff member. */
   async login({ identifier, password }: LoginRequest): Promise<LoginResponse> {
-    const repairer = await this.prisma.repairer.findUnique({
-      where: { identifier },
-      select: { ...accountSelect, status: true, passwordHash: true },
-    });
-    const valid = await verifyPassword(password, repairer?.passwordHash ?? null);
-    if (!repairer || !valid) {
+    const [repairer, staff] = await Promise.all([
+      this.prisma.repairer.findUnique({
+        where: { identifier },
+        select: { ...accountSelect, status: true, passwordHash: true },
+      }),
+      this.prisma.staff.findUnique({
+        where: { identifier },
+        select: { ...staffSelect, passwordHash: true },
+      }),
+    ]);
+    const hash = repairer?.passwordHash ?? staff?.passwordHash ?? null;
+    if (!(await verifyPassword(password, hash))) {
       throw new UnauthorizedException('Identifiant ou mot de passe incorrect');
     }
-    if (repairer.status !== 'ACTIVE') {
-      throw new ForbiddenException(
-        repairer.status === 'REFUSED'
-          ? "Votre compte n'est pas autorisé. Contactez votre boutique Flycom."
-          : 'Votre compte est en cours de validation par Flycom.',
-      );
-    }
 
-    const token = generateToken();
-    await this.prisma.session.create({
-      data: {
-        tokenHash: hashToken(token),
-        repairerId: repairer.id,
-        expiresAt: new Date(Date.now() + SESSION_DAYS * 24 * 60 * 60 * 1000),
-      },
-    });
-    return { token, account: toAccount(repairer) };
+    if (repairer) {
+      if (repairer.status !== 'ACTIVE') {
+        throw new ForbiddenException(
+          repairer.status === 'REFUSED'
+            ? "Votre compte n'est pas autorisé. Contactez votre boutique Flycom."
+            : 'Votre compte est en cours de validation par Flycom.',
+        );
+      }
+      const token = await this.openSession({ repairerId: repairer.id });
+      return { token, account: toAccount(repairer) };
+    }
+    if (staff) {
+      const token = await this.openSession({ staffId: staff.id });
+      return { token, account: toStaffAccount(staff) };
+    }
+    throw new UnauthorizedException('Identifiant ou mot de passe incorrect');
   }
 
   /** The account behind a token, or null when the session is unknown, expired or blocked. */
-  async findByToken(token: string): Promise<RepairerAccount | null> {
+  async findByToken(token: string): Promise<Account | null> {
     const session = await this.prisma.session.findUnique({
-      where: {
-        tokenHash: hashToken(token),
-        expiresAt: { gt: new Date() },
-        repairer: { status: 'ACTIVE' },
+      where: { tokenHash: hashToken(token), expiresAt: { gt: new Date() } },
+      select: {
+        repairer: { select: { ...accountSelect, status: true } },
+        staff: { select: staffSelect },
       },
-      select: { repairer: { select: accountSelect } },
     });
-    return session && toAccount(session.repairer);
+    if (session?.staff) return toStaffAccount(session.staff);
+    if (session?.repairer?.status === 'ACTIVE') return toAccount(session.repairer);
+    return null;
+  }
+
+  private async openSession(owner: { repairerId: string } | { staffId: string }): Promise<string> {
+    const token = generateToken();
+    const expiresAt = new Date(Date.now() + SESSION_DAYS * 24 * 60 * 60 * 1000);
+    await this.prisma.session.create({
+      data: { tokenHash: hashToken(token), expiresAt, ...owner },
+    });
+    return token;
   }
 
   async logout(token: string): Promise<void> {
@@ -135,6 +162,7 @@ export class AuthService {
 
 function toAccount(row: AccountRow): RepairerAccount {
   return {
+    role: 'REPAIRER',
     id: row.id,
     identifier: row.identifier ?? '',
     firstName: row.firstName,
@@ -144,5 +172,15 @@ function toAccount(row: AccountRow): RepairerAccount {
     whatsapp: row.whatsapp,
     address: row.address,
     boutique: row.boutique,
+  };
+}
+
+function toStaffAccount(row: Prisma.StaffGetPayload<{ select: typeof staffSelect }>): StaffAccount {
+  return {
+    role: row.role,
+    id: row.id,
+    identifier: row.identifier,
+    firstName: row.firstName,
+    lastName: row.lastName,
   };
 }

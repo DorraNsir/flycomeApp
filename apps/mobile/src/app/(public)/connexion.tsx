@@ -38,7 +38,7 @@ export default function LoginScreen() {
   }
 
   return (
-    <Screen title="Connexion" subtitle="Accédez à votre espace réparateur" canGoBack padBottom>
+    <Screen title="Connexion" subtitle="Accédez à votre espace Flycom" canGoBack padBottom>
       <Card>
         <TextField
           label="Identifiant"

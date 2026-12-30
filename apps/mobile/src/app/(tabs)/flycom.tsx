@@ -1,9 +1,9 @@
 import { ComingSoon } from '@/components/coming-soon';
 import { Screen } from '@/components/screen';
-import { useSession } from '@/lib/session';
+import { useRepairer } from '@/lib/session';
 
 export default function FlycomScreen() {
-  const { account } = useSession();
+  const account = useRepairer();
   return (
     <Screen title="Flycom" subtitle={account ? `Boutique de ${account.boutique.name}` : undefined}>
       <ComingSoon
