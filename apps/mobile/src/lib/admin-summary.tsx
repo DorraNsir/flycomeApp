@@ -18,6 +18,9 @@ const POLL_MS = 15_000;
 
 interface AdminSummaryValue {
   summary: AdminSummary | null;
+  /** The shop the super admin is looking at. Null for the whole network (SA-10). */
+  boutiqueId: string | null;
+  selectBoutique: (id: string | null) => void;
   /** Sign-ups that arrived since their shop was last opened. */
   unseen: number;
   error: string | null;
@@ -35,6 +38,7 @@ const countUnseen = (summary: AdminSummary) =>
 export function AdminSummaryProvider({ children }: { children: ReactNode }) {
   const { client } = useSession();
   const [summary, setSummary] = useState<AdminSummary | null>(null);
+  const [boutiqueId, selectBoutique] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Only the answer of the latest request is kept.
   const latest = useRef(0);
@@ -75,8 +79,16 @@ export function AdminSummaryProvider({ children }: { children: ReactNode }) {
   }, [refresh]);
 
   const value = useMemo(
-    () => ({ summary, unseen: summary ? countUnseen(summary) : 0, error, refresh, replace }),
-    [summary, error, refresh, replace],
+    () => ({
+      summary,
+      boutiqueId,
+      selectBoutique,
+      unseen: summary ? countUnseen(summary) : 0,
+      error,
+      refresh,
+      replace,
+    }),
+    [summary, boutiqueId, error, refresh, replace],
   );
   return <AdminSummaryContext value={value}>{children}</AdminSummaryContext>;
 }

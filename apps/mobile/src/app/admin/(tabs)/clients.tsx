@@ -1,31 +1,34 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import {
-  type BoutiqueRegistrations,
-  REPAIRER_FILTER_LABELS,
-  type RepairerFilter,
-} from '@flycome/shared';
+import { type BoutiqueSummary, REPAIRER_FILTER_LABELS, type RepairerFilter } from '@flycome/shared';
 import { useRouter } from 'expo-router';
 import { type ComponentProps, useState } from 'react';
 import { ActivityIndicator, Pressable, RefreshControl, StyleSheet, Text, View } from 'react-native';
 
 import { Blink } from '@/components/blink';
+import { Chips } from '@/components/chips';
 import { FormError } from '@/components/form-error';
 import { Screen } from '@/components/screen';
 import { useAdminSummary } from '@/lib/admin-summary';
 import { colors, radius } from '@/lib/theme';
 
+/** Value of the chip that shows the whole network. */
+const ALL = '';
+
 const TILES: { filter: RepairerFilter; icon: ComponentProps<typeof Ionicons>['name'] }[] = [
   { filter: 'active', icon: 'checkmark-circle' },
+  { filter: 'creditWatch', icon: 'warning' },
   { filter: 'missingPatente', icon: 'document-text' },
   { filter: 'refused', icon: 'close-circle' },
 ];
 
 export default function AdminClientsScreen() {
   const router = useRouter();
-  const { summary, unseen, error, refresh } = useAdminSummary();
+  const { summary, boutiqueId, selectBoutique, unseen, error, refresh } = useAdminSummary();
   const [isRefreshing, setIsRefreshing] = useState(false);
   const arrivals = summary?.boutiques.filter((boutique) => boutique.unseen > 0) ?? [];
   const firstArrival = arrivals[0];
+  const selected = summary?.boutiques.find(({ id }) => id === boutiqueId);
+  const counts = selected ?? summary;
 
   async function pullToRefresh() {
     setIsRefreshing(true);
@@ -33,7 +36,7 @@ export default function AdminClientsScreen() {
     setIsRefreshing(false);
   }
 
-  const openBoutique = ({ id, name }: BoutiqueRegistrations) =>
+  const openBoutique = ({ id, name }: BoutiqueSummary) =>
     router.push({
       pathname: '/admin/comptes',
       params: { filter: 'pending', boutiqueId: id, boutiqueName: name },
@@ -42,7 +45,7 @@ export default function AdminClientsScreen() {
   return (
     <Screen
       title="Clients"
-      subtitle="Comptes des réparateurs"
+      subtitle={selected ? `Boutique de ${selected.name}` : 'Toutes les boutiques'}
       logoLabel="ADMIN"
       refreshControl={<RefreshControl refreshing={isRefreshing} onRefresh={pullToRefresh} />}
     >
@@ -66,10 +69,21 @@ export default function AdminClientsScreen() {
         </Pressable>
       )}
 
-      <Text style={styles.section}>À valider par boutique</Text>
+      {summary && (
+        <Chips
+          options={[
+            { value: ALL, label: 'Toutes' },
+            ...summary.boutiques.map(({ id, name }) => ({ value: id, label: name })),
+          ]}
+          selected={[selected?.id ?? ALL]}
+          onPress={(value) => selectBoutique(value === ALL ? null : value)}
+        />
+      )}
+
+      <Text style={styles.section}>{selected ? 'À valider' : 'À valider par boutique'}</Text>
       {!summary && !error && <ActivityIndicator color={colors.black} />}
       <View style={styles.grid}>
-        {summary?.boutiques.map((boutique) => (
+        {(selected ? [selected] : (summary?.boutiques ?? [])).map((boutique) => (
           <Pressable
             key={boutique.id}
             accessibilityRole="button"
@@ -94,17 +108,24 @@ export default function AdminClientsScreen() {
         ))}
       </View>
 
-      <Text style={styles.section}>Tous les comptes</Text>
+      <Text style={styles.section}>Comptes</Text>
       <View style={styles.grid}>
         {TILES.map(({ filter, icon }) => (
           <Pressable
             key={filter}
             accessibilityRole="button"
-            onPress={() => router.push({ pathname: '/admin/comptes', params: { filter } })}
+            onPress={() =>
+              router.push({
+                pathname: '/admin/comptes',
+                params: selected
+                  ? { filter, boutiqueId: selected.id, boutiqueName: selected.name }
+                  : { filter },
+              })
+            }
             style={({ pressed }) => [styles.tile, pressed && styles.pressed]}
           >
             <Ionicons name={icon} size={22} color={colors.black} />
-            <Text style={styles.count}>{summary ? summary[filter] : '–'}</Text>
+            <Text style={styles.count}>{counts ? counts[filter] : '–'}</Text>
             <Text style={styles.label}>{REPAIRER_FILTER_LABELS[filter]}</Text>
           </Pressable>
         ))}

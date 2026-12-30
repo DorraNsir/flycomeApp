@@ -1,5 +1,7 @@
 import { z } from 'zod';
 
+import { amountSchema } from './money.js';
+
 export const REPAIR_STATUSES = [
   'RECEIVED',
   'DIAGNOSIS',
@@ -73,13 +75,6 @@ export const PAYMENT_METHOD_LABELS: Record<PaymentMethod, string> = {
 const text = (message: string, max = 100) =>
   z.string(message).trim().min(1, message).max(max, `${max} caractères maximum`);
 
-/** In millimes, up to 100 000 DT. */
-const amount = z
-  .number('Montant invalide')
-  .int('Montant invalide')
-  .min(0, 'Montant invalide')
-  .max(100_000_000, 'Montant trop élevé');
-
 const clientSchema = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('existing'), id: text('Choisissez un client') }),
   z.object({
@@ -103,10 +98,10 @@ export const createRepairSchema = z
     faults: z.array(z.string()).min(1, 'Cochez au moins une panne').max(20),
     note: z.string().trim().max(500, '500 caractères maximum'),
     /** Price of the part of each hardware fault, for the client. */
-    parts: z.array(z.object({ fault: z.string(), price: amount.nullable() })).max(20),
-    laborPrice: amount.nullable(),
+    parts: z.array(z.object({ fault: z.string(), price: amountSchema.nullable() })).max(20),
+    laborPrice: amountSchema.nullable(),
     deposit: z
-      .object({ amount: amount.min(1, 'Montant invalide'), method: z.enum(PAYMENT_METHODS) })
+      .object({ amount: amountSchema.min(1, 'Montant invalide'), method: z.enum(PAYMENT_METHODS) })
       .nullable(),
   })
   .superRefine((repair, context) => {
@@ -167,16 +162,16 @@ export const updateQuoteSchema = z.object({
         fault: z
           .string()
           .refine((fault) => Object.hasOwn(FAULT_LABELS.HARD, fault), 'Pièce inconnue'),
-        price: amount.nullable(),
+        price: amountSchema.nullable(),
         /** Null while the repairer does not know where the part comes from. */
         source: z.enum(PART_SOURCES).nullable(),
         supplierName: z.string().trim().max(100, '100 caractères maximum'),
-        purchasePrice: amount.nullable(),
+        purchasePrice: amountSchema.nullable(),
       }),
     )
     .max(20)
     .refine((parts) => !hasDuplicates(parts.map((part) => part.fault)), 'Pièce en double'),
-  laborPrice: amount.nullable(),
+  laborPrice: amountSchema.nullable(),
 });
 export type UpdateQuoteRequest = z.output<typeof updateQuoteSchema>;
 
@@ -191,7 +186,7 @@ export type RepairStep = z.output<typeof repairStepSchema>['step'];
  * `expectedDue` is what the app showed: a request sent twice is refused, not counted twice.
  */
 export const repairPaymentSchema = z.object({
-  amount,
+  amount: amountSchema,
   method: z.enum(PAYMENT_METHODS),
   expectedDue: z.number().int().min(0),
 });

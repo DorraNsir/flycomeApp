@@ -1,17 +1,24 @@
-import type { CredentialsResponse, ManagedRepairer, RepairerStatus } from '@flycome/shared';
+import {
+  type CredentialsResponse,
+  isCreditWatched,
+  isPro,
+  type ManagedRepairerDetail,
+  type RepairerStatus,
+} from '@flycome/shared';
 import { Image } from 'expo-image';
-import { useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { ActivityIndicator, Alert, StyleSheet, Text } from 'react-native';
 
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
+import { CreditRows } from '@/components/credit-rows';
 import { DataRow } from '@/components/data-row';
 import { FormError } from '@/components/form-error';
 import { LoadError } from '@/components/load-error';
 import { Screen } from '@/components/screen';
 import { useAdminSummary } from '@/lib/admin-summary';
-import { formatDateTime } from '@/lib/format';
+import { formatDate, formatDateTime } from '@/lib/format';
 import { useSession } from '@/lib/session';
 import { colors, radius } from '@/lib/theme';
 import { errorMessage, useFocusQuery } from '@/lib/use-focus-query';
@@ -23,14 +30,15 @@ const STATUS_LABELS: Record<RepairerStatus, string> = {
   REFUSED: 'Refusé',
 };
 
-type Action = 'approve' | 'credentials' | 'refuse' | 'reopen';
+type Action = 'approve' | 'credentials' | 'refuse' | 'reopen' | 'pro-month';
 
 export default function AdminRepairerScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const router = useRouter();
   const { client } = useSession();
   const { refresh: refreshSummary } = useAdminSummary();
   const load = useCallback(
-    () => client.get<ManagedRepairer>(`/admin/repairers/${id}`),
+    () => client.get<ManagedRepairerDetail>(`/admin/repairers/${id}`),
     [client, id],
   );
   const { data: repairer, error, refresh, replace } = useFocusQuery(load);
@@ -50,8 +58,9 @@ export default function AdminRepairerScreen() {
         setCredentials(result);
         replace(result.repairer);
       } else {
-        replace(await client.post<ManagedRepairer>(path));
-        setCredentials(null);
+        const body = action === 'pro-month' ? { expectedProUntil: repairer?.proUntil } : {};
+        replace(await client.post<ManagedRepairerDetail>(path, body));
+        if (action !== 'pro-month') setCredentials(null);
       }
       void refreshSummary();
     } catch (failure) {
@@ -135,6 +144,42 @@ export default function AdminRepairerScreen() {
         )}
       </Card>
 
+      {repairer.status !== 'PENDING' && (
+        <Card title="Crédit">
+          <CreditRows credit={repairer} />
+          {isCreditWatched(repairer) && <Text style={styles.missing}>Crédit à surveiller</Text>}
+          <Button
+            title="Gérer le crédit"
+            variant="light"
+            onPress={() => router.push({ pathname: '/admin/comptes/[id]/credit', params: { id } })}
+          />
+        </Card>
+      )}
+
+      {repairer.status === 'ACTIVE' && (
+        <Card title="Version Pro">
+          <Text style={styles.pro}>
+            {repairer.proUntil === null
+              ? 'Jamais offerte à ce réparateur.'
+              : isPro(repairer)
+                ? `Active jusqu'au ${formatDate(repairer.proUntil)}`
+                : `Terminée le ${formatDate(repairer.proUntil)}`}
+          </Text>
+          <Button
+            title="Offrir un mois"
+            variant="light"
+            loading={running === 'pro-month'}
+            onPress={() =>
+              confirm(
+                'pro-month',
+                'Offrir un mois de version Pro ?',
+                isPro(repairer) ? "Le mois s'ajoute à la date de fin." : `Offert à ${name}.`,
+              )
+            }
+          />
+        </Card>
+      )}
+
       {repairer.status === 'PENDING' && (
         <>
           <Button
@@ -199,5 +244,6 @@ const styles = StyleSheet.create({
     borderRadius: radius.small,
     backgroundColor: colors.background,
   },
+  pro: { fontSize: 14, color: colors.text },
   missing: { fontSize: 14, fontWeight: '800', color: '#A34700' },
 });

@@ -118,6 +118,10 @@ Flycom shop, and the app checks for new ones every 15 seconds while it is open. 
 notifications yet: they need a development build, not Expo Go. Approving an account shows its identifier and
 password once, with a button that prepares the WhatsApp message.
 
+The super admin also sets the credit limit of each repairer, records payments and offers Pro months. Orders do
+not exist yet, so the only debt is the one typed in as "Dette avant l'application". `Repairer.debt` must only be
+changed by `CreditService`, together with a credit entry.
+
 ## Adding dependencies
 
 ```bash

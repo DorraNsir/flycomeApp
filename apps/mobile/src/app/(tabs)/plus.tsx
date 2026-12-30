@@ -1,12 +1,20 @@
+import { isPro, type RepairerCredit } from '@flycome/shared';
+import { useCallback } from 'react';
+
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
+import { CreditRows } from '@/components/credit-rows';
 import { DataRow } from '@/components/data-row';
 import { Screen } from '@/components/screen';
+import { formatDate } from '@/lib/format';
 import { useRepairer, useSession } from '@/lib/session';
+import { useFocusQuery } from '@/lib/use-focus-query';
 
 export default function MoreScreen() {
-  const { signOut } = useSession();
+  const { client, signOut } = useSession();
   const account = useRepairer();
+  const load = useCallback(() => client.get<RepairerCredit>('/credit'), [client]);
+  const { data: credit } = useFocusQuery(load);
   if (!account) return null;
 
   const rows: [string, string][] = [
@@ -26,6 +34,14 @@ export default function MoreScreen() {
           <DataRow key={label} label={label} value={value} />
         ))}
       </Card>
+      {credit && (
+        <Card title="Mon compte chez Flycom">
+          <CreditRows credit={credit} />
+          {credit.proUntil && isPro(credit) && (
+            <DataRow label="Version Pro" value={`Jusqu'au ${formatDate(credit.proUntil)}`} />
+          )}
+        </Card>
+      )}
       <Button title="Se déconnecter" variant="light" onPress={signOut} />
     </Screen>
   );

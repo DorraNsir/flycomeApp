@@ -1,5 +1,7 @@
 import {
   type AdminSummary,
+  formatMoney,
+  isPro,
   type ManagedRepairer,
   type ManagedRepairerPage,
   REPAIRER_FILTER_LABELS,
@@ -119,6 +121,12 @@ function RepairerCard({ repairer }: { repairer: ManagedRepairer }) {
       <Text style={styles.text}>
         {repairer.boutique.name} · {repairer.whatsapp}
       </Text>
+      {(repairer.debt > 0 || repairer.creditLimit > 0) && (
+        <Text style={styles.text}>
+          Dette {formatMoney(repairer.debt)} · Plafond {formatMoney(repairer.creditLimit)}
+        </Text>
+      )}
+      {isPro(repairer) && <Text style={styles.pro}>Version Pro</Text>}
       {!repairer.hasPatente && <Text style={styles.missing}>Patente manquante</Text>}
       <Text style={styles.date}>Inscription le {formatDateTime(repairer.createdAt)}</Text>
     </Pressable>
@@ -141,6 +149,7 @@ const styles = StyleSheet.create({
   pressed: { opacity: 0.7 },
   name: { fontSize: 17, fontWeight: '800', color: colors.text },
   text: { fontSize: 14, color: colors.textMuted },
+  pro: { fontSize: 13, fontWeight: '800', color: '#6B5200' },
   missing: { fontSize: 13, fontWeight: '800', color: '#A34700' },
   date: { fontSize: 12, color: colors.textMuted },
 });

@@ -1,16 +1,24 @@
 import { z } from 'zod';
 
 import type { Boutique } from './auth.js';
+import type { CreditEntry, RepairerCredit } from './credit.js';
 
 export const REPAIRER_STATUSES = ['PENDING', 'ACTIVE', 'REFUSED'] as const;
 export type RepairerStatus = (typeof REPAIRER_STATUSES)[number];
 
 /** The tiles of the super admin (SA-02, SA-05). Each one opens a list. */
-export const REPAIRER_FILTERS = ['pending', 'active', 'missingPatente', 'refused'] as const;
+export const REPAIRER_FILTERS = [
+  'pending',
+  'active',
+  'creditWatch',
+  'missingPatente',
+  'refused',
+] as const;
 export type RepairerFilter = (typeof REPAIRER_FILTERS)[number];
 export const REPAIRER_FILTER_LABELS: Record<RepairerFilter, string> = {
   pending: 'À valider',
   active: 'Actifs',
+  creditWatch: 'Crédit à surveiller',
   missingPatente: 'Patente manquante',
   refused: 'Refusés',
 };
@@ -23,18 +31,20 @@ export const repairerListQuerySchema = z.object({
 });
 export type RepairerListQuery = z.output<typeof repairerListQuerySchema>;
 
-export interface BoutiqueRegistrations extends Boutique {
-  pending: number;
+export type RepairerCounts = Record<RepairerFilter, number>;
+
+export interface BoutiqueSummary extends Boutique, RepairerCounts {
   /** Among `pending`, those that arrived since the super admin last opened this shop. */
   unseen: number;
 }
 
-export interface AdminSummary extends Record<RepairerFilter, number> {
-  boutiques: BoutiqueRegistrations[];
+/** Totals of the network, then of each shop. */
+export interface AdminSummary extends RepairerCounts {
+  boutiques: BoutiqueSummary[];
 }
 
 /** An account as the super admin sees it. */
-export interface ManagedRepairer {
+export interface ManagedRepairer extends RepairerCredit {
   id: string;
   status: RepairerStatus;
   /** Null until the first approval. */
@@ -50,6 +60,11 @@ export interface ManagedRepairer {
   createdAt: string;
 }
 
+export interface ManagedRepairerDetail extends ManagedRepairer {
+  /** Latest first. */
+  creditEntries: CreditEntry[];
+}
+
 export interface ManagedRepairerPage {
   items: ManagedRepairer[];
   nextCursor: number | null;
@@ -57,7 +72,7 @@ export interface ManagedRepairerPage {
 
 /** The password is only known at this moment: the API keeps nothing but its hash. */
 export interface CredentialsResponse {
-  repairer: ManagedRepairer;
+  repairer: ManagedRepairerDetail;
   identifier: string;
   password: string;
 }

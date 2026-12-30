@@ -1,10 +1,12 @@
 import {
+  Body,
   Controller,
   Get,
   Header,
   HttpCode,
   Param,
   Post,
+  Put,
   Query,
   StreamableFile,
   UseGuards,
@@ -12,20 +14,31 @@ import {
 import {
   type AdminSummary,
   type CredentialsResponse,
-  type ManagedRepairer,
+  type CreditEntryRequest,
+  creditEntrySchema,
+  type CreditLimitRequest,
+  creditLimitSchema,
+  type ManagedRepairerDetail,
   type ManagedRepairerPage,
+  type ProMonthRequest,
+  proMonthSchema,
   type RepairerListQuery,
   repairerListQuerySchema,
+  type StaffAccount,
 } from '@flycome/shared';
 
-import { SuperAdminGuard } from '../auth/auth.guard.js';
+import { CurrentAccount, SuperAdminGuard } from '../auth/auth.guard.js';
 import { ZodPipe } from '../common/zod.pipe.js';
+import { CreditService } from '../credit/credit.service.js';
 import { AdminService } from './admin.service.js';
 
 @Controller('admin')
 @UseGuards(SuperAdminGuard)
 export class AdminController {
-  constructor(private readonly admin: AdminService) {}
+  constructor(
+    private readonly admin: AdminService,
+    private readonly credit: CreditService,
+  ) {}
 
   @Get('summary')
   summary(): Promise<AdminSummary> {
@@ -47,7 +60,7 @@ export class AdminController {
   }
 
   @Get('repairers/:id')
-  get(@Param('id') id: string): Promise<ManagedRepairer> {
+  get(@Param('id') id: string): Promise<ManagedRepairerDetail> {
     return this.admin.get(id);
   }
 
@@ -69,12 +82,50 @@ export class AdminController {
   }
 
   @Post('repairers/:id/refuse')
-  refuse(@Param('id') id: string): Promise<ManagedRepairer> {
+  refuse(@Param('id') id: string): Promise<ManagedRepairerDetail> {
     return this.admin.refuse(id);
   }
 
   @Post('repairers/:id/reopen')
-  reopen(@Param('id') id: string): Promise<ManagedRepairer> {
+  reopen(@Param('id') id: string): Promise<ManagedRepairerDetail> {
     return this.admin.reopen(id);
+  }
+
+  @Put('repairers/:id/credit-limit')
+  async setCreditLimit(
+    @Param('id') id: string,
+    @Body(new ZodPipe(creditLimitSchema)) { creditLimit }: CreditLimitRequest,
+  ): Promise<ManagedRepairerDetail> {
+    await this.credit.setLimit(id, creditLimit);
+    return this.admin.get(id);
+  }
+
+  @Post('repairers/:id/credit-entries')
+  async addCreditEntry(
+    @Param('id') id: string,
+    @CurrentAccount() staff: StaffAccount,
+    @Body(new ZodPipe(creditEntrySchema)) entry: CreditEntryRequest,
+  ): Promise<ManagedRepairerDetail> {
+    await this.credit.addEntry(id, staff.id, entry);
+    return this.admin.get(id);
+  }
+
+  @Post('repairers/:id/credit-entries/:entryId/cancel')
+  async cancelCreditEntry(
+    @Param('id') id: string,
+    @Param('entryId') entryId: string,
+    @CurrentAccount() staff: StaffAccount,
+  ): Promise<ManagedRepairerDetail> {
+    await this.credit.cancelEntry(id, staff.id, entryId);
+    return this.admin.get(id);
+  }
+
+  @Post('repairers/:id/pro-month')
+  async offerProMonth(
+    @Param('id') id: string,
+    @Body(new ZodPipe(proMonthSchema)) body: ProMonthRequest,
+  ): Promise<ManagedRepairerDetail> {
+    await this.credit.offerProMonth(id, body);
+    return this.admin.get(id);
   }
 }

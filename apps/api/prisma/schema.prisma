@@ -42,16 +42,51 @@ model Repairer {
   passwordHash     String?
   /// Number of the last repair ticket. Every repairer has their own sequence.
   lastRepairNumber Int            @default(0)
+  /// Set by the super admin. Amounts are in millimes.
+  creditLimit      Int            @default(0)
+  /// Sum of the credit entries. Only changed together with them, by CreditService.
+  debt             Int            @default(0)
+  /// The debt is close to the limit or above it. Stored to be counted and listed quickly.
+  isCreditWatched  Boolean        @default(false)
+  proUntil         DateTime?
   createdAt        DateTime       @default(now())
   updatedAt        DateTime       @updatedAt
 
-  boutique Boutique  @relation(fields: [boutiqueId], references: [id])
-  patente  Patente?
-  sessions Session[]
-  clients  Client[]
-  repairs  Repair[]
+  creditEntries CreditEntry[]
+  boutique      Boutique      @relation(fields: [boutiqueId], references: [id])
+  patente       Patente?
+  sessions      Session[]
+  clients       Client[]
+  repairs       Repair[]
 
   @@index([boutiqueId, status])
+}
+
+enum CreditEntryKind {
+  /// Owed before the repairer used the app. Adds to the debt.
+  OPENING
+  /// Reduces the debt.
+  PAYMENT
+}
+
+/// Everything that changed the debt of a repairer. Never deleted, only cancelled.
+model CreditEntry {
+  id            String          @id @default(uuid())
+  repairerId    String
+  kind          CreditEntryKind
+  /// Always positive.
+  amount        Int
+  method        PaymentMethod?
+  createdById   String
+  createdAt     DateTime        @default(now())
+  cancelledById String?
+  cancelledAt   DateTime?
+
+  repairer    Repairer @relation(fields: [repairerId], references: [id], onDelete: Cascade)
+  createdBy   Staff    @relation("createdEntries", fields: [createdById], references: [id])
+  cancelledBy Staff?   @relation("cancelledEntries", fields: [cancelledById], references: [id])
+
+  @@index([repairerId, createdAt])
 }
 
 /// Photo of the business licence. Kept apart so that it is never loaded with the account.
@@ -79,7 +114,9 @@ model Staff {
   lastName     String
   createdAt    DateTime  @default(now())
 
-  sessions Session[]
+  sessions         Session[]
+  createdEntries   CreditEntry[] @relation("createdEntries")
+  cancelledEntries CreditEntry[] @relation("cancelledEntries")
 }
 
 /// Belongs to a repairer or to a staff member. A CHECK in the migration requires exactly one.

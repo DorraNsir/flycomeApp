@@ -1,9 +1,12 @@
 import { ConflictException, Injectable, NotFoundException } from '@nestjs/common';
 import type {
   AdminSummary,
+  CreditEntry,
   CredentialsResponse,
   ManagedRepairer,
+  ManagedRepairerDetail,
   ManagedRepairerPage,
+  RepairerCounts,
   RepairerFilter,
   RepairerListQuery,
   RepairerStatus,
@@ -14,10 +17,12 @@ import type { Prisma } from '../generated/prisma/client.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 
 const PAGE_SIZE = 30;
+const MAX_ENTRIES = 100;
 
 const FILTERS: Record<RepairerFilter, Prisma.RepairerWhereInput> = {
   pending: { status: 'PENDING' },
   active: { status: 'ACTIVE' },
+  creditWatch: { status: 'ACTIVE', isCreditWatched: true },
   missingPatente: { status: 'ACTIVE', patente: null },
   refused: { status: 'REFUSED' },
 };
@@ -34,6 +39,9 @@ const managedSelect = {
   whatsapp: true,
   address: true,
   createdAt: true,
+  creditLimit: true,
+  debt: true,
+  proUntil: true,
   boutique: { select: { id: true, name: true } },
   // Never the photo itself, which is heavy.
   patente: { select: { repairerId: true } },
@@ -47,23 +55,25 @@ export class AdminService {
   constructor(private readonly prisma: PrismaService) {}
 
   async summary(): Promise<AdminSummary> {
-    const count = (where: Prisma.RepairerWhereInput) => this.prisma.repairer.count({ where });
-    const [boutiques, waiting, unseen, active, missingPatente, refused] = await Promise.all([
+    const filters = Object.keys(FILTERS) as RepairerFilter[];
+    const [boutiques, unseen, ...counts] = await Promise.all([
       this.prisma.boutique.findMany({ select: { id: true, name: true }, orderBy: { name: 'asc' } }),
-      this.countByBoutique(FILTERS.pending),
       this.countByBoutique({ ...FILTERS.pending, seenAt: null }),
-      count(FILTERS.active),
-      count(FILTERS.missingPatente),
-      count(FILTERS.refused),
+      ...filters.map(async (filter) => ({
+        filter,
+        count: await this.countByBoutique(FILTERS[filter]),
+      })),
     ]);
+    const toCounts = (read: (count: Map<string, number>) => number) =>
+      Object.fromEntries(
+        counts.map(({ filter, count }) => [filter, read(count)]),
+      ) as RepairerCounts;
+
     return {
-      pending: [...waiting.values()].reduce((sum, value) => sum + value, 0),
-      active,
-      missingPatente,
-      refused,
+      ...toCounts((count) => [...count.values()].reduce((sum, value) => sum + value, 0)),
       boutiques: boutiques.map((boutique) => ({
         ...boutique,
-        pending: waiting.get(boutique.id) ?? 0,
+        ...toCounts((count) => count.get(boutique.id) ?? 0),
         unseen: unseen.get(boutique.id) ?? 0,
       })),
     };
@@ -97,8 +107,29 @@ export class AdminService {
     });
   }
 
-  async get(id: string): Promise<ManagedRepairer> {
-    return toManaged(await this.find(id));
+  async get(id: string): Promise<ManagedRepairerDetail> {
+    const [row, entries] = await Promise.all([
+      this.find(id),
+      this.prisma.creditEntry.findMany({
+        where: { repairerId: id },
+        select: {
+          id: true,
+          kind: true,
+          amount: true,
+          method: true,
+          createdAt: true,
+          cancelledAt: true,
+        },
+        orderBy: { createdAt: 'desc' },
+        take: MAX_ENTRIES,
+      }),
+    ]);
+    const creditEntries = entries.map((entry): CreditEntry => ({
+      ...entry,
+      createdAt: entry.createdAt.toISOString(),
+      cancelledAt: entry.cancelledAt?.toISOString() ?? null,
+    }));
+    return { ...toManaged(row), creditEntries };
   }
 
   async patente(id: string): Promise<{ mimeType: string; data: Uint8Array }> {
@@ -117,12 +148,12 @@ export class AdminService {
   }
 
   /** Also closes the access of an account that was active. */
-  async refuse(id: string): Promise<ManagedRepairer> {
+  async refuse(id: string): Promise<ManagedRepairerDetail> {
     await this.update(id, ['PENDING', 'ACTIVE'], { status: 'REFUSED' });
     return this.get(id);
   }
 
-  async reopen(id: string): Promise<ManagedRepairer> {
+  async reopen(id: string): Promise<ManagedRepairerDetail> {
     await this.update(id, ['REFUSED'], { status: 'PENDING', seenAt: new Date() });
     return this.get(id);
   }
@@ -168,6 +199,12 @@ export class AdminService {
   }
 }
 
-function toManaged({ number: _number, patente, createdAt, ...row }: ManagedRow): ManagedRepairer {
-  return { ...row, hasPatente: patente !== null, createdAt: createdAt.toISOString() };
+function toManaged(row: ManagedRow): ManagedRepairer {
+  const { number: _number, patente, createdAt, proUntil, ...rest } = row;
+  return {
+    ...rest,
+    hasPatente: patente !== null,
+    createdAt: createdAt.toISOString(),
+    proUntil: proUntil?.toISOString() ?? null,
+  };
 }

@@ -1,3 +1,5 @@
+import { z } from 'zod';
+
 /**
  * Amounts are whole numbers of millimes (1 DT = 1000 millimes), so sums are always exact.
  * Only the screens deal with dinars, through the two functions below.
@@ -23,3 +25,10 @@ export function parseMoney(text: string): number | null {
   if (!/^\d+(\.\d{0,3})?$/.test(value)) return NaN;
   return Math.round(Number(value) * MILLIMES_PER_DINAR);
 }
+
+/** An amount sent to the API: in millimes, up to 100 000 DT. */
+export const amountSchema = z
+  .number('Montant invalide')
+  .int('Montant invalide')
+  .min(0, 'Montant invalide')
+  .max(100_000_000, 'Montant trop élevé');
